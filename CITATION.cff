@@ -4,6 +4,22 @@ title: "anisotropic-local-laws-lean: local laws and rigidity for additively defo
 type: software
 license: Apache-2.0
 version: "0.1.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/chenle02/anisotropic-local-laws-lean"
+url: "https://chenle02.github.io/anisotropic-local-laws-lean/"
+abstract: >-
+  Lean 4 / Mathlib proofs of the results of the paper "Anisotropic Local Laws for Additively Deformed
+  Quadratic Random Matrices" by Haoran Li and Le Chen: local laws, eigenvalue rigidity and linear statistics
+  for H = Z^T A Z + B, with Z a real random matrix with independent, identically distributed centred entries
+  of variance 1/n, subject to the moment, tail and dimension bounds of the theorems, and A, B deterministic
+  real symmetric matrices. The Lean statement decides the hypotheses and quantifiers of each result.
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalization
+  - random matrices
+  - anisotropic local law
+  - eigenvalue rigidity
 authors:
   - family-names: Chen
     given-names: Le
