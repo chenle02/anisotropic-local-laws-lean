@@ -1,0 +1,37 @@
+{
+  "schema": "lower-receipt/1",
+  "commit": "81810ecf162b89af9763a8c9a064081a2e473bc4",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sorry_count": 0,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "report_sha256": "c5a489029ae557f4fea9986beda2b3c28de37d2cce6e29cf711f5d4ced9d9dab",
+  "job_id": "slurm-5903950",
+  "checker": "verify.sh (lake build AnisotropicLocalLaws AxiomCheck; #print axioms)",
+  "generated_at": "2026-12-31T21:08:39Z",
+  "job_stdout_sha256": "8161cf6680e25647fca7f0f0de8c867fe980f57498372ef54f32698fa4600d80",
+  "manifest_sha256": "5027dca2d91a14d252678eedde1d885fc6c125fd13bda0ed3338837f0a1d2489",
+  "log_commit_bound": true,
+  "claim_axioms": {
+    "checked": 294,
+    "nonstandard": [],
+    "missing": []
+  },
+  "producer": {
+    "lean_pkg": "0.34.0",
+    "install": "installed",
+    "commit": null,
+    "dirty": null,
+    "sources_sha256": "e1df70cfff826cbf1caeac8899390eadb93e02e59d02cc1e1414b4c31f4b37a3",
+    "source_files": 103,
+    "python": "3.14.10",
+    "bytecode_tag": "cpython-314",
+    "bytecode_files": 87,
+    "bytecode_sha256": "5f2bfc4469c1101bb4d6eaba3e0b1cb3b8f4f73c9528101d7c8572979a4b3bb6",
+    "other_bytecode_files": 0
+  }
+}

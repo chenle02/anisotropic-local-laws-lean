@@ -1,0 +1,999 @@
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 9031 file(s)
+lean-path-shadow: none (11 entries, roots AnisotropicLocalLaws,AxiomCheck,Challenge,ChallengeDefs,Solution)
+== lake comparator (toolchain) comparator.json
+Resolving dependencies
+Building Challenge
+⚠ [9047/9176] Replayed ChallengeDefs.LinearAlgebra.SchurComplement
+warning: ChallengeDefs/LinearAlgebra/SchurComplement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9048/9176] Replayed ChallengeDefs.LinearAlgebra.CovarianceContraction
+warning: ChallengeDefs/LinearAlgebra/CovarianceContraction.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9049/9176] Replayed ChallengeDefs.LinearAlgebra.ProjectedWard
+warning: ChallengeDefs/LinearAlgebra/ProjectedWard.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9050/9176] Replayed ChallengeDefs.LinearAlgebra.PencilEnergy
+warning: ChallengeDefs/LinearAlgebra/PencilEnergy.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9051/9176] Replayed ChallengeDefs.LinearAlgebra.ResolventCalculus
+warning: ChallengeDefs/LinearAlgebra/ResolventCalculus.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9052/9176] Replayed ChallengeDefs.Resolvent.Identities
+warning: ChallengeDefs/Resolvent/Identities.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9053/9176] Replayed ChallengeDefs.Resolvent.PerturbedDyson
+warning: ChallengeDefs/Resolvent/PerturbedDyson.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9054/9176] Replayed ChallengeDefs.Stieltjes.StieltjesTransform
+warning: ChallengeDefs/Stieltjes/StieltjesTransform.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9055/9176] Replayed ChallengeDefs.Stieltjes.EmpiricalMeasure
+warning: ChallengeDefs/Stieltjes/EmpiricalMeasure.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9056/9176] Replayed ChallengeDefs.Stieltjes.Density
+warning: ChallengeDefs/Stieltjes/Density.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9057/9176] Replayed ChallengeDefs.Dyson.ExistsUnique
+warning: ChallengeDefs/Dyson/ExistsUnique.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9058/9176] Replayed ChallengeDefs.Component.RegularBulk
+warning: ChallengeDefs/Component/RegularBulk.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9059/9176] Replayed ChallengeDefs.Eigenvalues.AtomRigidity
+warning: ChallengeDefs/Eigenvalues/AtomRigidity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9060/9176] Replayed ChallengeDefs.Probability.StochasticDomination
+warning: ChallengeDefs/Probability/StochasticDomination.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9061/9176] Replayed ChallengeDefs.Resolvent.Ward
+warning: ChallengeDefs/Resolvent/Ward.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9062/9176] Replayed ChallengeDefs.Resolvent.ProductBounds
+warning: ChallengeDefs/Resolvent/ProductBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9063/9176] Replayed ChallengeDefs.Resolvent.DerivativeBounds
+warning: ChallengeDefs/Resolvent/DerivativeBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9064/9176] Replayed ChallengeDefs.Resolvent.ModelBounds
+warning: ChallengeDefs/Resolvent/ModelBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9065/9176] Replayed ChallengeDefs.Dyson.AdmissibleParameter
+warning: ChallengeDefs/Dyson/AdmissibleParameter.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9066/9176] Replayed ChallengeDefs.Probability.CumulantRecursion
+warning: ChallengeDefs/Probability/CumulantRecursion.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9067/9176] Replayed ChallengeDefs.Probability.PowerCounting
+warning: ChallengeDefs/Probability/PowerCounting.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9068/9176] Replayed ChallengeDefs.Probability.HigherCumulants
+warning: ChallengeDefs/Probability/HigherCumulants.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9069/9176] Replayed ChallengeDefs.Fluctuation.MomentRecursion
+warning: ChallengeDefs/Fluctuation/MomentRecursion.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9070/9176] Replayed ChallengeDefs.Fluctuation.LinearBound
+warning: ChallengeDefs/Fluctuation/LinearBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9071/9176] Replayed ChallengeDefs.Fluctuation.SiteGamma
+warning: ChallengeDefs/Fluctuation/SiteGamma.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9072/9176] Replayed ChallengeDefs.Fluctuation.TruncatedEntries
+warning: ChallengeDefs/Fluctuation/TruncatedEntries.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9073/9176] Replayed ChallengeDefs.Fluctuation.Remainder
+warning: ChallengeDefs/Fluctuation/Remainder.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9074/9176] Replayed ChallengeDefs.Fluctuation.AveragedFunctions
+warning: ChallengeDefs/Fluctuation/AveragedFunctions.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9075/9176] Replayed ChallengeDefs.Fluctuation.AveragedSites
+warning: ChallengeDefs/Fluctuation/AveragedSites.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9076/9176] Replayed ChallengeDefs.Fluctuation.AveragedCentered
+warning: ChallengeDefs/Fluctuation/AveragedCentered.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9077/9176] Replayed ChallengeDefs.Fluctuation.Averaged
+warning: ChallengeDefs/Fluctuation/Averaged.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9078/9176] Replayed ChallengeDefs.Fluctuation.AnisotropicFunctions
+warning: ChallengeDefs/Fluctuation/AnisotropicFunctions.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9079/9176] Replayed ChallengeDefs.Fluctuation.UpsilonDerivative
+warning: ChallengeDefs/Fluctuation/UpsilonDerivative.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9080/9176] Replayed ChallengeDefs.BoundedSupport.Iteration
+warning: ChallengeDefs/BoundedSupport/Iteration.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9081/9176] Replayed ChallengeDefs.BoundedSupport.Subdomains
+warning: ChallengeDefs/BoundedSupport/Subdomains.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9082/9176] Replayed ChallengeDefs.Eigenvalues.AtomGap
+warning: ChallengeDefs/Eigenvalues/AtomGap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9083/9176] Replayed ChallengeDefs.Dyson.RealBranch
+warning: ChallengeDefs/Dyson/RealBranch.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9084/9176] Replayed ChallengeDefs.Dyson.LimitingMeasure
+warning: ChallengeDefs/Dyson/LimitingMeasure.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9085/9176] Replayed ChallengeDefs.Dyson.SupportData
+warning: ChallengeDefs/Dyson/SupportData.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9086/9176] Replayed ChallengeDefs.Dyson.ImaginaryPartCriterion
+warning: ChallengeDefs/Dyson/ImaginaryPartCriterion.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9087/9176] Replayed ChallengeDefs.Edge.AnalyticCore
+warning: ChallengeDefs/Edge/AnalyticCore.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9088/9176] Replayed ChallengeDefs.Edge.RegularEdge
+warning: ChallengeDefs/Edge/RegularEdge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9089/9176] Replayed ChallengeDefs.Edge.Derivatives
+warning: ChallengeDefs/Edge/Derivatives.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9090/9176] Replayed ChallengeDefs.Edge.Inversion
+warning: ChallengeDefs/Edge/Inversion.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9091/9176] Replayed ChallengeDefs.Edge.NearEdge
+warning: ChallengeDefs/Edge/NearEdge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9092/9176] Replayed ChallengeDefs.Edge.SupportNearEdge
+warning: ChallengeDefs/Edge/SupportNearEdge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9093/9176] Replayed ChallengeDefs.Eigenvalues.AuxiliarySupport
+warning: ChallengeDefs/Eigenvalues/AuxiliarySupport.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9094/9176] Replayed ChallengeDefs.Probability.UniformSelection
+warning: ChallengeDefs/Probability/UniformSelection.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9095/9176] Replayed ChallengeDefs.LocalLaw.Assumptions
+warning: ChallengeDefs/LocalLaw/Assumptions.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9096/9176] Replayed ChallengeDefs.Eigenvalues.AuxiliaryModel
+warning: ChallengeDefs/Eigenvalues/AuxiliaryModel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9097/9176] Replayed ChallengeDefs.Eigenvalues.FixedDistance
+warning: ChallengeDefs/Eigenvalues/FixedDistance.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9098/9176] Replayed ChallengeDefs.Truncation.Entry
+warning: ChallengeDefs/Truncation/Entry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9099/9176] Replayed ChallengeDefs.Truncation.Matrix
+warning: ChallengeDefs/Truncation/Matrix.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9100/9176] Replayed ChallengeDefs.Truncation.Transfer
+warning: ChallengeDefs/Truncation/Transfer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9101/9176] Replayed ChallengeDefs.Eigenvalues.CompressedCovariance
+warning: ChallengeDefs/Eigenvalues/CompressedCovariance.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9102/9176] Replayed ChallengeDefs.Eigenvalues.AtomInput
+warning: ChallengeDefs/Eigenvalues/AtomInput.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9103/9176] Replayed ChallengeDefs.Component.LineAboveGap
+warning: ChallengeDefs/Component/LineAboveGap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9104/9176] Replayed ChallengeDefs.Component.ExteriorBounds
+warning: ChallengeDefs/Component/ExteriorBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9105/9176] Replayed ChallengeDefs.Edge.EdgeBounds
+warning: ChallengeDefs/Edge/EdgeBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9106/9176] Replayed ChallengeDefs.Eigenvalues.OutsideLocation
+warning: ChallengeDefs/Eigenvalues/OutsideLocation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9107/9176] Replayed ChallengeDefs.Dyson.SupportDecomposition
+warning: ChallengeDefs/Dyson/SupportDecomposition.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9108/9176] Replayed ChallengeDefs.Stability.Domains
+warning: ChallengeDefs/Stability/Domains.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9109/9176] Replayed ChallengeDefs.Stability.Segments
+warning: ChallengeDefs/Stability/Segments.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9110/9176] Replayed ChallengeDefs.LocalLaw.ExteriorAnisotropic
+warning: ChallengeDefs/LocalLaw/ExteriorAnisotropic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9111/9176] Replayed ChallengeDefs.BoundedSupport.EdgeSet
+warning: ChallengeDefs/BoundedSupport/EdgeSet.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9112/9176] Replayed ChallengeDefs.Comparison.MatchedLaw
+warning: ChallengeDefs/Comparison/MatchedLaw.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9113/9176] Replayed ChallengeDefs.BoundedSupport.EdgeGrid
+warning: ChallengeDefs/BoundedSupport/EdgeGrid.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9114/9176] Replayed ChallengeDefs.Edge.QuadraticEstimate
+warning: ChallengeDefs/Edge/QuadraticEstimate.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9115/9176] Replayed ChallengeDefs.Edge.GridMoves
+warning: ChallengeDefs/Edge/GridMoves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9116/9176] Replayed ChallengeDefs.Edge.LowerBoundD
+warning: ChallengeDefs/Edge/LowerBoundD.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9117/9176] Replayed ChallengeDefs.BoundedSupport.EdgeLaw
+warning: ChallengeDefs/BoundedSupport/EdgeLaw.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9118/9176] Replayed ChallengeDefs.BoundedSupport.EdgeLawEntries
+warning: ChallengeDefs/BoundedSupport/EdgeLawEntries.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9119/9176] Replayed ChallengeDefs.Component.BulkLowerBound
+warning: ChallengeDefs/Component/BulkLowerBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9120/9176] Replayed ChallengeDefs.LocalLaw.EdgeDomain
+warning: ChallengeDefs/LocalLaw/EdgeDomain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9121/9176] Replayed ChallengeDefs.LocalLaw.BulkDomain
+warning: ChallengeDefs/LocalLaw/BulkDomain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9122/9176] Replayed ChallengeDefs.BoundedSupport.BulkAndExterior
+warning: ChallengeDefs/BoundedSupport/BulkAndExterior.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9123/9176] Replayed ChallengeDefs.SampleNorm.Interpolation
+warning: ChallengeDefs/SampleNorm/Interpolation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9124/9176] Replayed ChallengeDefs.Fluctuation.AlmostSureEntries
+warning: ChallengeDefs/Fluctuation/AlmostSureEntries.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9125/9176] Replayed ChallengeDefs.BoundedSupport.DeterministicSequences
+warning: ChallengeDefs/BoundedSupport/DeterministicSequences.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9126/9176] Replayed ChallengeDefs.BoundedSupport.SelfImprovingBulk
+warning: ChallengeDefs/BoundedSupport/SelfImprovingBulk.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9127/9176] Replayed ChallengeDefs.BoundedSupport.SelfImprovingDomain
+warning: ChallengeDefs/BoundedSupport/SelfImprovingDomain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9128/9176] Replayed ChallengeDefs.Eigenvalues.NearAtoms
+warning: ChallengeDefs/Eigenvalues/NearAtoms.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9129/9176] Replayed ChallengeDefs.Stieltjes.ClassicalLocation
+warning: ChallengeDefs/Stieltjes/ClassicalLocation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9130/9176] Replayed ChallengeDefs.Eigenvalues.Atoms
+warning: ChallengeDefs/Eigenvalues/Atoms.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9131/9176] Replayed ChallengeDefs.LocalLaw.UniformCore
+warning: ChallengeDefs/LocalLaw/UniformCore.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9132/9176] Replayed ChallengeDefs.BoundedSupport.UniformCore
+warning: ChallengeDefs/BoundedSupport/UniformCore.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9133/9176] Replayed ChallengeDefs.BoundedSupport.UniformCorollaries
+warning: ChallengeDefs/BoundedSupport/UniformCorollaries.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9134/9176] Replayed ChallengeDefs.Dyson.EquivalentDerivative
+warning: ChallengeDefs/Dyson/EquivalentDerivative.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9135/9176] Replayed ChallengeDefs.Eigenvalues.Counting
+warning: ChallengeDefs/Eigenvalues/Counting.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9136/9176] Replayed ChallengeDefs.Eigenvalues.OrderedEigenvalues
+warning: ChallengeDefs/Eigenvalues/OrderedEigenvalues.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9137/9176] Replayed ChallengeDefs.LinearStatistics.TestFunctions
+warning: ChallengeDefs/LinearStatistics/TestFunctions.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9138/9176] Replayed ChallengeDefs.LinearStatistics.Steps
+warning: ChallengeDefs/LinearStatistics/Steps.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9139/9176] Replayed ChallengeDefs.Comparison.UniformRegions
+warning: ChallengeDefs/Comparison/UniformRegions.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9140/9176] Replayed ChallengeDefs.Comparison.AveragedShortForm
+warning: ChallengeDefs/Comparison/AveragedShortForm.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9141/9176] Replayed ChallengeDefs.Comparison.TestInputs
+warning: ChallengeDefs/Comparison/TestInputs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9142/9176] Replayed ChallengeDefs.CovarianceEdge.Definitions
+warning: ChallengeDefs/CovarianceEdge/Definitions.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9143/9176] Replayed ChallengeDefs.Dyson.BoundaryValues
+warning: ChallengeDefs/Dyson/BoundaryValues.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9144/9176] Replayed ChallengeDefs.Edge.DensityFromImaginaryPart
+warning: ChallengeDefs/Edge/DensityFromImaginaryPart.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9145/9176] Replayed ChallengeDefs.Edge.SignedModel
+warning: ChallengeDefs/Edge/SignedModel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9146/9176] Replayed ChallengeDefs.Edge.SignedParameter
+warning: ChallengeDefs/Edge/SignedParameter.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9147/9176] Replayed ChallengeDefs.Examples.IidArray
+warning: ChallengeDefs/Examples/IidArray.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9148/9176] Replayed ChallengeDefs.Examples.HeavyEntry
+warning: ChallengeDefs/Examples/HeavyEntry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9149/9176] Replayed ChallengeDefs.Examples.HeavyMatrix
+warning: ChallengeDefs/Examples/HeavyMatrix.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9150/9176] Replayed ChallengeDefs.Examples.HeavyInstance
+warning: ChallengeDefs/Examples/HeavyInstance.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9151/9176] Replayed ChallengeDefs.Examples.StudentKernel
+warning: ChallengeDefs/Examples/StudentKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9152/9176] Replayed ChallengeDefs.Examples.StudentBase
+warning: ChallengeDefs/Examples/StudentBase.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9153/9176] Replayed ChallengeDefs.Examples.StudentScale
+warning: ChallengeDefs/Examples/StudentScale.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9154/9176] Replayed ChallengeDefs.Fluctuation.AnisotropicTerms
+warning: ChallengeDefs/Fluctuation/AnisotropicTerms.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9155/9176] Replayed ChallengeDefs.Fluctuation.StochasticEstimate
+warning: ChallengeDefs/Fluctuation/StochasticEstimate.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9156/9176] Replayed ChallengeDefs.Fluctuation.AlmostSureVersions
+warning: ChallengeDefs/Fluctuation/AlmostSureVersions.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9157/9176] Replayed ChallengeDefs.Fluctuation.PartialExpectation
+warning: ChallengeDefs/Fluctuation/PartialExpectation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9158/9176] Replayed ChallengeDefs.LocalLaw.UniformOutsideSpectrum
+warning: ChallengeDefs/LocalLaw/UniformOutsideSpectrum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9159/9176] Replayed ChallengeDefs.LocalLaw.EntrywiseCore
+warning: ChallengeDefs/LocalLaw/EntrywiseCore.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9160/9176] Replayed ChallengeDefs.Probability.CumulantBounds
+warning: ChallengeDefs/Probability/CumulantBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9161/9176] Replayed ChallengeDefs.Probability.HigherCumulantsAS
+warning: ChallengeDefs/Probability/HigherCumulantsAS.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9162/9176] Replayed ChallengeDefs.Ridge.Linearization
+warning: ChallengeDefs/Ridge/Linearization.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9163/9176] Replayed ChallengeDefs.Ridge.Continuation
+warning: ChallengeDefs/Ridge/Continuation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9164/9176] Replayed ChallengeDefs.Ridge.EventualConditions
+warning: ChallengeDefs/Ridge/EventualConditions.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9165/9176] Replayed ChallengeDefs.Ridge.UniformStatements
+warning: ChallengeDefs/Ridge/UniformStatements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9166/9176] Replayed ChallengeDefs.Stability.Definition
+warning: ChallengeDefs/Stability/Definition.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9167/9176] Replayed ChallengeDefs.Stability.Grid
+warning: ChallengeDefs/Stability/Grid.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9168/9176] Replayed ChallengeDefs.Stability.Bulk
+warning: ChallengeDefs/Stability/Bulk.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9169/9176] Replayed ChallengeDefs.Stability.EdgeCase
+warning: ChallengeDefs/Stability/EdgeCase.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9170/9176] Replayed ChallengeDefs.Stability.Exterior
+warning: ChallengeDefs/Stability/Exterior.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9171/9176] Replayed ChallengeDefs.Stability.Remarks
+warning: ChallengeDefs/Stability/Remarks.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9172/9176] Replayed ChallengeDefs.Stability.Step
+warning: ChallengeDefs/Stability/Step.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9173/9176] Replayed ChallengeDefs.Truncation.UniformTransferCore
+warning: ChallengeDefs/Truncation/UniformTransferCore.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9175/9176] Replayed Challenge
+warning: Challenge.lean:23:8: declaration uses `sorry`
+warning: Challenge.lean:31:8: declaration uses `sorry`
+warning: Challenge.lean:39:8: declaration uses `sorry`
+warning: Challenge.lean:47:8: declaration uses `sorry`
+warning: Challenge.lean:77:8: declaration uses `sorry`
+warning: Challenge.lean:91:8: declaration uses `sorry`
+warning: Challenge.lean:96:8: declaration uses `sorry`
+warning: Challenge.lean:103:8: declaration uses `sorry`
+warning: Challenge.lean:108:8: declaration uses `sorry`
+warning: Challenge.lean:114:8: declaration uses `sorry`
+warning: Challenge.lean:121:8: declaration uses `sorry`
+warning: Challenge.lean:131:8: declaration uses `sorry`
+warning: Challenge.lean:153:8: declaration uses `sorry`
+warning: Challenge.lean:179:8: declaration uses `sorry`
+warning: Challenge.lean:186:8: declaration uses `sorry`
+warning: Challenge.lean:191:8: declaration uses `sorry`
+warning: Challenge.lean:199:8: declaration uses `sorry`
+warning: Challenge.lean:236:8: declaration uses `sorry`
+warning: Challenge.lean:244:8: declaration uses `sorry`
+warning: Challenge.lean:250:8: declaration uses `sorry`
+warning: Challenge.lean:256:8: declaration uses `sorry`
+warning: Challenge.lean:264:8: declaration uses `sorry`
+warning: Challenge.lean:274:8: declaration uses `sorry`
+warning: Challenge.lean:302:8: declaration uses `sorry`
+warning: Challenge.lean:307:8: declaration uses `sorry`
+warning: Challenge.lean:315:8: declaration uses `sorry`
+warning: Challenge.lean:321:8: declaration uses `sorry`
+warning: Challenge.lean:334:8: declaration uses `sorry`
+warning: Challenge.lean:339:8: declaration uses `sorry`
+warning: Challenge.lean:369:8: declaration uses `sorry`
+warning: Challenge.lean:378:8: declaration uses `sorry`
+warning: Challenge.lean:410:8: declaration uses `sorry`
+warning: Challenge.lean:419:8: declaration uses `sorry`
+warning: Challenge.lean:451:8: declaration uses `sorry`
+warning: Challenge.lean:457:8: declaration uses `sorry`
+warning: Challenge.lean:472:8: declaration uses `sorry`
+warning: Challenge.lean:496:8: declaration uses `sorry`
+warning: Challenge.lean:527:8: declaration uses `sorry`
+warning: Challenge.lean:555:8: declaration uses `sorry`
+warning: Challenge.lean:563:8: declaration uses `sorry`
+warning: Challenge.lean:572:8: declaration uses `sorry`
+warning: Challenge.lean:582:8: declaration uses `sorry`
+warning: Challenge.lean:618:8: declaration uses `sorry`
+warning: Challenge.lean:627:8: declaration uses `sorry`
+warning: Challenge.lean:661:8: declaration uses `sorry`
+warning: Challenge.lean:698:8: declaration uses `sorry`
+warning: Challenge.lean:729:8: declaration uses `sorry`
+warning: Challenge.lean:760:8: declaration uses `sorry`
+warning: Challenge.lean:770:8: declaration uses `sorry`
+warning: Challenge.lean:796:8: declaration uses `sorry`
+warning: Challenge.lean:820:8: declaration uses `sorry`
+warning: Challenge.lean:844:8: declaration uses `sorry`
+warning: Challenge.lean:885:8: declaration uses `sorry`
+warning: Challenge.lean:904:8: declaration uses `sorry`
+warning: Challenge.lean:940:8: declaration uses `sorry`
+warning: Challenge.lean:950:8: declaration uses `sorry`
+warning: Challenge.lean:975:8: declaration uses `sorry`
+warning: Challenge.lean:1005:8: declaration uses `sorry`
+warning: Challenge.lean:1011:8: declaration uses `sorry`
+warning: Challenge.lean:1039:8: declaration uses `sorry`
+warning: Challenge.lean:1062:8: declaration uses `sorry`
+warning: Challenge.lean:1067:8: declaration uses `sorry`
+warning: Challenge.lean:1072:8: declaration uses `sorry`
+warning: Challenge.lean:1099:8: declaration uses `sorry`
+warning: Challenge.lean:1120:8: declaration uses `sorry`
+warning: Challenge.lean:1149:8: declaration uses `sorry`
+warning: Challenge.lean:1174:8: declaration uses `sorry`
+warning: Challenge.lean:1209:8: declaration uses `sorry`
+warning: Challenge.lean:1242:8: declaration uses `sorry`
+warning: Challenge.lean:1268:8: declaration uses `sorry`
+warning: Challenge.lean:1276:8: declaration uses `sorry`
+warning: Challenge.lean:1294:8: declaration uses `sorry`
+warning: Challenge.lean:1310:8: declaration uses `sorry`
+warning: Challenge.lean:1333:8: declaration uses `sorry`
+warning: Challenge.lean:1366:8: declaration uses `sorry`
+warning: Challenge.lean:1393:8: declaration uses `sorry`
+warning: Challenge.lean:1418:8: declaration uses `sorry`
+warning: Challenge.lean:1452:8: declaration uses `sorry`
+warning: Challenge.lean:1480:8: declaration uses `sorry`
+warning: Challenge.lean:1508:8: declaration uses `sorry`
+warning: Challenge.lean:1529:8: declaration uses `sorry`
+warning: Challenge.lean:1543:8: declaration uses `sorry`
+warning: Challenge.lean:1573:8: declaration uses `sorry`
+warning: Challenge.lean:1599:8: declaration uses `sorry`
+warning: Challenge.lean:1630:8: declaration uses `sorry`
+warning: Challenge.lean:1682:8: declaration uses `sorry`
+warning: Challenge.lean:1714:8: declaration uses `sorry`
+warning: Challenge.lean:1738:8: declaration uses `sorry`
+warning: Challenge.lean:1751:8: declaration uses `sorry`
+warning: Challenge.lean:1761:8: declaration uses `sorry`
+warning: Challenge.lean:1792:8: declaration uses `sorry`
+warning: Challenge.lean:1804:8: declaration uses `sorry`
+warning: Challenge.lean:1833:8: declaration uses `sorry`
+warning: Challenge.lean:1842:8: declaration uses `sorry`
+warning: Challenge.lean:1869:8: declaration uses `sorry`
+warning: Challenge.lean:1880:8: declaration uses `sorry`
+warning: Challenge.lean:1890:8: declaration uses `sorry`
+warning: Challenge.lean:1915:8: declaration uses `sorry`
+warning: Challenge.lean:1939:8: declaration uses `sorry`
+warning: Challenge.lean:1970:8: declaration uses `sorry`
+warning: Challenge.lean:1996:8: declaration uses `sorry`
+warning: Challenge.lean:2025:8: declaration uses `sorry`
+warning: Challenge.lean:2049:8: declaration uses `sorry`
+warning: Challenge.lean:2059:8: declaration uses `sorry`
+warning: Challenge.lean:2082:8: declaration uses `sorry`
+warning: Challenge.lean:2105:8: declaration uses `sorry`
+warning: Challenge.lean:2131:8: declaration uses `sorry`
+warning: Challenge.lean:2142:8: declaration uses `sorry`
+warning: Challenge.lean:2155:8: declaration uses `sorry`
+warning: Challenge.lean:2185:8: declaration uses `sorry`
+warning: Challenge.lean:2195:8: declaration uses `sorry`
+warning: Challenge.lean:2206:8: declaration uses `sorry`
+warning: Challenge.lean:2218:8: declaration uses `sorry`
+warning: Challenge.lean:2242:8: declaration uses `sorry`
+warning: Challenge.lean:2253:8: declaration uses `sorry`
+warning: Challenge.lean:2266:8: declaration uses `sorry`
+warning: Challenge.lean:2297:8: declaration uses `sorry`
+warning: Challenge.lean:2320:8: declaration uses `sorry`
+warning: Challenge.lean:2324:8: declaration uses `sorry`
+warning: Challenge.lean:2346:8: declaration uses `sorry`
+warning: Challenge.lean:2358:8: declaration uses `sorry`
+warning: Challenge.lean:2364:8: declaration uses `sorry`
+warning: Challenge.lean:2372:8: declaration uses `sorry`
+warning: Challenge.lean:2380:8: declaration uses `sorry`
+warning: Challenge.lean:2414:8: declaration uses `sorry`
+warning: Challenge.lean:2423:8: declaration uses `sorry`
+warning: Challenge.lean:2433:8: declaration uses `sorry`
+warning: Challenge.lean:2453:8: declaration uses `sorry`
+warning: Challenge.lean:2489:8: declaration uses `sorry`
+warning: Challenge.lean:2497:8: declaration uses `sorry`
+warning: Challenge.lean:2511:8: declaration uses `sorry`
+warning: Challenge.lean:2556:8: declaration uses `sorry`
+warning: Challenge.lean:2583:8: declaration uses `sorry`
+warning: Challenge.lean:2589:8: declaration uses `sorry`
+warning: Challenge.lean:2595:8: declaration uses `sorry`
+warning: Challenge.lean:2606:8: declaration uses `sorry`
+warning: Challenge.lean:2611:8: declaration uses `sorry`
+warning: Challenge.lean:2616:8: declaration uses `sorry`
+warning: Challenge.lean:2632:8: declaration uses `sorry`
+warning: Challenge.lean:2639:8: declaration uses `sorry`
+warning: Challenge.lean:2643:8: declaration uses `sorry`
+warning: Challenge.lean:2649:8: declaration uses `sorry`
+warning: Challenge.lean:2655:8: declaration uses `sorry`
+warning: Challenge.lean:2671:8: declaration uses `sorry`
+warning: Challenge.lean:2681:8: declaration uses `sorry`
+warning: Challenge.lean:2690:8: declaration uses `sorry`
+warning: Challenge.lean:2698:8: declaration uses `sorry`
+warning: Challenge.lean:2702:8: declaration uses `sorry`
+warning: Challenge.lean:2710:8: declaration uses `sorry`
+warning: Challenge.lean:2716:8: declaration uses `sorry`
+warning: Challenge.lean:2723:8: declaration uses `sorry`
+warning: Challenge.lean:2730:8: declaration uses `sorry`
+warning: Challenge.lean:2737:8: declaration uses `sorry`
+warning: Challenge.lean:2745:8: declaration uses `sorry`
+warning: Challenge.lean:2757:8: declaration uses `sorry`
+warning: Challenge.lean:2770:8: declaration uses `sorry`
+warning: Challenge.lean:2780:8: declaration uses `sorry`
+warning: Challenge.lean:2788:8: declaration uses `sorry`
+warning: Challenge.lean:2797:8: declaration uses `sorry`
+warning: Challenge.lean:2819:8: declaration uses `sorry`
+warning: Challenge.lean:2834:8: declaration uses `sorry`
+warning: Challenge.lean:2848:8: declaration uses `sorry`
+warning: Challenge.lean:2854:8: declaration uses `sorry`
+warning: Challenge.lean:2863:8: declaration uses `sorry`
+warning: Challenge.lean:2887:8: declaration uses `sorry`
+warning: Challenge.lean:2907:8: declaration uses `sorry`
+warning: Challenge.lean:2950:8: declaration uses `sorry`
+warning: Challenge.lean:2971:8: declaration uses `sorry`
+warning: Challenge.lean:3002:8: declaration uses `sorry`
+warning: Challenge.lean:3021:8: declaration uses `sorry`
+warning: Challenge.lean:3052:8: declaration uses `sorry`
+warning: Challenge.lean:3073:8: declaration uses `sorry`
+warning: Challenge.lean:3096:8: declaration uses `sorry`
+warning: Challenge.lean:3125:8: declaration uses `sorry`
+warning: Challenge.lean:3137:8: declaration uses `sorry`
+warning: Challenge.lean:3164:8: declaration uses `sorry`
+warning: Challenge.lean:3185:8: declaration uses `sorry`
+warning: Challenge.lean:3232:8: declaration uses `sorry`
+warning: Challenge.lean:3262:8: declaration uses `sorry`
+warning: Challenge.lean:3285:8: declaration uses `sorry`
+warning: Challenge.lean:3310:8: declaration uses `sorry`
+warning: Challenge.lean:3323:8: declaration uses `sorry`
+warning: Challenge.lean:3352:8: declaration uses `sorry`
+warning: Challenge.lean:3392:8: declaration uses `sorry`
+warning: Challenge.lean:3400:8: declaration uses `sorry`
+warning: Challenge.lean:3428:8: declaration uses `sorry`
+warning: Challenge.lean:3449:8: declaration uses `sorry`
+warning: Challenge.lean:3484:8: declaration uses `sorry`
+warning: Challenge.lean:3497:8: declaration uses `sorry`
+warning: Challenge.lean:3524:8: declaration uses `sorry`
+warning: Challenge.lean:3554:8: declaration uses `sorry`
+warning: Challenge.lean:3581:8: declaration uses `sorry`
+warning: Challenge.lean:3598:8: declaration uses `sorry`
+warning: Challenge.lean:3637:8: declaration uses `sorry`
+warning: Challenge.lean:3650:8: declaration uses `sorry`
+warning: Challenge.lean:3673:8: declaration uses `sorry`
+warning: Challenge.lean:3693:8: declaration uses `sorry`
+warning: Challenge.lean:3700:8: declaration uses `sorry`
+warning: Challenge.lean:3714:8: declaration uses `sorry`
+warning: Challenge.lean:3747:8: declaration uses `sorry`
+warning: Challenge.lean:3786:8: declaration uses `sorry`
+warning: Challenge.lean:3806:8: declaration uses `sorry`
+warning: Challenge.lean:3825:8: declaration uses `sorry`
+warning: Challenge.lean:3839:8: declaration uses `sorry`
+warning: Challenge.lean:3875:8: declaration uses `sorry`
+warning: Challenge.lean:3885:8: declaration uses `sorry`
+warning: Challenge.lean:3895:8: declaration uses `sorry`
+warning: Challenge.lean:3916:8: declaration uses `sorry`
+warning: Challenge.lean:3945:8: declaration uses `sorry`
+warning: Challenge.lean:3963:8: declaration uses `sorry`
+warning: Challenge.lean:4009:8: declaration uses `sorry`
+warning: Challenge.lean:4047:8: declaration uses `sorry`
+warning: Challenge.lean:4065:8: declaration uses `sorry`
+warning: Challenge.lean:4079:8: declaration uses `sorry`
+warning: Challenge.lean:4091:8: declaration uses `sorry`
+warning: Challenge.lean:4132:8: declaration uses `sorry`
+warning: Challenge.lean:4139:8: declaration uses `sorry`
+warning: Challenge.lean:4147:8: declaration uses `sorry`
+warning: Challenge.lean:4156:8: declaration uses `sorry`
+warning: Challenge.lean:4166:8: declaration uses `sorry`
+warning: Challenge.lean:4175:8: declaration uses `sorry`
+warning: Challenge.lean:4187:8: declaration uses `sorry`
+warning: Challenge.lean:4215:8: declaration uses `sorry`
+warning: Challenge.lean:4230:8: declaration uses `sorry`
+warning: Challenge.lean:4248:8: declaration uses `sorry`
+warning: Challenge.lean:4283:8: declaration uses `sorry`
+warning: Challenge.lean:4302:8: declaration uses `sorry`
+warning: Challenge.lean:4333:8: declaration uses `sorry`
+warning: Challenge.lean:4353:8: declaration uses `sorry`
+warning: Challenge.lean:4386:8: declaration uses `sorry`
+warning: Challenge.lean:4416:8: declaration uses `sorry`
+warning: Challenge.lean:4446:8: declaration uses `sorry`
+warning: Challenge.lean:4458:8: declaration uses `sorry`
+warning: Challenge.lean:4470:8: declaration uses `sorry`
+warning: Challenge.lean:4481:8: declaration uses `sorry`
+warning: Challenge.lean:4490:8: declaration uses `sorry`
+warning: Challenge.lean:4516:8: declaration uses `sorry`
+warning: Challenge.lean:4524:8: declaration uses `sorry`
+warning: Challenge.lean:4531:8: declaration uses `sorry`
+warning: Challenge.lean:4555:8: declaration uses `sorry`
+warning: Challenge.lean:4578:8: declaration uses `sorry`
+warning: Challenge.lean:4621:8: declaration uses `sorry`
+warning: Challenge.lean:4632:8: declaration uses `sorry`
+warning: Challenge.lean:4652:8: declaration uses `sorry`
+warning: Challenge.lean:4680:8: declaration uses `sorry`
+warning: Challenge.lean:4686:8: declaration uses `sorry`
+warning: Challenge.lean:4709:8: declaration uses `sorry`
+warning: Challenge.lean:4730:8: declaration uses `sorry`
+warning: Challenge.lean:4755:8: declaration uses `sorry`
+warning: Challenge.lean:4787:8: declaration uses `sorry`
+warning: Challenge.lean:4841:8: declaration uses `sorry`
+warning: Challenge.lean:4876:8: declaration uses `sorry`
+warning: Challenge.lean:4909:8: declaration uses `sorry`
+warning: Challenge.lean:4924:8: declaration uses `sorry`
+warning: Challenge.lean:4937:8: declaration uses `sorry`
+warning: Challenge.lean:4969:8: declaration uses `sorry`
+warning: Challenge.lean:4986:8: declaration uses `sorry`
+warning: Challenge.lean:5016:8: declaration uses `sorry`
+warning: Challenge.lean:5034:8: declaration uses `sorry`
+warning: Challenge.lean:5061:8: declaration uses `sorry`
+warning: Challenge.lean:5072:8: declaration uses `sorry`
+warning: Challenge.lean:5083:8: declaration uses `sorry`
+warning: Challenge.lean:5094:8: declaration uses `sorry`
+Build completed successfully (9176 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, AnisotropicLocalLaws.whp_iff, AnisotropicLocalLaws.EntryTailControl.of_moments, AnisotropicLocalLaws.ex_c1, AnisotropicLocalLaws.ex_c4, AnisotropicLocalLaws.ex_moments, AnisotropicLocalLaws.ex_no_truncation, AnisotropicLocalLaws.exZ_of_not_truncated, AnisotropicLocalLaws.exK_eq, AnisotropicLocalLaws.fixed_law_support, AnisotropicLocalLaws.ModelSeq.fixed_law, AnisotropicLocalLaws.student_modelSeq, AnisotropicLocalLaws.student_nonvacuous, AnisotropicLocalLaws.student_heavy, AnisotropicLocalLaws.studentBase_density, AnisotropicLocalLaws.student_c1_c4, AnisotropicLocalLaws.abs_exG_le, AnisotropicLocalLaws.pencil_split, AnisotropicLocalLaws.pencil_isUnit, AnisotropicLocalLaws.J_block, AnisotropicLocalLaws.blk11_J, AnisotropicLocalLaws.detLaw_atoms_and_density, AnisotropicLocalLaws.detLaw_cdf_continuous, AnisotropicLocalLaws.detLaw_atom_mass, AnisotropicLocalLaws.atom_pos_iff, AnisotropicLocalLaws.density_regular, AnisotropicLocalLaws.gap_image_bijOn, AnisotropicLocalLaws.mem_domPlus_near_atom, AnisotropicLocalLaws.tendsto_xReal_atom, AnisotropicLocalLaws.atom_isolated, AnisotropicLocalLaws.decomposition_support_density, AnisotropicLocalLaws.full_spectrum_uniform, AnisotropicLocalLaws.edge_uniform, AnisotropicLocalLaws.bulk_uniform, AnisotropicLocalLaws.exterior_uniform, AnisotropicLocalLaws.entrywise_full_spectrum_uniform, AnisotropicLocalLaws.entrywise_edge_uniform_exists, AnisotropicLocalLaws.entrywise_bulk_uniform, AnisotropicLocalLaws.entrywise_exterior_uniform, AnisotropicLocalLaws.entrywise_outside_spectrum_uniform, AnisotropicLocalLaws.atom_isolation_uniform, AnisotropicLocalLaws.eigenvalues_near_support_uniform, AnisotropicLocalLaws.rigidity_right_uniform, AnisotropicLocalLaws.rigidity_left_uniform, AnisotropicLocalLaws.as_extreme_right, AnisotropicLocalLaws.as_extreme_left, AnisotropicLocalLaws.le_eigCount_iff, AnisotropicLocalLaws.gap_count_uniform_without_regularity, AnisotropicLocalLaws.outside_spectrum_uniform, AnisotropicLocalLaws.lss_rate_uniform, AnisotropicLocalLaws.lss_rate_sdom_uniform, AnisotropicLocalLaws.ridge_regularized_uniform, AnisotropicLocalLaws.ridge_regularized_of_model, AnisotropicLocalLaws.ridge_support, AnisotropicLocalLaws.ridge_resolvent, AnisotropicLocalLaws.ridgeQ_not_resolvent, AnisotropicLocalLaws.global_bounds, AnisotropicLocalLaws.perturbation_bounds, AnisotropicLocalLaws.regular_edge_bounds, AnisotropicLocalLaws.regular_edge_side, AnisotropicLocalLaws.bulk_ext_bounds_i, AnisotropicLocalLaws.bulk_ext_bounds_ii, AnisotropicLocalLaws.stability_edge, AnisotropicLocalLaws.stability_bulk, AnisotropicLocalLaws.stability_out, AnisotropicLocalLaws.as_support_i, AnisotropicLocalLaws.as_support_ii, AnisotropicLocalLaws.SDom.sum, AnisotropicLocalLaws.SDom.mul, AnisotropicLocalLaws.SDom.expectation, AnisotropicLocalLaws.sDom_const_iff, AnisotropicLocalLaws.moment_criterion_max_eventual, AnisotropicLocalLaws.moment_max_empty, AnisotropicLocalLaws.EntriesAS.kappa_bound_three, AnisotropicLocalLaws.EntriesAS.kappa_bound_four, AnisotropicLocalLaws.EntriesAS.kappa_eq_cumulant, AnisotropicLocalLaws.ModelSeq.norm_Z_general_i, AnisotropicLocalLaws.ModelSeq.norm_Z_general, AnisotropicLocalLaws.norm_interp_le, AnisotropicLocalLaws.cumulant_expansion_of_finite, AnisotropicLocalLaws.cumulant_expansion_of_finite_real, AnisotropicLocalLaws.ward_identity, AnisotropicLocalLaws.imJ_posSemidef, AnisotropicLocalLaws.ward_general, AnisotropicLocalLaws.J_hasDerivAt_z, AnisotropicLocalLaws.norm_J_le, AnisotropicLocalLaws.DetBounds.im_Pi, AnisotropicLocalLaws.im_Pi_eq, AnisotropicLocalLaws.ModelDet.detBounds, AnisotropicLocalLaws.monotone_eta_explicit, AnisotropicLocalLaws.Standing.ward_type, AnisotropicLocalLaws.Model.standing, AnisotropicLocalLaws.Standing.product_one_F, AnisotropicLocalLaws.Standing.product_two_F, AnisotropicLocalLaws.Standing.product_three_F, AnisotropicLocalLaws.Standing.derivative_bound_i, AnisotropicLocalLaws.Standing.derivative_bound_ii, AnisotropicLocalLaws.Pi_MDE_all, AnisotropicLocalLaws.Pi_MDE, AnisotropicLocalLaws.perturbed_dyson_i, AnisotropicLocalLaws.perturbed_dyson_i_11, AnisotropicLocalLaws.blk11_J_eq_G, AnisotropicLocalLaws.perturbed_dyson_i_22, AnisotropicLocalLaws.perturbed_dyson_all, AnisotropicLocalLaws.perturbed_dyson_ii, AnisotropicLocalLaws.perturbed_dyson_ii_q, AnisotropicLocalLaws.perturbed_dyson_iii, AnisotropicLocalLaws.gamma_o_XJ, AnisotropicLocalLaws.gamma_o_Ups_two, AnisotropicLocalLaws.gamma_o_Ups_one, AnisotropicLocalLaws.gamma_o_bound, AnisotropicLocalLaws.Gamo_entry_eq, AnisotropicLocalLaws.Standing.product_two, AnisotropicLocalLaws.ninv_nrho, AnisotropicLocalLaws.QAss.Gamo_entry, AnisotropicLocalLaws.integral_version, AnisotropicLocalLaws.Gamo_J_row2, AnisotropicLocalLaws.Model.stochastic_estimate_as, AnisotropicLocalLaws.stochastic_estimate, AnisotropicLocalLaws.TruncAS.version, AnisotropicLocalLaws.Model.averaged_Ups_as, AnisotropicLocalLaws.residual_bounds, AnisotropicLocalLaws.Model.residual_event, AnisotropicLocalLaws.self_improving, AnisotropicLocalLaws.Model.congr_version, AnisotropicLocalLaws.trunc_bddLaw_ext_uniform, AnisotropicLocalLaws.trunc_bddLaw_strip_uniform, AnisotropicLocalLaws.trunc_bddLaw_bulk_uniform, AnisotropicLocalLaws.truncated_edge_uniform, AnisotropicLocalLaws.truncated_edge_large_as, AnisotropicLocalLaws.truncated_bulk_uniform, AnisotropicLocalLaws.truncated_exterior_uniform, AnisotropicLocalLaws.truncated_common_uniform, AnisotropicLocalLaws.cancellation_a, AnisotropicLocalLaws.cancellation_b, AnisotropicLocalLaws.cancellation_c, AnisotropicLocalLaws.moment_reduction, AnisotropicLocalLaws.higher_cumulants_i, AnisotropicLocalLaws.higher_cumulants_ii, AnisotropicLocalLaws.higher_cumulants_ii_cases, AnisotropicLocalLaws.act_cases, AnisotropicLocalLaws.famW_keep_one, AnisotropicLocalLaws.QAss.Upsilon_derivative, AnisotropicLocalLaws.QAss.aniso_terms_i, AnisotropicLocalLaws.ModelDet.qAss, AnisotropicLocalLaws.QAss.aniso_terms_ii, AnisotropicLocalLaws.QAss.aniso_terms_iii, AnisotropicLocalLaws.Q_bounds_i, AnisotropicLocalLaws.Model.Q_bounds_i, AnisotropicLocalLaws.Model.Q_bounds_ii, AnisotropicLocalLaws.SDom.of_version, AnisotropicLocalLaws.transfer_edge_models_uniform, AnisotropicLocalLaws.transfer_bulk_models_uniform, AnisotropicLocalLaws.transfer_exterior_models_uniform, AnisotropicLocalLaws.transfer_common_models_uniform, AnisotropicLocalLaws.moment_matching, AnisotropicLocalLaws.IidEntries.moment_matching_gen, AnisotropicLocalLaws.NormalizedEntry.exists_partner, AnisotropicLocalLaws.normalized_four_moment_partner, AnisotropicLocalLaws.comparison_uniform, AnisotropicLocalLaws.comparison_general_uniform_edge, AnisotropicLocalLaws.comparison_general_uniform_ext, AnisotropicLocalLaws.comparison_general_uniform_bulk, AnisotropicLocalLaws.compErr_le_shortErr, AnisotropicLocalLaws.averaged_short_uniform_edge, AnisotropicLocalLaws.averaged_short_uniform_ext, AnisotropicLocalLaws.averaged_short_uniform_bulk, AnisotropicLocalLaws.outside_location, AnisotropicLocalLaws.regularModel_detLaw, AnisotropicLocalLaws.ModelSeq.regularModel, AnisotropicLocalLaws.suppInput_detLaw, AnisotropicLocalLaws.outside_location_gStable, AnisotropicLocalLaws.fixed_distance_class, AnisotropicLocalLaws.atom_gap_detLaw, AnisotropicLocalLaws.compressed_covariance_class, AnisotropicLocalLaws.one_sided_right_uniform, AnisotropicLocalLaws.one_sided_left_uniform, AnisotropicLocalLaws.Pi_derivative, AnisotropicLocalLaws.norm_deriv_mdet_le, AnisotropicLocalLaws.stab_step_bulk, AnisotropicLocalLaws.stab_step_out, AnisotropicLocalLaws.edge_descent, AnisotropicLocalLaws.edgeStep_step_selected, AnisotropicLocalLaws.EdgeData.im_le, AnisotropicLocalLaws.GStableAt.im_bound, AnisotropicLocalLaws.stab_iterate_bulk, AnisotropicLocalLaws.stab_iterate_out, AnisotropicLocalLaws.edgeStep_quadratic_wrong_root, AnisotropicLocalLaws.IsStieltjesOf.lip_vert, AnisotropicLocalLaws.EdgeData.P_move, AnisotropicLocalLaws.EdgeData.edge_quadratic, AnisotropicLocalLaws.edge_induction, AnisotropicLocalLaws.edge_atom_separation_detLaw, AnisotropicLocalLaws.density_regular_near_eigenvalue, AnisotropicLocalLaws.R_perturbation_model, AnisotropicLocalLaws.R_perturbation, AnisotropicLocalLaws.interval_in_D, AnisotropicLocalLaws.Imh_criterion, AnisotropicLocalLaws.edge_regularity_equivalent, AnisotropicLocalLaws.component_atom_distance, AnisotropicLocalLaws.regBulk_density_lower, AnisotropicLocalLaws.small_imh_large_density, AnisotropicLocalLaws.signed_trim_density, AnisotropicLocalLaws.mdet_spec, AnisotropicLocalLaws.existsUnique_solvesDyson, AnisotropicLocalLaws.edge_uniform_exists, AnisotropicLocalLaws.norm_Z_general_sharp, AnisotropicLocalLaws.norm_Z_general_const, AnisotropicLocalLaws.ridge_identity, AnisotropicLocalLaws.ridgeQ_eq, AnisotropicLocalLaws.comparison_uniform_ext, AnisotropicLocalLaws.comparison_uniform_bulk, AnisotropicLocalLaws.decomposition_support_endpoints, AnisotropicLocalLaws.residual_bounds_as, AnisotropicLocalLaws.Model.residual_event_as, AnisotropicLocalLaws.self_improving_as, AnisotropicLocalLaws.QAssAS.Upsilon_derivative_as, AnisotropicLocalLaws.QAssAS.aniso_terms_i_as, AnisotropicLocalLaws.QAssAS.aniso_terms_ii_as, AnisotropicLocalLaws.QAssAS.aniso_terms_iii_as, AnisotropicLocalLaws.ModelDet.qAss_as, AnisotropicLocalLaws.Model.Q_bounds_ii_as, AnisotropicLocalLaws.QAssAS.Gamo_entry_as, AnisotropicLocalLaws.gamma_o_XJ_as, AnisotropicLocalLaws.gamma_o_Ups_two_as, AnisotropicLocalLaws.gamma_o_Ups_one_as, AnisotropicLocalLaws.gamma_o_bound_as, AnisotropicLocalLaws.ModelDet.aniso_terms_as, AnisotropicLocalLaws.ModelDet.aniso_terms_iii_as, AnisotropicLocalLaws.higher_cumulants_i_as, AnisotropicLocalLaws.higher_cumulants_ii_as, AnisotropicLocalLaws.higher_cumulants_ii_cases_as, AnisotropicLocalLaws.SDom_def, AnisotropicLocalLaws.ODom_def, AnisotropicLocalLaws.ODomMat_def, AnisotropicLocalLaws.DDom_def, AnisotropicLocalLaws.WHP_def, AnisotropicLocalLaws.EntryTailControl_def, AnisotropicLocalLaws.HeavyLaw_def, AnisotropicLocalLaws.exK_def, AnisotropicLocalLaws.exS2_def, AnisotropicLocalLaws.exG_def, AnisotropicLocalLaws.exZ_def, AnisotropicLocalLaws.originalPencil_def, AnisotropicLocalLaws.IsRegularEdge_def, AnisotropicLocalLaws.RegBulk_def, AnisotropicLocalLaws.Ibulk_def, AnisotropicLocalLaws.PiOf_def, AnisotropicLocalLaws.Pimat_def, AnisotropicLocalLaws.mdet_def, AnisotropicLocalLaws.ResidLe_def, AnisotropicLocalLaws.IsStieltjesOf_def, AnisotropicLocalLaws.segSet_def, AnisotropicLocalLaws.GStableAt_def, AnisotropicLocalLaws.GStable_def, AnisotropicLocalLaws.IidEntries_def, AnisotropicLocalLaws.IidAS_def, AnisotropicLocalLaws.interpM_def, AnisotropicLocalLaws.TruncAt_def, AnisotropicLocalLaws.SiteBounds_def, AnisotropicLocalLaws.SiteDataAS_def, AnisotropicLocalLaws.cumulantOrder_def, AnisotropicLocalLaws.RegularModel_def, AnisotropicLocalLaws.piDerC_def, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+⚠ [9045/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.SchurComplement
+warning: AnisotropicLocalLaws/LinearAlgebra/SchurComplement.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/SchurComplement.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9046/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.CovarianceContraction
+warning: AnisotropicLocalLaws/LinearAlgebra/CovarianceContraction.lean: imports `Mathlib.Data.Matrix.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/CovarianceContraction.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/CovarianceContraction.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9047/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.InverseDifference
+warning: AnisotropicLocalLaws/LinearAlgebra/InverseDifference.lean: imports `Mathlib.LinearAlgebra.Matrix.ConjTranspose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9048/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.ProjectedWard
+warning: AnisotropicLocalLaws/LinearAlgebra/ProjectedWard.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9050/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.PencilEnergy
+warning: AnisotropicLocalLaws/LinearAlgebra/PencilEnergy.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/PencilEnergy.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9051/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.PencilNorm
+warning: AnisotropicLocalLaws/LinearAlgebra/PencilNorm.lean: imports `Mathlib.Analysis.Matrix.Hermitian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9052/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.ResolventCalculus
+warning: AnisotropicLocalLaws/LinearAlgebra/ResolventCalculus.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/ResolventCalculus.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/ResolventCalculus.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/ResolventCalculus.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/ResolventCalculus.lean: imports `Mathlib.Analysis.Calculus.IteratedDeriv.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9053/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.ResolventChain
+warning: AnisotropicLocalLaws/LinearAlgebra/ResolventChain.lean: imports `Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/ResolventChain.lean: imports `Mathlib.Analysis.Normed.Module.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9060/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.TraceFrobenius
+warning: AnisotropicLocalLaws/LinearAlgebra/TraceFrobenius.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9061/9081] Replayed AnisotropicLocalLaws.Probability.ThreePointLaw
+warning: AnisotropicLocalLaws/Probability/ThreePointLaw.lean: imports `Mathlib.Analysis.Calculus.Deriv.Shift` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/ThreePointLaw.lean: imports `Mathlib.LinearAlgebra.Matrix.Charpoly.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9063/9081] Replayed AnisotropicLocalLaws.Resolvent.Identities
+warning: AnisotropicLocalLaws/Resolvent/Identities.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Resolvent/Identities.lean: imports `Mathlib.Probability.Independence.Integration` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9065/9081] Replayed AnisotropicLocalLaws.LinearAlgebra.GapInverse
+warning: AnisotropicLocalLaws/LinearAlgebra/GapInverse.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/GapInverse.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/GapInverse.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/GapInverse.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9066/9312] Replayed AnisotropicLocalLaws.Stieltjes.StieltjesTransform
+warning: AnisotropicLocalLaws/Stieltjes/StieltjesTransform.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/StieltjesTransform.lean: imports `Mathlib.MeasureTheory.Measure.ResolventTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9067/9312] Replayed AnisotropicLocalLaws.Stieltjes.CauchyTransform
+warning: AnisotropicLocalLaws/Stieltjes/CauchyTransform.lean: imports `Mathlib.MeasureTheory.Integral.PeakFunction` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/CauchyTransform.lean: imports `Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/CauchyTransform.lean: imports `Mathlib.Probability.Distributions.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/CauchyTransform.lean: imports `Mathlib.Probability.Moments.Variance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9068/9312] Replayed AnisotropicLocalLaws.Stieltjes.PoissonKernel
+warning: AnisotropicLocalLaws/Stieltjes/PoissonKernel.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/PoissonKernel.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/PoissonKernel.lean: imports `Mathlib.Probability.Distributions.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9069/9312] Replayed AnisotropicLocalLaws.Stieltjes.SpectralPoisson
+warning: AnisotropicLocalLaws/Stieltjes/SpectralPoisson.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/SpectralPoisson.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/SpectralPoisson.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9070/9312] Replayed AnisotropicLocalLaws.LinearAlgebra.RealNoiseNorm
+warning: AnisotropicLocalLaws/LinearAlgebra/RealNoiseNorm.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealNoiseNorm.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealNoiseNorm.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealNoiseNorm.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealNoiseNorm.lean: imports `Mathlib.MeasureTheory.Measure.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9071/9312] Replayed AnisotropicLocalLaws.Probability.LeibnizCount
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean: imports `Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean: imports `Mathlib.Analysis.MeanInequalitiesPow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean: imports `Mathlib.Data.Nat.Choose.Multinomial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean:70:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean:109:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean:109:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean:117:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/Probability/LeibnizCount.lean:117:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9072/9312] Replayed AnisotropicLocalLaws.SampleNorm.Deletion
+warning: AnisotropicLocalLaws/SampleNorm/Deletion.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9073/9312] Replayed AnisotropicLocalLaws.SampleNorm.LogOrderAsymptotics
+warning: AnisotropicLocalLaws/SampleNorm/LogOrderAsymptotics.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9074/9312] Replayed AnisotropicLocalLaws.SampleNorm.LogarithmicOrder
+warning: AnisotropicLocalLaws/SampleNorm/LogarithmicOrder.lean: imports `Mathlib.Algebra.Order.Round` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/SampleNorm/LogarithmicOrder.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9075/9312] Replayed AnisotropicLocalLaws.SampleNorm.WalkCountMajorant
+warning: AnisotropicLocalLaws/SampleNorm/WalkCountMajorant.lean: imports `Mathlib.Algebra.Order.Field.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/SampleNorm/WalkCountMajorant.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/SampleNorm/WalkCountMajorant.lean: imports `Mathlib.Data.Nat.Choose.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9076/9312] Replayed AnisotropicLocalLaws.SampleNorm.LogOrderChain
+warning: AnisotropicLocalLaws/SampleNorm/LogOrderChain.lean:25:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9077/9312] Replayed AnisotropicLocalLaws.Probability.MomentPartner
+warning: AnisotropicLocalLaws/Probability/MomentPartner.lean: imports `Mathlib.MeasureTheory.Function.L1Space.Integrable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/MomentPartner.lean: imports `Mathlib.Probability.ProbabilityMassFunction.Integrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/MomentPartner.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/MomentPartner.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/MomentPartner.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9078/9312] Replayed AnisotropicLocalLaws.Probability.MomentNormalization
+warning: AnisotropicLocalLaws/Probability/MomentNormalization.lean: imports `Mathlib.Tactic.IntervalCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9079/9312] Replayed AnisotropicLocalLaws.Probability.CutoffMoments
+warning: AnisotropicLocalLaws/Probability/CutoffMoments.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/CutoffMoments.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9081/9312] Replayed AnisotropicLocalLaws.SampleNorm.Dilation
+warning: AnisotropicLocalLaws/SampleNorm/Dilation.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9082/9312] Replayed AnisotropicLocalLaws.SampleNorm.Markov
+warning: AnisotropicLocalLaws/SampleNorm/Markov.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9083/9312] Replayed AnisotropicLocalLaws.SampleNorm.WalkExpansion
+warning: AnisotropicLocalLaws/SampleNorm/WalkExpansion.lean: imports `Mathlib.Probability.Independence.Integration` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9084/9312] Replayed AnisotropicLocalLaws.SampleNorm.WalkTraceExpectation
+warning: AnisotropicLocalLaws/SampleNorm/WalkTraceExpectation.lean:128:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkTraceExpectation.lean:130:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkTraceExpectation.lean:131:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkTraceExpectation.lean:139:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkTraceExpectation.lean:139:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9085/9312] Replayed AnisotropicLocalLaws.SampleNorm.WalkWeight
+warning: AnisotropicLocalLaws/SampleNorm/WalkWeight.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9086/9312] Replayed AnisotropicLocalLaws.SampleNorm.WalkShapeCount
+warning: AnisotropicLocalLaws/SampleNorm/WalkShapeCount.lean:191:63: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkShapeCount.lean:197:63: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkShapeCount.lean:212:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkShapeCount.lean:570:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkShapeCount.lean:598:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkShapeCount.lean:606:55: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9089/9312] Replayed AnisotropicLocalLaws.LinearAlgebra.RealMapNorm
+warning: AnisotropicLocalLaws/LinearAlgebra/RealMapNorm.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealMapNorm.lean: imports `Mathlib.Analysis.InnerProductSpace.LinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealMapNorm.lean: imports `Mathlib.Analysis.MeanInequalitiesPow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealMapNorm.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealMapNorm.lean: imports `Mathlib.Probability.IdentDistrib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealMapNorm.lean: imports `Mathlib.Probability.Independence.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/RealMapNorm.lean: imports `Mathlib.Probability.ProbabilityMassFunction.Integrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9090/9312] Replayed AnisotropicLocalLaws.Probability.StochasticDomination
+warning: AnisotropicLocalLaws/Probability/StochasticDomination.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/StochasticDomination.lean: imports `Mathlib.LinearAlgebra.Matrix.DotProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/StochasticDomination.lean: imports `Mathlib.MeasureTheory.Function.L2Space` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/StochasticDomination.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9094/9312] Replayed AnisotropicLocalLaws.Probability.CumulantRecursion
+warning: AnisotropicLocalLaws/Probability/CumulantRecursion.lean: imports `Mathlib.Probability.Moments.MGFAnalytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9095/9312] Replayed AnisotropicLocalLaws.LinearAlgebra.ScalarHeight
+warning: AnisotropicLocalLaws/LinearAlgebra/ScalarHeight.lean: imports `Mathlib.Analysis.InnerProductSpace.LinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9097/9312] Replayed AnisotropicLocalLaws.LinearAlgebra.HeightFamily
+warning: AnisotropicLocalLaws/LinearAlgebra/HeightFamily.lean: imports `Mathlib.Analysis.Normed.Module.Normalize` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/HeightFamily.lean: imports `Mathlib.MeasureTheory.OuterMeasure.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9098/9312] Replayed AnisotropicLocalLaws.SampleNorm.WalkCount
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:44:36: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [openVertices, Sym2.mem_iff, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:98:10: This simp argument is unused:
+  Finset.card_insert_eq_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hu, hf, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:98:50: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:98:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:120:17: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:129:12: This simp argument is unused:
+  Finset.card_insert_eq_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [huR, hwR, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:194:24: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:207:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:207:48: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:207:19: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [false_and, if_false, h2, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:207:23: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, if_false, h2, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:207:34: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, false_and, h2, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:219:10: This simp argument is unused:
+  Finset.sum_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:222:10: This simp argument is unused:
+  Finset.sum_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:239:41: Variable name `P` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _P
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:413:27: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:549:23: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [activeEdges]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AnisotropicLocalLaws/SampleNorm/WalkCount.lean:894:29: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9100/9490] Replayed AnisotropicLocalLaws.Probability.PolynomialNet
+warning: AnisotropicLocalLaws/Probability/PolynomialNet.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9103/9490] Replayed AnisotropicLocalLaws.Ridge.CauchyFormula
+warning: AnisotropicLocalLaws/Ridge/CauchyFormula.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Ridge/CauchyFormula.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Ridge/CauchyFormula.lean: imports `Mathlib.MeasureTheory.Integral.CircleIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9105/9490] Replayed AnisotropicLocalLaws.Dyson.CompactDecomposition
+warning: AnisotropicLocalLaws/Dyson/CompactDecomposition.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9106/9490] Replayed AnisotropicLocalLaws.Dyson.TraceFunctional
+warning: AnisotropicLocalLaws/Dyson/TraceFunctional.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9107/9490] Replayed AnisotropicLocalLaws.Dyson.EdgeCoefficients
+warning: AnisotropicLocalLaws/Dyson/EdgeCoefficients.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9108/9490] Replayed AnisotropicLocalLaws.Dyson.EdgeBranch
+warning: AnisotropicLocalLaws/Dyson/EdgeBranch.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9109/9490] Replayed AnisotropicLocalLaws.LinearAlgebra.ScalarNet
+warning: AnisotropicLocalLaws/LinearAlgebra/ScalarNet.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9110/9490] Replayed AnisotropicLocalLaws.LinearAlgebra.Diagonalization
+warning: AnisotropicLocalLaws/LinearAlgebra/Diagonalization.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9113/9490] Replayed AnisotropicLocalLaws.Dyson.EdgeKernel
+warning: AnisotropicLocalLaws/Dyson/EdgeKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9116/9490] Replayed AnisotropicLocalLaws.Stieltjes.EmpiricalMeasure
+warning: AnisotropicLocalLaws/Stieltjes/EmpiricalMeasure.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9117/9490] Replayed AnisotropicLocalLaws.Stieltjes.Density
+warning: AnisotropicLocalLaws/Stieltjes/Density.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/Density.lean:102:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AnisotropicLocalLaws/Stieltjes/Density.lean:126:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/Stieltjes/Density.lean:126:46: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AnisotropicLocalLaws/Stieltjes/Density.lean:130:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/Stieltjes/Density.lean:130:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/Stieltjes/Density.lean:135:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9118/9490] Replayed AnisotropicLocalLaws.Dyson.GlobalSolution
+warning: AnisotropicLocalLaws/Dyson/GlobalSolution.lean: imports `Mathlib.Analysis.Complex.LocallyUniformLimit` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9119/9490] Replayed AnisotropicLocalLaws.Stieltjes.HerglotzRepresentation
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean: imports `Mathlib.Analysis.Complex.OpenMapping` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean: imports `Mathlib.Analysis.Complex.Poisson` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean: imports `Mathlib.MeasureTheory.Measure.Prokhorov` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean:169:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean:199:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean:205:30: `isCompact_setOf_finiteMeasure_le_of_isCompact` has been deprecated: Use `isCompact_setOfPred_finiteMeasure_le_of_isCompact` instead
+
+Hint: Replace the deprecated name:
+  isCompact_setOfP̲r̲e̲d̲_finiteMeasure_le_of_isCompact
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean:211:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean:449:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean:450:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean:488:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean:491:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AnisotropicLocalLaws/Stieltjes/HerglotzRepresentation.lean:617:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9120/9490] Replayed AnisotropicLocalLaws.Dyson.Existence
+warning: AnisotropicLocalLaws/Dyson/Existence.lean:1037:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9121/9490] Replayed AnisotropicLocalLaws.LinearAlgebra.HermitianEigenvalueBound
+warning: AnisotropicLocalLaws/LinearAlgebra/HermitianEigenvalueBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9122/9490] Replayed AnisotropicLocalLaws.LinearAlgebra.RealComplexNorm
+warning: AnisotropicLocalLaws/LinearAlgebra/RealComplexNorm.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9123/9490] Replayed AnisotropicLocalLaws.LinearAlgebra.ScalarNetSpectrum
+warning: AnisotropicLocalLaws/LinearAlgebra/ScalarNetSpectrum.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/LinearAlgebra/ScalarNetSpectrum.lean: imports `Mathlib.Topology.MetricSpace.Contracting` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9128/9490] Replayed AnisotropicLocalLaws.Probability.Lyapunov
+warning: AnisotropicLocalLaws/Probability/Lyapunov.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/Lyapunov.lean:57:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9129/9490] Replayed AnisotropicLocalLaws.Probability.PowerCounting
+warning: AnisotropicLocalLaws/Probability/PowerCounting.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Probability/PowerCounting.lean:98:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: AnisotropicLocalLaws/Probability/PowerCounting.lean:250:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9147/9490] Replayed AnisotropicLocalLaws.LinearAlgebra.TraceDifference
+warning: AnisotropicLocalLaws/LinearAlgebra/TraceDifference.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9148/9490] Replayed AnisotropicLocalLaws.LinearAlgebra.EigenvalueNorm
+warning: AnisotropicLocalLaws/LinearAlgebra/EigenvalueNorm.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9149/9490] Replayed AnisotropicLocalLaws.Probability.MomentHolder
+warning: AnisotropicLocalLaws/Probability/MomentHolder.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9150/9490] Replayed AnisotropicLocalLaws.Probability.ScalarExpansion
+warning: AnisotropicLocalLaws/Probability/ScalarExpansion.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9185/9490] Replayed AnisotropicLocalLaws.Edge.AnalyticCore
+warning: AnisotropicLocalLaws/Edge/AnalyticCore.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9192/9490] Replayed AnisotropicLocalLaws.LocalLaw.Assumptions
+warning: AnisotropicLocalLaws/LocalLaw/Assumptions.lean: imports `Mathlib.MeasureTheory.Integral.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9216/9490] Replayed AnisotropicLocalLaws.Comparison.SelfConsistent
+warning: AnisotropicLocalLaws/Comparison/SelfConsistent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9238/9490] Replayed AnisotropicLocalLaws.LinearStatistics.TestFunctions
+warning: AnisotropicLocalLaws/LinearStatistics/TestFunctions.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9241/9490] Replayed AnisotropicLocalLaws.CovarianceEdge.SmallCurvature
+warning: AnisotropicLocalLaws/CovarianceEdge/SmallCurvature.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9248/9490] Replayed AnisotropicLocalLaws.Edge.InternalCubic
+warning: AnisotropicLocalLaws/Edge/InternalCubic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9251/9490] Replayed AnisotropicLocalLaws.Probability.CumulantBounds
+warning: AnisotropicLocalLaws/Probability/CumulantBounds.lean: imports `Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9257/9490] Replayed AnisotropicLocalLaws.Ridge.Linearization
+warning: AnisotropicLocalLaws/Ridge/Linearization.lean: imports `Mathlib.Analysis.Matrix.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnisotropicLocalLaws/Ridge/Linearization.lean: imports `Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9440/9490] Replayed AnisotropicLocalLaws.Examples.StudentKernel
+warning: AnisotropicLocalLaws/Examples/StudentKernel.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9461/9490] Replayed AnisotropicLocalLaws.Probability.MaximumBounds
+warning: AnisotropicLocalLaws/Probability/MaximumBounds.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (9490 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, AnisotropicLocalLaws.whp_iff, AnisotropicLocalLaws.EntryTailControl.of_moments, AnisotropicLocalLaws.ex_c1, AnisotropicLocalLaws.ex_c4, AnisotropicLocalLaws.ex_moments, AnisotropicLocalLaws.ex_no_truncation, AnisotropicLocalLaws.exZ_of_not_truncated, AnisotropicLocalLaws.exK_eq, AnisotropicLocalLaws.fixed_law_support, AnisotropicLocalLaws.ModelSeq.fixed_law, AnisotropicLocalLaws.student_modelSeq, AnisotropicLocalLaws.student_nonvacuous, AnisotropicLocalLaws.student_heavy, AnisotropicLocalLaws.studentBase_density, AnisotropicLocalLaws.student_c1_c4, AnisotropicLocalLaws.abs_exG_le, AnisotropicLocalLaws.pencil_split, AnisotropicLocalLaws.pencil_isUnit, AnisotropicLocalLaws.J_block, AnisotropicLocalLaws.blk11_J, AnisotropicLocalLaws.detLaw_atoms_and_density, AnisotropicLocalLaws.detLaw_cdf_continuous, AnisotropicLocalLaws.detLaw_atom_mass, AnisotropicLocalLaws.atom_pos_iff, AnisotropicLocalLaws.density_regular, AnisotropicLocalLaws.gap_image_bijOn, AnisotropicLocalLaws.mem_domPlus_near_atom, AnisotropicLocalLaws.tendsto_xReal_atom, AnisotropicLocalLaws.atom_isolated, AnisotropicLocalLaws.decomposition_support_density, AnisotropicLocalLaws.full_spectrum_uniform, AnisotropicLocalLaws.edge_uniform, AnisotropicLocalLaws.bulk_uniform, AnisotropicLocalLaws.exterior_uniform, AnisotropicLocalLaws.entrywise_full_spectrum_uniform, AnisotropicLocalLaws.entrywise_edge_uniform_exists, AnisotropicLocalLaws.entrywise_bulk_uniform, AnisotropicLocalLaws.entrywise_exterior_uniform, AnisotropicLocalLaws.entrywise_outside_spectrum_uniform, AnisotropicLocalLaws.atom_isolation_uniform, AnisotropicLocalLaws.eigenvalues_near_support_uniform, AnisotropicLocalLaws.rigidity_right_uniform, AnisotropicLocalLaws.rigidity_left_uniform, AnisotropicLocalLaws.as_extreme_right, AnisotropicLocalLaws.as_extreme_left, AnisotropicLocalLaws.le_eigCount_iff, AnisotropicLocalLaws.gap_count_uniform_without_regularity, AnisotropicLocalLaws.outside_spectrum_uniform, AnisotropicLocalLaws.lss_rate_uniform, AnisotropicLocalLaws.lss_rate_sdom_uniform, AnisotropicLocalLaws.ridge_regularized_uniform, AnisotropicLocalLaws.ridge_regularized_of_model, AnisotropicLocalLaws.ridge_support, AnisotropicLocalLaws.ridge_resolvent, AnisotropicLocalLaws.ridgeQ_not_resolvent, AnisotropicLocalLaws.global_bounds, AnisotropicLocalLaws.perturbation_bounds, AnisotropicLocalLaws.regular_edge_bounds, AnisotropicLocalLaws.regular_edge_side, AnisotropicLocalLaws.bulk_ext_bounds_i, AnisotropicLocalLaws.bulk_ext_bounds_ii, AnisotropicLocalLaws.stability_edge, AnisotropicLocalLaws.stability_bulk, AnisotropicLocalLaws.stability_out, AnisotropicLocalLaws.as_support_i, AnisotropicLocalLaws.as_support_ii, AnisotropicLocalLaws.SDom.sum, AnisotropicLocalLaws.SDom.mul, AnisotropicLocalLaws.SDom.expectation, AnisotropicLocalLaws.sDom_const_iff, AnisotropicLocalLaws.moment_criterion_max_eventual, AnisotropicLocalLaws.moment_max_empty, AnisotropicLocalLaws.EntriesAS.kappa_bound_three, AnisotropicLocalLaws.EntriesAS.kappa_bound_four, AnisotropicLocalLaws.EntriesAS.kappa_eq_cumulant, AnisotropicLocalLaws.ModelSeq.norm_Z_general_i, AnisotropicLocalLaws.ModelSeq.norm_Z_general, AnisotropicLocalLaws.norm_interp_le, AnisotropicLocalLaws.cumulant_expansion_of_finite, AnisotropicLocalLaws.cumulant_expansion_of_finite_real, AnisotropicLocalLaws.ward_identity, AnisotropicLocalLaws.imJ_posSemidef, AnisotropicLocalLaws.ward_general, AnisotropicLocalLaws.J_hasDerivAt_z, AnisotropicLocalLaws.norm_J_le, AnisotropicLocalLaws.DetBounds.im_Pi, AnisotropicLocalLaws.im_Pi_eq, AnisotropicLocalLaws.ModelDet.detBounds, AnisotropicLocalLaws.monotone_eta_explicit, AnisotropicLocalLaws.Standing.ward_type, AnisotropicLocalLaws.Model.standing, AnisotropicLocalLaws.Standing.product_one_F, AnisotropicLocalLaws.Standing.product_two_F, AnisotropicLocalLaws.Standing.product_three_F, AnisotropicLocalLaws.Standing.derivative_bound_i, AnisotropicLocalLaws.Standing.derivative_bound_ii, AnisotropicLocalLaws.Pi_MDE_all, AnisotropicLocalLaws.Pi_MDE, AnisotropicLocalLaws.perturbed_dyson_i, AnisotropicLocalLaws.perturbed_dyson_i_11, AnisotropicLocalLaws.blk11_J_eq_G, AnisotropicLocalLaws.perturbed_dyson_i_22, AnisotropicLocalLaws.perturbed_dyson_all, AnisotropicLocalLaws.perturbed_dyson_ii, AnisotropicLocalLaws.perturbed_dyson_ii_q, AnisotropicLocalLaws.perturbed_dyson_iii, AnisotropicLocalLaws.gamma_o_XJ, AnisotropicLocalLaws.gamma_o_Ups_two, AnisotropicLocalLaws.gamma_o_Ups_one, AnisotropicLocalLaws.gamma_o_bound, AnisotropicLocalLaws.Gamo_entry_eq, AnisotropicLocalLaws.Standing.product_two, AnisotropicLocalLaws.ninv_nrho, AnisotropicLocalLaws.QAss.Gamo_entry, AnisotropicLocalLaws.integral_version, AnisotropicLocalLaws.Gamo_J_row2, AnisotropicLocalLaws.Model.stochastic_estimate_as, AnisotropicLocalLaws.stochastic_estimate, AnisotropicLocalLaws.TruncAS.version, AnisotropicLocalLaws.Model.averaged_Ups_as, AnisotropicLocalLaws.residual_bounds, AnisotropicLocalLaws.Model.residual_event, AnisotropicLocalLaws.self_improving, AnisotropicLocalLaws.Model.congr_version, AnisotropicLocalLaws.trunc_bddLaw_ext_uniform, AnisotropicLocalLaws.trunc_bddLaw_strip_uniform, AnisotropicLocalLaws.trunc_bddLaw_bulk_uniform, AnisotropicLocalLaws.truncated_edge_uniform, AnisotropicLocalLaws.truncated_edge_large_as, AnisotropicLocalLaws.truncated_bulk_uniform, AnisotropicLocalLaws.truncated_exterior_uniform, AnisotropicLocalLaws.truncated_common_uniform, AnisotropicLocalLaws.cancellation_a, AnisotropicLocalLaws.cancellation_b, AnisotropicLocalLaws.cancellation_c, AnisotropicLocalLaws.moment_reduction, AnisotropicLocalLaws.higher_cumulants_i, AnisotropicLocalLaws.higher_cumulants_ii, AnisotropicLocalLaws.higher_cumulants_ii_cases, AnisotropicLocalLaws.act_cases, AnisotropicLocalLaws.famW_keep_one, AnisotropicLocalLaws.QAss.Upsilon_derivative, AnisotropicLocalLaws.QAss.aniso_terms_i, AnisotropicLocalLaws.ModelDet.qAss, AnisotropicLocalLaws.QAss.aniso_terms_ii, AnisotropicLocalLaws.QAss.aniso_terms_iii, AnisotropicLocalLaws.Q_bounds_i, AnisotropicLocalLaws.Model.Q_bounds_i, AnisotropicLocalLaws.Model.Q_bounds_ii, AnisotropicLocalLaws.SDom.of_version, AnisotropicLocalLaws.transfer_edge_models_uniform, AnisotropicLocalLaws.transfer_bulk_models_uniform, AnisotropicLocalLaws.transfer_exterior_models_uniform, AnisotropicLocalLaws.transfer_common_models_uniform, AnisotropicLocalLaws.moment_matching, AnisotropicLocalLaws.IidEntries.moment_matching_gen, AnisotropicLocalLaws.NormalizedEntry.exists_partner, AnisotropicLocalLaws.normalized_four_moment_partner, AnisotropicLocalLaws.comparison_uniform, AnisotropicLocalLaws.comparison_general_uniform_edge, AnisotropicLocalLaws.comparison_general_uniform_ext, AnisotropicLocalLaws.comparison_general_uniform_bulk, AnisotropicLocalLaws.compErr_le_shortErr, AnisotropicLocalLaws.averaged_short_uniform_edge, AnisotropicLocalLaws.averaged_short_uniform_ext, AnisotropicLocalLaws.averaged_short_uniform_bulk, AnisotropicLocalLaws.outside_location, AnisotropicLocalLaws.regularModel_detLaw, AnisotropicLocalLaws.ModelSeq.regularModel, AnisotropicLocalLaws.suppInput_detLaw, AnisotropicLocalLaws.outside_location_gStable, AnisotropicLocalLaws.fixed_distance_class, AnisotropicLocalLaws.atom_gap_detLaw, AnisotropicLocalLaws.compressed_covariance_class, AnisotropicLocalLaws.one_sided_right_uniform, AnisotropicLocalLaws.one_sided_left_uniform, AnisotropicLocalLaws.Pi_derivative, AnisotropicLocalLaws.norm_deriv_mdet_le, AnisotropicLocalLaws.stab_step_bulk, AnisotropicLocalLaws.stab_step_out, AnisotropicLocalLaws.edge_descent, AnisotropicLocalLaws.edgeStep_step_selected, AnisotropicLocalLaws.EdgeData.im_le, AnisotropicLocalLaws.GStableAt.im_bound, AnisotropicLocalLaws.stab_iterate_bulk, AnisotropicLocalLaws.stab_iterate_out, AnisotropicLocalLaws.edgeStep_quadratic_wrong_root, AnisotropicLocalLaws.IsStieltjesOf.lip_vert, AnisotropicLocalLaws.EdgeData.P_move, AnisotropicLocalLaws.EdgeData.edge_quadratic, AnisotropicLocalLaws.edge_induction, AnisotropicLocalLaws.edge_atom_separation_detLaw, AnisotropicLocalLaws.density_regular_near_eigenvalue, AnisotropicLocalLaws.R_perturbation_model, AnisotropicLocalLaws.R_perturbation, AnisotropicLocalLaws.interval_in_D, AnisotropicLocalLaws.Imh_criterion, AnisotropicLocalLaws.edge_regularity_equivalent, AnisotropicLocalLaws.component_atom_distance, AnisotropicLocalLaws.regBulk_density_lower, AnisotropicLocalLaws.small_imh_large_density, AnisotropicLocalLaws.signed_trim_density, AnisotropicLocalLaws.mdet_spec, AnisotropicLocalLaws.existsUnique_solvesDyson, AnisotropicLocalLaws.edge_uniform_exists, AnisotropicLocalLaws.norm_Z_general_sharp, AnisotropicLocalLaws.norm_Z_general_const, AnisotropicLocalLaws.ridge_identity, AnisotropicLocalLaws.ridgeQ_eq, AnisotropicLocalLaws.comparison_uniform_ext, AnisotropicLocalLaws.comparison_uniform_bulk, AnisotropicLocalLaws.decomposition_support_endpoints, AnisotropicLocalLaws.residual_bounds_as, AnisotropicLocalLaws.Model.residual_event_as, AnisotropicLocalLaws.self_improving_as, AnisotropicLocalLaws.QAssAS.Upsilon_derivative_as, AnisotropicLocalLaws.QAssAS.aniso_terms_i_as, AnisotropicLocalLaws.QAssAS.aniso_terms_ii_as, AnisotropicLocalLaws.QAssAS.aniso_terms_iii_as, AnisotropicLocalLaws.ModelDet.qAss_as, AnisotropicLocalLaws.Model.Q_bounds_ii_as, AnisotropicLocalLaws.QAssAS.Gamo_entry_as, AnisotropicLocalLaws.gamma_o_XJ_as, AnisotropicLocalLaws.gamma_o_Ups_two_as, AnisotropicLocalLaws.gamma_o_Ups_one_as, AnisotropicLocalLaws.gamma_o_bound_as, AnisotropicLocalLaws.ModelDet.aniso_terms_as, AnisotropicLocalLaws.ModelDet.aniso_terms_iii_as, AnisotropicLocalLaws.higher_cumulants_i_as, AnisotropicLocalLaws.higher_cumulants_ii_as, AnisotropicLocalLaws.higher_cumulants_ii_cases_as, AnisotropicLocalLaws.SDom_def, AnisotropicLocalLaws.ODom_def, AnisotropicLocalLaws.ODomMat_def, AnisotropicLocalLaws.DDom_def, AnisotropicLocalLaws.WHP_def, AnisotropicLocalLaws.EntryTailControl_def, AnisotropicLocalLaws.HeavyLaw_def, AnisotropicLocalLaws.exK_def, AnisotropicLocalLaws.exS2_def, AnisotropicLocalLaws.exG_def, AnisotropicLocalLaws.exZ_def, AnisotropicLocalLaws.originalPencil_def, AnisotropicLocalLaws.IsRegularEdge_def, AnisotropicLocalLaws.RegBulk_def, AnisotropicLocalLaws.Ibulk_def, AnisotropicLocalLaws.PiOf_def, AnisotropicLocalLaws.Pimat_def, AnisotropicLocalLaws.mdet_def, AnisotropicLocalLaws.ResidLe_def, AnisotropicLocalLaws.IsStieltjesOf_def, AnisotropicLocalLaws.segSet_def, AnisotropicLocalLaws.GStableAt_def, AnisotropicLocalLaws.GStable_def, AnisotropicLocalLaws.IidEntries_def, AnisotropicLocalLaws.IidAS_def, AnisotropicLocalLaws.interpM_def, AnisotropicLocalLaws.TruncAt_def, AnisotropicLocalLaws.SiteBounds_def, AnisotropicLocalLaws.SiteDataAS_def, AnisotropicLocalLaws.cumulantOrder_def, AnisotropicLocalLaws.RegularModel_def, AnisotropicLocalLaws.piDerC_def, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 76945 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
