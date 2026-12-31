@@ -1,0 +1,13 @@
+title: Anisotropic local laws in Lean
+description: Lean 4 proofs of local laws and eigenvalue rigidity for additively deformed quadratic random matrices.
+url: https://chenle02.github.io
+baseurl: /anisotropic-local-laws-lean
+lean_pkg_site: 1
+markdown: kramdown
+theme: null
+plugins: []
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

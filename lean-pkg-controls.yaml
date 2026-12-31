@@ -1,0 +1,25 @@
+schema: controls/1
+controls:
+  - id: neg-drop-regular-edges
+    kind: must-fail
+    file: controls/DropRegularEdges.lean
+    targets: [AnisotropicLocalLaws.full_spectrum_uniform]
+    expect: "Type mismatch"
+    note: The supplied application of full_spectrum_uniform should fail when the regular-edge hypothesis is omitted.
+  - id: neg-zero-epsilon
+    kind: must-fail
+    file: controls/ZeroEpsilon.lean
+    targets: [AnisotropicLocalLaws.eigenvalues_near_support_uniform]
+    expect: "unsolved goals"
+    note: The supplied application of eigenvalues_near_support_uniform should fail at ε = 0 because it requires 0 < ε.
+  - id: ref-zero-matrix
+    kind: refutes
+    file: controls/ZeroMatrixExcluded.lean
+    theorem: [zero_matrix_excluded]
+    targets: [AnisotropicLocalLaws.ModelAt]
+    note: For n ≥ 1 and τ₀ > 0, ModelAt excludes A = 0.
+  - id: ok-assumptions-hold
+    kind: compiles
+    file: controls/AssumptionsHold.lean
+    targets: [AnisotropicLocalLaws.ModelAt]
+    note: For any r and every n, radModel with p = n, A = I, B = 0 and normalized independent fair signs satisfies ModelAt with τ₀ = 1/2, C₄ = 1 and cχ = 1/2. Edge and bulk regularity are separate.

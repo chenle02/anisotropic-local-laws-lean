@@ -1,0 +1,2320 @@
+schema: claims/1
+package: anisotropic-local-laws-lean
+claims:
+- id: anisotropic-local-laws-lean/sdom
+  decl: AnisotropicLocalLaws.SDom
+  kind: definition
+  summary: Stochastic domination ξ ≺ ζ, uniformly over the labels.
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/odom
+  decl: AnisotropicLocalLaws.ODom
+  kind: definition
+  summary: ξ = O_≺(ζ) for complex families.
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/odom-mat
+  decl: AnisotropicLocalLaws.ODomMat
+  kind: definition
+  summary: Weak operator stochastic domination, uniform over deterministic real vectors.
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ddom
+  decl: AnisotropicLocalLaws.DDom
+  kind: definition
+  summary: 'Domination between deterministic families: a ≤ n^ε b for large n, uniformly.'
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/whp
+  decl: AnisotropicLocalLaws.WHP
+  kind: definition
+  summary: 'The event family holds with high probability: its failure probability is eventually at most n^(-D) for every D > 0.'
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/whp-iff
+  decl: AnisotropicLocalLaws.whp_iff
+  kind: theorem
+  summary: High probability is equivalent to stochastic domination of the failure indicator by zero.
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entry-tail-control
+  decl: AnisotropicLocalLaws.EntryTailControl
+  kind: definition
+  summary: A positive tail exponent, deterministic bounds n^(-1/2) ≤ χ ≤ n^(-cχ), and stochastic domination of the maximum entry by χ.
+  file: AnisotropicLocalLaws/Truncation/Matrix.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entry-tail-control-of-moments
+  decl: AnisotropicLocalLaws.EntryTailControl.of_moments
+  kind: theorem
+  summary: Uniform bounds on every moment of √n times each entry and an upper aspect ratio bound imply entry tail control at scale n⁻¹ᐟ² with exponent 1/2.
+  file: AnisotropicLocalLaws/Truncation/MomentConditions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-c1
+  decl: AnisotropicLocalLaws.ex_c1
+  kind: theorem
+  summary: For independent copies of a heavy-tailed law and δ > 0, the truncated matrix eventually has independent centered entries with second moment 1/n and fourth moment at most exC4 ρ / n².
+  file: AnisotropicLocalLaws/Examples/HeavyMatrix.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-c4
+  decl: AnisotropicLocalLaws.ex_c4
+  kind: theorem
+  summary: For 0 < δ < 1/2 - 2/ν, the normalized truncated matrix has stochastic support scale n^(-1/2 + 2/ν + δ) and exponent 1/2 - 2/ν - δ.
+  file: AnisotropicLocalLaws/Examples/HeavyMatrix.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-moments
+  decl: AnisotropicLocalLaws.ex_moments
+  kind: theorem
+  summary: For each real k ≥ ν, the rescaled absolute moments of all entries eventually exceed any prescribed bound, uniformly in the entry indices.
+  file: AnisotropicLocalLaws/Examples/HeavyMatrix.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-no-truncation
+  decl: AnisotropicLocalLaws.ex_no_truncation
+  kind: theorem
+  summary: Under the bound p ≤ K₀ n, the probability that any entry exceeds the cutoff n^(2/ν + δ) is at most K₀ C n^(-νδ) for n ≥ 1.
+  file: AnisotropicLocalLaws/Examples/HeavyMatrix.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-z-of-not-truncated
+  decl: AnisotropicLocalLaws.exZ_of_not_truncated
+  kind: theorem
+  summary: If no entry is truncated, then z_ij = n^{-1/2} s_n^{-1} y_ij for all i, j.
+  file: AnisotropicLocalLaws/Examples/HeavyMatrix.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-k-eq
+  decl: AnisotropicLocalLaws.exK_eq
+  kind: theorem
+  summary: The cutoff written as n^(1/2 - ε) with ε = 1/2 - 2/ν - δ.
+  file: AnisotropicLocalLaws/Examples/HeavyEntry.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/fixed-law-support
+  decl: AnisotropicLocalLaws.fixed_law_support
+  kind: theorem
+  summary: A fixed rescaled entry law under the stated support and dimension bounds has tails below every power, all absolute integer moments finite, and stochastic support scale n^(-1/2).
+  file: AnisotropicLocalLaws/Examples/FixedLaw.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-seq-fixed-law
+  decl: AnisotropicLocalLaws.ModelSeq.fixed_law
+  kind: theorem
+  summary: For a model sequence with a common law of the rescaled entries, the standing assumptions hold with support scale n^(-1/2) and exponent 1/2.
+  file: AnisotropicLocalLaws/Examples/FixedLaw.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/student-model-seq
+  decl: AnisotropicLocalLaws.student_modelSeq
+  kind: theorem
+  summary: Under the stated aspect bounds, normalized Student truncations with 0 < δ < 1/2 - 2/ν give a model sequence with identity population and zero deformation after modifying finitely many cutoffs.
+  file: AnisotropicLocalLaws/Examples/StudentModel.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/student-nonvacuous
+  decl: AnisotropicLocalLaws.student_nonvacuous
+  kind: theorem
+  summary: Square independent Student arrays with exponent five and truncation parameter 1/20 give the stated model sequence after finitely many cutoff changes, with positive tail mass and divergent rescaled moments of order at least five.
+  file: AnisotropicLocalLaws/Examples/StudentInstance.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/heavy-law
+  decl: AnisotropicLocalLaws.HeavyLaw
+  kind: definition
+  summary: A probability law symmetric about zero, with second moment one, exponent ν > 4, and two-sided tail bounds c s^(-ν) ≤ P(|x| > s) ≤ C s^(-ν) for s ≥ 1, with c > 0.
+  file: AnisotropicLocalLaws/Examples/HeavyEntry.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-k
+  decl: AnisotropicLocalLaws.exK
+  kind: definition
+  summary: The cutoff n^(2/ν + δ).
+  file: AnisotropicLocalLaws/Examples/HeavyEntry.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-s2
+  decl: AnisotropicLocalLaws.exS2
+  kind: definition
+  summary: The truncated second moment E[y² 1(|y| ≤ K)].
+  file: AnisotropicLocalLaws/Examples/HeavyEntry.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-g
+  decl: AnisotropicLocalLaws.exG
+  kind: definition
+  summary: The normalized truncated entry n^(-1/2) s_n⁻¹ x 1(|x| ≤ K), where K = n^(2/ν + δ) and s_n² is the truncated second moment.
+  file: AnisotropicLocalLaws/Examples/HeavyEntry.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ex-z
+  decl: AnisotropicLocalLaws.exZ
+  kind: definition
+  summary: The matrix obtained by applying exG to each array entry.
+  file: AnisotropicLocalLaws/Examples/HeavyMatrix.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/student-heavy
+  decl: AnisotropicLocalLaws.student_heavy
+  kind: theorem
+  summary: For ν > 4, the rescaled Student law is a symmetric probability law with second moment one and two-sided polynomial tail bounds of exponent ν.
+  file: AnisotropicLocalLaws/Examples/StudentModel.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/student-base-density
+  decl: AnisotropicLocalLaws.studentBase_density
+  kind: theorem
+  summary: The symmetric half-kernel construction equals the full kernel measure scaled by half the inverse positive-half mass.
+  file: AnisotropicLocalLaws/Examples/StudentDensity.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/student-c1-c4
+  decl: AnisotropicLocalLaws.student_c1_c4
+  kind: theorem
+  summary: For ν > 4 and 0 < δ < 1/2 - 2/ν, normalized truncations of independent Student entries eventually satisfy the centering, variance, and fourth-moment conditions and have stochastic support scale n^(-1/2 + 2/ν + δ).
+  file: AnisotropicLocalLaws/Examples/StudentModel.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/abs-ex-g-le
+  decl: AnisotropicLocalLaws.abs_exG_le
+  kind: theorem
+  summary: The deterministic bound |z| ≤ 2 n^{-1/2+2/ν+δ}, valid as soon as s_n² ≥ 1/2.
+  file: AnisotropicLocalLaws/Examples/HeavyEntry.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/original-pencil
+  decl: AnisotropicLocalLaws.originalPencil
+  kind: definition
+  summary: L(z) = [[B - z, Xᵀ, 0], [X, 0, I], [0, I, A]].
+  file: AnisotropicLocalLaws/LinearAlgebra/SchurComplement.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/pencil-split
+  decl: AnisotropicLocalLaws.pencil_split
+  kind: theorem
+  summary: The splitting L = L₀ + X.
+  file: AnisotropicLocalLaws/Resolvent/Identities.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/pencil-is-unit
+  decl: AnisotropicLocalLaws.pencil_isUnit
+  kind: theorem
+  summary: For real symmetric A and B, real Z and Im z > 0, the pencil is invertible.
+  file: AnisotropicLocalLaws/Truncation/Untruncation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/j-block
+  decl: AnisotropicLocalLaws.J_block
+  kind: theorem
+  summary: The linearized resolvent is D0 + W*G*Wᵀ.
+  file: AnisotropicLocalLaws/Resolvent/Ward.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/blk11-j
+  decl: AnisotropicLocalLaws.blk11_J
+  kind: theorem
+  summary: J_{[11]} = G.
+  file: AnisotropicLocalLaws/BoundedSupport/LargeHeight.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/det-law-atoms-and-density
+  decl: AnisotropicLocalLaws.detLaw_atoms_and_density
+  kind: theorem
+  summary: The deterministic law has atom mass p⁻¹ max (kerDim B E - rank A) 0. Its atoms are exactly the points with multiplicity greater than the rank of A. Outside the exceptional eigenvalues it has continuous boundary values and a continuous density that is analytic where positive.
+  file: AnisotropicLocalLaws/Dyson/RegularityOfDensity.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/det-law-cdf-continuous
+  decl: AnisotropicLocalLaws.detLaw_cdf_continuous
+  kind: theorem
+  summary: For real symmetric A and B, the deterministic distribution function is continuous where the multiplicity in B is at most the rank of A.
+  file: AnisotropicLocalLaws/Dyson/DistributionFunction.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/det-law-atom-mass
+  decl: AnisotropicLocalLaws.detLaw_atom_mass
+  kind: theorem
+  summary: For real symmetric A and B, the mass at E is p⁻¹ max (kerDim B E - rank A) 0.
+  file: AnisotropicLocalLaws/Dyson/AtomMass.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/atom-pos-iff
+  decl: AnisotropicLocalLaws.atom_pos_iff
+  kind: theorem
+  summary: The atoms of F are the γ with k_B(γ) > rank A.
+  file: AnisotropicLocalLaws/Dyson/AtomMass.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/density-regular
+  decl: AnisotropicLocalLaws.density_regular
+  kind: theorem
+  summary: The exceptional eigenvalues contain every atom, and multiplicity equal to the rank of A gives zero mass. Outside this set, the vertical boundary values of m and h exist and are continuous, and the law has continuous density ρ, analytic where positive.
+  file: AnisotropicLocalLaws/Dyson/RegularityOfDensity.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gap-image-bij-on
+  decl: AnisotropicLocalLaws.gap_image_bijOn
+  kind: theorem
+  summary: The real Dyson map is a bijection from its positive-derivative admissible domain to the complement of the deterministic support.
+  file: AnisotropicLocalLaws/Dyson/GapImage.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/mem-dom-plus-near-atom
+  decl: AnisotropicLocalLaws.mem_domPlus_near_atom
+  kind: theorem
+  summary: If the multiplicity of γ in B exceeds the rank of A, a punctured interval around γ lies in the positive-derivative admissible domain.
+  file: AnisotropicLocalLaws/Dyson/IsolatedAtoms.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/tendsto-x-real-atom
+  decl: AnisotropicLocalLaws.tendsto_xReal_atom
+  kind: theorem
+  summary: At an eigenvalue γ of B with positive multiplicity, x(h) tends to γ from either side.
+  file: AnisotropicLocalLaws/Dyson/IsolatedAtoms.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/atom-isolated
+  decl: AnisotropicLocalLaws.atom_isolated
+  kind: theorem
+  summary: Every atom of the deterministic law is isolated in its support.
+  file: AnisotropicLocalLaws/Dyson/IsolatedAtoms.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/decomposition-support-density
+  decl: AnisotropicLocalLaws.decomposition_support_density
+  kind: theorem
+  summary: The support is a finite union of ordered nondegenerate compact intervals and isolated atoms. Each atom is an eigenvalue of B and lies outside the intervals; on each interval the deterministic law has density ρ.
+  file: AnisotropicLocalLaws/Dyson/DensityOnComponents.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/is-regular-edge
+  decl: AnisotropicLocalLaws.IsRegularEdge
+  kind: definition
+  summary: An admissible neighborhood of a critical parameter whose value is e and whose absolute curvature is at least τ.
+  file: AnisotropicLocalLaws/Edge/RegularEdge.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/reg-bulk
+  decl: AnisotropicLocalLaws.RegBulk
+  kind: definition
+  summary: 'Bulk regularity: the interval has length at least τ, and on every trimmed interval h has boundary values whose imaginary parts are bounded below by a positive constant c τ''.'
+  file: AnisotropicLocalLaws/Component/RegularBulk.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ibulk
+  decl: AnisotropicLocalLaws.Ibulk
+  kind: definition
+  summary: I_{k,τ'} = [l_k + τ', u_k - τ'] for the component (l, u) = (l_k, u_k).
+  file: AnisotropicLocalLaws/Component/RegularBulk.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/pi-of
+  decl: AnisotropicLocalLaws.PiOf
+  kind: definition
+  summary: The block diagonal proxy with independent scalar parameters m and q.
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/pimat
+  decl: AnisotropicLocalLaws.Pimat
+  kind: definition
+  summary: "The proxy Pimat uses a supplied m and q = φ(m). Evaluating it at mdet gives the paper’s Π(z)."
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/full-spectrum-uniform
+  decl: AnisotropicLocalLaws.full_spectrum_uniform
+  kind: theorem
+  summary: Both full-domain local laws have one probability threshold over models with fixed standing constants and tail function, regular edges, and a common bulk regularity function.
+  file: AnisotropicLocalLaws/LocalLaw/UniformFullSpectrum.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-uniform
+  decl: AnisotropicLocalLaws.edge_uniform
+  kind: theorem
+  summary: With fixed standing constants and tail function and edge radius at most edgeTau τ₀ τ, both local laws have a common probability threshold over models, regular edges, and domain points.
+  file: AnisotropicLocalLaws/LocalLaw/UniformEdge.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/bulk-uniform
+  decl: AnisotropicLocalLaws.bulk_uniform
+  kind: theorem
+  summary: With fixed standing constants and tail function and a positive lower interior bound, the bulk anisotropic and averaged laws have one probability threshold over all models, regular components, excluded atom sets, and spectral points.
+  file: AnisotropicLocalLaws/LocalLaw/UniformBulk.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/exterior-uniform
+  decl: AnisotropicLocalLaws.exterior_uniform
+  kind: theorem
+  summary: With fixed standing constants and tail function and exterior parameters, both local laws have one probability threshold over models, excluded atom sets, and exterior domain points.
+  file: AnisotropicLocalLaws/LocalLaw/UniformExterior.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entrywise-full-spectrum-uniform
+  decl: AnisotropicLocalLaws.entrywise_full_spectrum_uniform
+  kind: theorem
+  summary: "For fixed standing constants, entry-tail function r and common bulk regularity function c, the full-domain entrywise bound holds under regularity of all edges and components. It controls the maximum in each deterministic real orthonormal basis."
+  file: AnisotropicLocalLaws/LocalLaw/Entrywise.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entrywise-edge-uniform-exists
+  decl: AnisotropicLocalLaws.entrywise_edge_uniform_exists
+  kind: theorem
+  summary: "The edge radius depends only on τ₀ and τ. For fixed numerical parameters and entry-tail function r, the size threshold is common to admissible models, regular edges, points and deterministic real orthonormal bases."
+  file: AnisotropicLocalLaws/LocalLaw/Entrywise.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entrywise-bulk-uniform
+  decl: AnisotropicLocalLaws.entrywise_bulk_uniform
+  kind: theorem
+  summary: "For fixed numerical parameters, entry-tail function r and c₀ > 0, the bulk entrywise threshold is common to admissible models and regular intervals with c(τ′/2) ≥ c₀."
+  file: AnisotropicLocalLaws/LocalLaw/Entrywise.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entrywise-exterior-uniform
+  decl: AnisotropicLocalLaws.entrywise_exterior_uniform
+  kind: theorem
+  summary: Under the standing assumptions with fixed constants and tail function, the entrywise local law holds on the exterior domain with one threshold over models, points, and deterministic real orthonormal bases.
+  file: AnisotropicLocalLaws/LocalLaw/Entrywise.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entrywise-outside-spectrum-uniform
+  decl: AnisotropicLocalLaws.entrywise_outside_spectrum_uniform
+  kind: theorem
+  summary: "For fixed numerical parameters and entry-tail function r, the entrywise law on ThetaRigM has scale χ + √(Im m/(nη)) uniformly over models with all edges regular."
+  file: AnisotropicLocalLaws/LocalLaw/Entrywise.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/atom-isolation-uniform
+  decl: AnisotropicLocalLaws.atom_isolation_uniform
+  kind: theorem
+  summary: For every positive D, all sufficiently large models with the fixed standing constants and tail function and regular endpoints satisfy simultaneous atom isolation and multiplicity formulas with failure probability at most n^{-D}.
+  file: AnisotropicLocalLaws/Eigenvalues/UniformAtoms.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/eigenvalues-near-support-uniform
+  decl: AnisotropicLocalLaws.eigenvalues_near_support_uniform
+  kind: theorem
+  summary: "For fixed numerical parameters, entry-tail function r and regularity of all edges, the probability of any eigenvalue at distance at least n^(-2/3+ε) from the support is at most n^(-D) for all sufficiently large sizes."
+  file: AnisotropicLocalLaws/Eigenvalues/UniformNoEigenvalues.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/rigidity-right-uniform
+  decl: AnisotropicLocalLaws.rigidity_right_uniform
+  kind: theorem
+  summary: "A window depending only on τ₀ and τ gives right-edge rigidity at scale j^(-1/3)n^(-2/3). For fixed numerical parameters and entry-tail function r the threshold is uniform over models with a regular greatest support point and indices with classical location in the window."
+  file: AnisotropicLocalLaws/Eigenvalues/UniformRigidity.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/rigidity-left-uniform
+  decl: AnisotropicLocalLaws.rigidity_left_uniform
+  kind: theorem
+  summary: "A window depending only on τ₀ and τ gives left-edge rigidity at scale (p+1-j)^(-1/3)n^(-2/3). For fixed numerical parameters and entry-tail function r the threshold is uniform over models with a regular least support point and indices with classical location in the window."
+  file: AnisotropicLocalLaws/Eigenvalues/UniformRigidity.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/as-extreme-right
+  decl: AnisotropicLocalLaws.as_extreme_right
+  kind: theorem
+  summary: On a common probability space, eventual regularity of the greatest support point gives n^{2/3-ε}|λ₁ - e| → 0 almost surely for each positive ε. The difference tends to zero, and λ₁ inherits every limit of e.
+  file: AnisotropicLocalLaws/Eigenvalues/OneSidedAlmostSure.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/as-extreme-left
+  decl: AnisotropicLocalLaws.as_extreme_left
+  kind: theorem
+  summary: On a common probability space, eventual regularity of the least support point gives n^{2/3-ε}|λ_p - e| → 0 almost surely for each positive ε. The difference tends to zero, and λ_p inherits every limit of e.
+  file: AnisotropicLocalLaws/Eigenvalues/OneSidedAlmostSure.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/le-eig-count-iff
+  decl: AnisotropicLocalLaws.le_eigCount_iff
+  kind: theorem
+  summary: 𝔑(E) ≥ j if and only if λ_j ≥ E.
+  file: AnisotropicLocalLaws/Eigenvalues/OrderedEigenvalues.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gap-count-uniform-without-regularity
+  decl: AnisotropicLocalLaws.gap_count_uniform_without_regularity
+  kind: theorem
+  summary: "For fixed standing constants, entry-tail function r and 0 < δ ≤ 1, the count above each cut E at distance at least δ from the support differs from p F((E,∞)) by at most n^ε simultaneously, with failure probability at most n^(-D) for all sufficiently large sizes."
+  file: AnisotropicLocalLaws/LinearStatistics/GapCount.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/outside-spectrum-uniform
+  decl: AnisotropicLocalLaws.outside_spectrum_uniform
+  kind: theorem
+  summary: With fixed positive standing constants and tail function and regular edges, one probability threshold controls every model, point in the support-separated domain, and pair of real vectors at scale χ + √(Im m/(nη)) times their norms.
+  file: AnisotropicLocalLaws/LocalLaw/UniformOutsideSpectrum.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/lss-rate-uniform
+  decl: AnisotropicLocalLaws.lss_rate_uniform
+  kind: theorem
+  summary: With fixed standing constants and tail function and a common bulk regularity function, one size threshold gives, for every model with regular edges and bulk components, a failure bound n⁻ᴰ for spectral confinement and both error bounds simultaneously over the test class.
+  file: AnisotropicLocalLaws/LinearStatistics/UniformRate.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/lss-rate-sdom-uniform
+  decl: AnisotropicLocalLaws.lss_rate_sdom_uniform
+  kind: theorem
+  summary: "For fixed numerical parameters, entry-tail function r and common bulk regularity function c, the centered sum and empirical integral error have scales 1 and 1/n, separately for each admissible real test function and model with regular edges and bulk components."
+  file: AnisotropicLocalLaws/LinearStatistics/UniformRate.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ridge-regularized-uniform
+  decl: AnisotropicLocalLaws.ridge_regularized_uniform
+  kind: theorem
+  summary: "For fixed numerical parameters including 0 < τ < 1 and fixed entry-tail function r, one size threshold gives the inverse norm and three ridge error bounds under ModelAt, the covariance bounds and ridge positivity."
+  file: AnisotropicLocalLaws/Ridge/Uniform.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ridge-regularized-of-model
+  decl: AnisotropicLocalLaws.ridge_regularized_of_model
+  kind: theorem
+  summary: Under the standing assumptions, positive definite covariance and penalty, an inverse covariance bound and ridge positivity, analytic identities and three stochastic estimates hold for the regularized inverse. The deterministic norm constant uses min τ (1/2).
+  file: AnisotropicLocalLaws/Ridge/Theorem.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ridge-support
+  decl: AnisotropicLocalLaws.ridge_support
+  kind: theorem
+  summary: Positive definite covariance and penalty satisfying ridge positivity place the support in [2τ, ∞) and give distance at least 2τ from zero.
+  file: AnisotropicLocalLaws/Ridge/Support.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ridge-resolvent
+  decl: AnisotropicLocalLaws.ridge_resolvent
+  kind: theorem
+  summary: For a positive semidefinite weight, symmetric factor and positive scalar penalty, the ridge inverse equals the resolvent at the negative penalty and is a two-sided inverse.
+  file: AnisotropicLocalLaws/Ridge/ResolventForm.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ridge-q-not-resolvent
+  decl: AnisotropicLocalLaws.ridgeQ_not_resolvent
+  kind: theorem
+  summary: If the penalty V is nonscalar and Sh * ZᵀAZ * Sh + V is invertible, its inverse differs from the resolvent of Sh * ZᵀAZ * Sh at every complex parameter.
+  file: AnisotropicLocalLaws/Ridge/SeparableCovariance.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/global-bounds
+  decl: AnisotropicLocalLaws.global_bounds
+  kind: theorem
+  summary: Norm and aspect ratio bounds give Im h ≥ Im z, |m| ≤ (p/n) / Im h, (p/n) / Im h ≤ 1 / (τ₀ Im z), and |h| ≤ 4τ₀⁻² (1 + |z|). If ‖M‖ + ‖R‖ ≤ ϑ⁻¹ with 0 < ϑ ≤ 1, they also give ‖Π‖ ≤ 4τ₀⁻²ϑ⁻².
+  file: AnisotropicLocalLaws/Dyson/Perturbation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/perturbation-bounds
+  decl: AnisotropicLocalLaws.perturbation_bounds
+  kind: theorem
+  summary: Under the stated norm bounds, ‖M(z)‖ + ‖R(z)‖ ≤ ϑ⁻¹ and |u - m(z)| ≤ τ₀²ϑ³ / 4 preserve both inverses. Their norms sum to at most 4/ϑ, and |φ(u) - φ(m(z))| ≤ 2τ₀⁻²ϑ⁻² |u - m(z)|.
+  file: AnisotropicLocalLaws/Dyson/Perturbation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/regular-edge-bounds
+  decl: AnisotropicLocalLaws.regular_edge_bounds
+  kind: theorem
+  summary: Near a regular edge, the inverse norms stay bounded and the parameter displacement has square-root size. The imaginary parts have square-root size inside the support and height divided by square-root size outside it. Curvature determines the support side.
+  file: AnisotropicLocalLaws/Edge/EdgeBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/regular-edge-side
+  decl: AnisotropicLocalLaws.regular_edge_side
+  kind: theorem
+  summary: Near a regular endpoint, the support lies on the side opposite an adjacent open gap.
+  file: AnisotropicLocalLaws/Edge/EdgeBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/bulk-ext-bounds-i
+  decl: AnisotropicLocalLaws.bulk_ext_bounds_i
+  kind: theorem
+  summary: In a regular bulk interval, bound the norms of M and R and the imaginary parts of m and h by explicit constants determined by the regularity and aspect ratio bounds.
+  file: AnisotropicLocalLaws/Component/BulkBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/bulk-ext-bounds-ii
+  decl: AnisotropicLocalLaws.bulk_ext_bounds_ii
+  kind: theorem
+  summary: On the exterior domain, bound ‖M‖ + ‖R‖ and compare Im m and Im h with Im z. The constants depend only on the domain, matrix norm and two-sided aspect ratio bounds.
+  file: AnisotropicLocalLaws/Component/ExteriorBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/resid-le
+  decl: AnisotropicLocalLaws.ResidLe
+  kind: definition
+  summary: Both scalar-system matrices are invertible and |u - n⁻¹ Tr (B + (φ(u) - z)I)⁻¹| ≤ δ.
+  file: AnisotropicLocalLaws/Stability/Definition.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gstable-at
+  decl: AnisotropicLocalLaws.GStableAt
+  kind: definition
+  summary: For every Stieltjes transform u of mass p/n and every admissible δ, residual bounds along the discrete segment above z imply |u(z) - m(z)| ≤ C₀ δ(z)/(g(z) + √δ(z)).
+  file: AnisotropicLocalLaws/Stability/Definition.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gstable
+  decl: AnisotropicLocalLaws.GStable
+  kind: definition
+  summary: Stability on the spectral strip whose real parts belong to the sets I.
+  file: AnisotropicLocalLaws/Stability/Definition.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/is-stieltjes-of
+  decl: AnisotropicLocalLaws.IsStieltjesOf
+  kind: definition
+  summary: On the upper half plane, u is y times the Stieltjes transform of a probability measure.
+  file: AnisotropicLocalLaws/Stability/Definition.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/stability-edge
+  decl: AnisotropicLocalLaws.stability_edge
+  kind: theorem
+  summary: Fixed edge regularity, matrix norm and aspect ratio parameters give a common stability constant and size threshold on sufficiently narrow edge domains.
+  file: AnisotropicLocalLaws/Stability/EdgeCase.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/stability-bulk
+  decl: AnisotropicLocalLaws.stability_bulk
+  kind: theorem
+  summary: Fixed bulk regularity, norm and aspect ratio parameters give a common stability constant and size threshold for all vertical domains contained in the trimmed bulk interval.
+  file: AnisotropicLocalLaws/Stability/Bulk.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/stability-out
+  decl: AnisotropicLocalLaws.stability_out
+  kind: theorem
+  summary: Fixed domain, separation, matrix norm and aspect ratio parameters give a common stability constant and size threshold for all exterior vertical domains.
+  file: AnisotropicLocalLaws/Stability/Exterior.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/as-support-i
+  decl: AnisotropicLocalLaws.as_support_i
+  kind: theorem
+  summary: Eventually the truncation satisfies the entry moment assumptions with constant 16 C4, has entries bounded everywhere by 3n^ε χ, and obeys the stated power bounds on this support level when 0 < ε < cχ/2.
+  file: AnisotropicLocalLaws/Truncation/Matrix.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/as-support-ii
+  decl: AnisotropicLocalLaws.as_support_ii
+  kind: theorem
+  summary: Entry moments and tails and an upper aspect ratio bound imply that truncation changes the matrix norm by at most n⁻ᴰ¹ with failure probability at most n⁻ᴰ², eventually.
+  file: AnisotropicLocalLaws/Truncation/Matrix.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/iid-entries
+  decl: AnisotropicLocalLaws.IidEntries
+  kind: definition
+  summary: "Independent identically distributed centered entries with variance 1/n and fourth moment at most C4/n²."
+  file: AnisotropicLocalLaws/Truncation/Matrix.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/iid-as
+  decl: AnisotropicLocalLaws.IidAS
+  kind: definition
+  summary: "IidEntries together with the almost sure bound |z_ij| ≤ χ on all entries, at one size n."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureEntries.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/trunc-at
+  decl: AnisotropicLocalLaws.TruncAt
+  kind: definition
+  summary: "At one size, symmetric A and B with norm and aspect ratio bounds, independent normalized entries bounded almost surely by χ with n^(-1/2) ≤ χ ≤ n^(-cχ), and entry laws that are identical or interpolated between two such matrices."
+  file: AnisotropicLocalLaws/BoundedSupport/UniformCore.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/sdom-sum
+  decl: AnisotropicLocalLaws.SDom.sum
+  kind: theorem
+  summary: Uniform stochastic domination is preserved by sums over polynomially many labels.
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/sdom-mul
+  decl: AnisotropicLocalLaws.SDom.mul
+  kind: theorem
+  summary: Stochastic domination is preserved by products when the second left factor and the first comparison scale are nonnegative.
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/sdom-expectation
+  decl: AnisotropicLocalLaws.SDom.expectation
+  kind: theorem
+  summary: A nonnegative family dominated by a deterministic scale has dominated expectation if the scale has a polynomial lower bound and the second moments have a polynomial upper bound.
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/s-dom-const-iff
+  decl: AnisotropicLocalLaws.sDom_const_iff
+  kind: theorem
+  summary: For deterministic families ≺ is the deterministic comparison DDom.
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/moment-criterion-max-eventual
+  decl: AnisotropicLocalLaws.moment_criterion_max_eventual
+  kind: theorem
+  summary: Uniform even-moment bounds and eventual integrability imply stochastic domination of the maximum over polynomially many labels.
+  file: AnisotropicLocalLaws/Probability/MomentCriterion.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/moment-max-empty
+  decl: AnisotropicLocalLaws.moment_max_empty
+  kind: theorem
+  summary: The real supremum of the norms is zero when the label type is empty.
+  file: AnisotropicLocalLaws/Probability/MomentCriterion.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entries-as-kappa-bound-three
+  decl: AnisotropicLocalLaws.EntriesAS.kappa_bound_three
+  kind: theorem
+  summary: Under the almost sure entry bound, the third cumulant has norm at most Ccum C4 3 * n^(-3/2).
+  file: AnisotropicLocalLaws/Probability/CumulantBoundsAS.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entries-as-kappa-bound-four
+  decl: AnisotropicLocalLaws.EntriesAS.kappa_bound_four
+  kind: theorem
+  summary: Under the almost sure entry bound, the cumulant of order k ≥ 4 has norm at most Ccum C4 k * n⁻² * χ^(k - 4).
+  file: AnisotropicLocalLaws/Probability/CumulantBoundsAS.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/entries-as-kappa-eq-cumulant
+  decl: AnisotropicLocalLaws.EntriesAS.kappa_eq_cumulant
+  kind: theorem
+  summary: Under the almost sure entry bound, the complex cumulant equals the complex embedding of the real cumulant at every order.
+  file: AnisotropicLocalLaws/Probability/CumulantBoundsAS.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-seq-norm-z-general-i
+  decl: AnisotropicLocalLaws.ModelSeq.norm_Z_general_i
+  kind: theorem
+  summary: A model's aspect ratio bound applies to any other bounded-entry sequence of the same sizes satisfying the stated entry assumptions eventually. That sequence has the sharp squared norm bound and the constant norm bound with high probability.
+  file: AnisotropicLocalLaws/SampleNorm/GeneralBound.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-seq-norm-z-general
+  decl: AnisotropicLocalLaws.ModelSeq.norm_Z_general
+  kind: theorem
+  summary: Under the standing assumptions, both the original matrix and its truncation have squared norm at most (1 + √(p/n))² + δ and norm at most 2 + √(τ₀⁻¹) with high probability, for positive δ and 0 < ε < cχ/2.
+  file: AnisotropicLocalLaws/SampleNorm/GeneralBound.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/norm-interp-le
+  decl: AnisotropicLocalLaws.norm_interp_le
+  kind: theorem
+  summary: Lexicographic interpolation satisfies ‖Z‖ ≤ 2‖Z₁‖ + 2‖Z₂‖ for arbitrary real matrices of the same size.
+  file: AnisotropicLocalLaws/SampleNorm/Interpolation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/interp-m
+  decl: AnisotropicLocalLaws.interpM
+  kind: definition
+  summary: The entries of Z₁ at the pairs before (i₀, j₀) in lexicographic order, those of Z₂ at the other pairs.
+  file: AnisotropicLocalLaws/SampleNorm/Interpolation.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/cumulant-expansion-of-finite
+  decl: AnisotropicLocalLaws.cumulant_expansion_of_finite
+  kind: theorem
+  summary: When the moment–supremum bound is finite, all terms are integrable and the cumulant expansion has a complex remainder whose norm is at most that bound.
+  file: AnisotropicLocalLaws/Probability/CumulantExpansionIntegral.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/cumulant-expansion-of-finite-real
+  decl: AnisotropicLocalLaws.cumulant_expansion_of_finite_real
+  kind: theorem
+  summary: When the moment–supremum bound is finite, all terms of the real cumulant expansion are integrable and the real remainder has absolute value at most that bound.
+  file: AnisotropicLocalLaws/Probability/CumulantExpansionIntegral.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ward-identity
+  decl: AnisotropicLocalLaws.ward_identity
+  kind: theorem
+  summary: Im J = η J P₁ J* = η J* P₁ J.
+  file: AnisotropicLocalLaws/Resolvent/Ward.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/im-j-pos-semidef
+  decl: AnisotropicLocalLaws.imJ_posSemidef
+  kind: theorem
+  summary: Im J is positive semidefinite.
+  file: AnisotropicLocalLaws/Resolvent/Ward.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ward-general
+  decl: AnisotropicLocalLaws.ward_general
+  kind: theorem
+  summary: Physical row and column energies equal the quadratic imaginary part divided by height; the sum of full row and column energies satisfies the stated Schur bound.
+  file: AnisotropicLocalLaws/Resolvent/Ward.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/j-has-deriv-at-z
+  decl: AnisotropicLocalLaws.J_hasDerivAt_z
+  kind: theorem
+  summary: ∂_z J = J P₁ J.
+  file: AnisotropicLocalLaws/Resolvent/Ward.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/norm-j-le
+  decl: AnisotropicLocalLaws.norm_J_le
+  kind: theorem
+  summary: ‖J‖ ≤ ‖D₀‖ + ‖W‖² / η.
+  file: AnisotropicLocalLaws/Resolvent/Ward.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/det-bounds-im-pi
+  decl: AnisotropicLocalLaws.DetBounds.im_Pi
+  kind: theorem
+  summary: The deterministic equivalent imaginary part has norm at most 40*K^11*Im m.
+  file: AnisotropicLocalLaws/Resolvent/ModelBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/im-pi-eq
+  decl: AnisotropicLocalLaws.im_Pi_eq
+  kind: theorem
+  summary: Im Π = Π diag(Im h, Im m, 0) Π*.
+  file: AnisotropicLocalLaws/Resolvent/ModelBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-det-det-bounds
+  decl: AnisotropicLocalLaws.ModelDet.detBounds
+  kind: theorem
+  summary: The deterministic model record supplies the deterministic resolvent bounds.
+  file: AnisotropicLocalLaws/Truncation/Transfer.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/monotone-eta-explicit
+  decl: AnisotropicLocalLaws.monotone_eta_explicit
+  kind: theorem
+  summary: The real-vector height comparison with spectral parameters E + i*η and E + i*η/L.
+  file: AnisotropicLocalLaws/Resolvent/MonotoneHeight.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/standing-ward-type
+  decl: AnisotropicLocalLaws.Standing.ward_type
+  kind: theorem
+  summary: The sum of the row and column energies of a resolvent with bounded weights on both sides is dominated by nrho on the Euclidean unit ball.
+  file: AnisotropicLocalLaws/Resolvent/ProductBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-standing
+  decl: AnisotropicLocalLaws.Model.standing
+  kind: theorem
+  summary: The model assumptions give the resolvent estimate assumptions at the deterministic scalar solution, with constant 40*K^11.
+  file: AnisotropicLocalLaws/Resolvent/ModelBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/standing-product-one-f
+  decl: AnisotropicLocalLaws.Standing.product_one_F
+  kind: theorem
+  summary: Under the standing model bounds, a bilinear resolvent product with two deterministic matrix factors has scale 1 + φ, uniformly over unit-ball factors and vectors and the choice of resolvent or conjugate.
+  file: AnisotropicLocalLaws/Fluctuation/StochasticEstimate.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/standing-product-two-f
+  decl: AnisotropicLocalLaws.Standing.product_two_F
+  kind: theorem
+  summary: Under the standing model bounds, a product of two resolvents or conjugates with three deterministic matrix factors has bilinear scale nrho, uniformly over unit-ball factors and vectors.
+  file: AnisotropicLocalLaws/Fluctuation/StochasticEstimate.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/standing-product-three-f
+  decl: AnisotropicLocalLaws.Standing.product_three_F
+  kind: theorem
+  summary: Under the standing model bounds, a product of three resolvents or conjugates with four deterministic matrix factors has bilinear scale (1 + φ) n nrho, uniformly over unit-ball factors and vectors.
+  file: AnisotropicLocalLaws/Fluctuation/StochasticEstimate.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/standing-derivative-bound-i
+  decl: AnisotropicLocalLaws.Standing.derivative_bound_i
+  kind: theorem
+  summary: Entry derivatives of a resolvent with bounded deterministic weights at both ends are dominated by (1+φ)^(r+1).
+  file: AnisotropicLocalLaws/Resolvent/DerivativeBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/standing-derivative-bound-ii
+  decl: AnisotropicLocalLaws.Standing.derivative_bound_ii
+  kind: theorem
+  summary: Entry derivatives of two resolvents with three bounded deterministic weights are dominated by (1+φ)^r*nrho.
+  file: AnisotropicLocalLaws/Resolvent/DerivativeBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/pi-mde-all
+  decl: AnisotropicLocalLaws.Pi_MDE_all
+  kind: theorem
+  summary: The deterministic equivalent formed from m satisfies the matrix Dyson identity.
+  file: AnisotropicLocalLaws/Dyson/ExistsUnique.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/pi-mde
+  decl: AnisotropicLocalLaws.Pi_MDE
+  kind: theorem
+  summary: At a scalar Dyson solution, the transpose covariance vanishes and the proxy is the inverse of the covariance-corrected deterministic pencil.
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/perturbed-dyson-i
+  decl: AnisotropicLocalLaws.perturbed_dyson_i
+  kind: theorem
+  summary: The random resolvent equals the empirical proxy minus that proxy times the forcing.
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/perturbed-dyson-i-11
+  decl: AnisotropicLocalLaws.perturbed_dyson_i_11
+  kind: theorem
+  summary: The physical resolvent block equals its empirical proxy minus the weighted physical forcing.
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/blk11-j-eq-g
+  decl: AnisotropicLocalLaws.blk11_J_eq_G
+  kind: theorem
+  summary: J_{[11]} is the resolvent G = (ZᵀAZ + B - z)⁻¹.
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/perturbed-dyson-i-22
+  decl: AnisotropicLocalLaws.perturbed_dyson_i_22
+  kind: theorem
+  summary: The first auxiliary block equals -A*R plus A*R times the corresponding forcing block.
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/perturbed-dyson-all
+  decl: AnisotropicLocalLaws.perturbed_dyson_all
+  kind: theorem
+  summary: The scalar residual, inverse identity, and resolvent difference identity hold for m and every real matrix Z at an upper half-plane parameter.
+  file: AnisotropicLocalLaws/Dyson/ExistsUnique.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/perturbed-dyson-ii
+  decl: AnisotropicLocalLaws.perturbed_dyson_ii
+  kind: theorem
+  summary: The scalar equation residual is the auxiliary weighted trace times a product trace, minus the physical weighted forcing trace.
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/perturbed-dyson-ii-q
+  decl: AnisotropicLocalLaws.perturbed_dyson_ii_q
+  kind: theorem
+  summary: The auxiliary scalar residual is the normalized trace of A*R times the auxiliary forcing.
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/perturbed-dyson-iii
+  decl: AnisotropicLocalLaws.perturbed_dyson_iii
+  kind: theorem
+  summary: The resolvent error is -Π*Ups plus two projected resolvent products scaled by the empirical scalar errors.
+  file: AnisotropicLocalLaws/Resolvent/PerturbedDyson.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamma-o-xj
+  decl: AnisotropicLocalLaws.gamma_o_XJ
+  kind: theorem
+  summary: For a model sequence with truncated entries, the second-block expectation of XJ has both the explicit resolvent-product sum and the covariance-map form, with the same row remainder.
+  file: AnisotropicLocalLaws/Fluctuation/PartialExpectation.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamma-o-ups-two
+  decl: AnisotropicLocalLaws.gamma_o_Ups_two
+  kind: theorem
+  summary: For a model sequence with truncated entries, the expected second-block fluctuation is the negative off-diagonal correction plus the row remainder. The correction equals n⁻¹ J P₁ J on that row at every realization.
+  file: AnisotropicLocalLaws/Fluctuation/PartialExpectation.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamma-o-ups-one
+  decl: AnisotropicLocalLaws.gamma_o_Ups_one
+  kind: theorem
+  summary: For a model sequence with truncated entries, the expected first-block fluctuation is -n⁻¹ E(J P₂ J) plus the corresponding row remainder.
+  file: AnisotropicLocalLaws/Fluctuation/PartialExpectation.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamma-o-bound
+  decl: AnisotropicLocalLaws.gamma_o_bound
+  kind: theorem
+  summary: Under the stated model, domain, truncation, and resolvent-comparison hypotheses, the entries of Gamo J * J with a second-block row are stochastically dominated by rho2, uniformly in both indices and spectral labels.
+  file: AnisotropicLocalLaws/Fluctuation/PartialExpectationBound.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamo-entry-eq
+  decl: AnisotropicLocalLaws.Gamo_entry_eq
+  kind: theorem
+  summary: The bilinear form of Γ_o[J]J is 1/n times the sum of the bilinear forms of P₁JP₂J and P₂JP₁J.
+  file: AnisotropicLocalLaws/Fluctuation/Anisotropic.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/standing-product-two
+  decl: AnisotropicLocalLaws.Standing.product_two
+  kind: theorem
+  summary: Bilinear products of two resolvents with a bounded deterministic weight are dominated by nrho, allowing either factor to be conjugated.
+  file: AnisotropicLocalLaws/Resolvent/ProductBounds.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ninv-nrho
+  decl: AnisotropicLocalLaws.ninv_nrho
+  kind: theorem
+  summary: n⁻¹ nϱ² = ϱ².
+  file: AnisotropicLocalLaws/Fluctuation/StochasticSizes.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-gamo-entry
+  decl: AnisotropicLocalLaws.QAss.Gamo_entry
+  kind: theorem
+  summary: (Γ_o[J] J)_{xy} ≺ ϱ².
+  file: AnisotropicLocalLaws/Fluctuation/Anisotropic.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/integral-version
+  decl: AnisotropicLocalLaws.integral_version
+  kind: theorem
+  summary: Replacing X by an almost surely equal variable does not change the Lean integral of F(X), which is the expectation when F(X) is integrable.
+  file: AnisotropicLocalLaws/Fluctuation/NullSets.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamo-j-row2
+  decl: AnisotropicLocalLaws.Gamo_J_row2
+  kind: theorem
+  summary: For a second-block row, (Γ_o[J] J)_{μb} = n⁻¹ (J P₁ J)_{μb} when the deterministic matrices are real symmetric and the height is positive.
+  file: AnisotropicLocalLaws/Fluctuation/PartialExpectation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-stochastic-estimate-as
+  decl: AnisotropicLocalLaws.Model.stochastic_estimate_as
+  kind: theorem
+  summary: For a model with almost surely bounded entries and the stated eventual scale bounds, the fluctuation has weak operator scale PhiT and normalized tested traces have scale PhiT².
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureLaws.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/stochastic-estimate
+  decl: AnisotropicLocalLaws.stochastic_estimate
+  kind: theorem
+  summary: For truncated entries on the stated domain, a resolvent comparison with eventual φ ≤ n^δ₀ and 0 < δ₀ < min(τ, ct)/10 gives weak operator fluctuation scale PhiT and normalized tested trace scale PhiT².
+  file: AnisotropicLocalLaws/Fluctuation/StochasticEstimate.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/trunc-as-version
+  decl: AnisotropicLocalLaws.TruncAS.version
+  kind: theorem
+  summary: Under TruncAS, clipping preserves the matrix almost surely at every size, gives pointwise entry bounds through Entries, and retains χ ≤ n^(-cχ).
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureEntries.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-averaged-ups-as
+  decl: AnisotropicLocalLaws.Model.averaged_Ups_as
+  kind: theorem
+  summary: For a model with almost surely bounded entries and the stated eventual scale bounds, normalized tested traces of the fluctuation are dominated by PhiT².
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureLaws.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/residual-bounds
+  decl: AnisotropicLocalLaws.residual_bounds
+  kind: theorem
+  summary: For truncated entries on the stated domain and the specified comparison bounds, the scalar residual norms restricted to events with bounded auxiliary resolvents are stochastically dominated by PhiT².
+  file: AnisotropicLocalLaws/Fluctuation/StochasticEstimate.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-residual-event
+  decl: AnisotropicLocalLaws.Model.residual_event
+  kind: theorem
+  summary: Under the stated eventual height, support, and comparison bounds, the sum of the two scalar residual norms restricted to events with ‖Mof‖ + ‖Rof‖ ≤ K₁ is stochastically dominated by PhiT².
+  file: AnisotropicLocalLaws/Fluctuation/StochasticEstimate.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/self-improving
+  decl: AnisotropicLocalLaws.self_improving
+  kind: theorem
+  summary: A polynomially small nonnegative profile, nonincreasing in height and controlling the anisotropic error, gives the improved averaged, auxiliary scalar, and anisotropic bounds on the chosen spectral subdomain.
+  file: AnisotropicLocalLaws/BoundedSupport/SelfImprovingDomain.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-congr-version
+  decl: AnisotropicLocalLaws.Model.congr_version
+  kind: theorem
+  summary: The model record is preserved by eventual almost sure equality of the random matrix family.
+  file: AnisotropicLocalLaws/Fluctuation/NullSets.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/trunc-bdd-law-ext-uniform
+  decl: AnisotropicLocalLaws.trunc_bddLaw_ext_uniform
+  kind: theorem
+  summary: The three exterior local-law probability bounds hold with a threshold shared by all models in the fixed finite-size bounded support class.
+  file: AnisotropicLocalLaws/BoundedSupport/UniformLaw.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/trunc-bdd-law-strip-uniform
+  decl: AnisotropicLocalLaws.trunc_bddLaw_strip_uniform
+  kind: theorem
+  summary: The three local-law probability bounds on regular edge strips hold with a threshold shared by all admissible models, edges, and atom sets.
+  file: AnisotropicLocalLaws/BoundedSupport/UniformLaw.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/trunc-bdd-law-bulk-uniform
+  decl: AnisotropicLocalLaws.trunc_bddLaw_bulk_uniform
+  kind: theorem
+  summary: The anisotropic and two averaged local-law bounds hold in regular bulk beyond a size threshold common to all models and intervals with the fixed regularity lower bound.
+  file: AnisotropicLocalLaws/BoundedSupport/UniformBulk.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/truncated-edge-uniform
+  decl: AnisotropicLocalLaws.truncated_edge_uniform
+  kind: theorem
+  summary: Uniform anisotropic and averaged tail bounds near all regular support endpoints, together with two-sided bounds for the edge control parameter.
+  file: AnisotropicLocalLaws/BoundedSupport/UniformCorollaries.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/truncated-edge-large-as
+  decl: AnisotropicLocalLaws.truncated_edge_large_as
+  kind: theorem
+  summary: For regular support edges at all sufficiently large sizes, almost sure entry bounds give anisotropic and averaged local laws and two-sided square-root control-parameter bounds.
+  file: AnisotropicLocalLaws/BoundedSupport/AlmostSureSupport.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/truncated-bulk-uniform
+  decl: AnisotropicLocalLaws.truncated_bulk_uniform
+  kind: theorem
+  summary: Uniform anisotropic and averaged tail bounds and two-sided control-parameter bounds on regular bulk intervals with the fixed positive lower bound.
+  file: AnisotropicLocalLaws/BoundedSupport/UniformCorollaries.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/truncated-exterior-uniform
+  decl: AnisotropicLocalLaws.truncated_exterior_uniform
+  kind: theorem
+  summary: Uniform anisotropic and averaged exterior tail bounds and two-sided control-parameter bounds for the finite-size bounded support class.
+  file: AnisotropicLocalLaws/BoundedSupport/UniformCorollaries.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/truncated-common-uniform
+  decl: AnisotropicLocalLaws.truncated_common_uniform
+  kind: theorem
+  summary: Regularity of all actual support endpoints and bulk intervals gives anisotropic and averaged local laws on the common spectral domain, uniformly over admissible models.
+  file: AnisotropicLocalLaws/BoundedSupport/UniformCommon.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/cancellation-a
+  decl: AnisotropicLocalLaws.cancellation_a
+  kind: theorem
+  summary: The normalized sum of derivatives of D*J is -Gam[J]*J.
+  file: AnisotropicLocalLaws/Resolvent/Identities.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/cancellation-b
+  decl: AnisotropicLocalLaws.cancellation_b
+  kind: theorem
+  summary: The normalized sum of entry-coefficient derivatives is the negative weighted trace of Gam[J]*J.
+  file: AnisotropicLocalLaws/Resolvent/Identities.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/cancellation-c
+  decl: AnisotropicLocalLaws.cancellation_c
+  kind: theorem
+  summary: The normalized sum of derivatives of J*F*D*J is the sum of two negative covariance products.
+  file: AnisotropicLocalLaws/Resolvent/Identities.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/moment-reduction
+  decl: AnisotropicLocalLaws.moment_reduction
+  kind: theorem
+  summary: A self-bounding inequality for every normalized even moment, with integrability at all positive even orders, implies stochastic domination.
+  file: AnisotropicLocalLaws/Probability/StochasticDomination.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/higher-cumulants-i
+  decl: AnisotropicLocalLaws.higher_cumulants_i
+  kind: theorem
+  summary: Bounds on derivative allocations and cumulant weights imply deterministic domination of the sum of derivative integrals weighted by kap(n,s)/k! by powers of ψ and normalized even moments of the common value Y₀.
+  file: AnisotropicLocalLaws/Probability/HigherCumulants.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/higher-cumulants-ii
+  decl: AnisotropicLocalLaws.higher_cumulants_ii
+  kind: theorem
+  summary: For an allocation of total order k with w active factors, the weighted site sum is dominated by c (1 + φ)^(k - w) β^w α.
+  file: AnisotropicLocalLaws/Probability/HigherCumulants.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/site-bounds
+  decl: AnisotropicLocalLaws.SiteBounds
+  kind: definition
+  summary: Stochastic bounds on site sums, individual derivative factors, and three mixed sums used for the extremal derivative allocations.
+  file: AnisotropicLocalLaws/Probability/HigherCumulants.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/higher-cumulants-ii-cases
+  decl: AnisotropicLocalLaws.higher_cumulants_ii_cases
+  kind: theorem
+  summary: When the number of active factors is at least k - 1, one of three allocation patterns holds, with its corresponding bound using γ₀, γ₁, or γ₂.
+  file: AnisotropicLocalLaws/Probability/HigherCumulants.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/act-cases
+  decl: AnisotropicLocalLaws.act_cases
+  kind: theorem
+  summary: The three cases with w ≥ k - 1.
+  file: AnisotropicLocalLaws/Probability/HigherCumulants.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/fam-w-keep-one
+  decl: AnisotropicLocalLaws.famW_keep_one
+  kind: theorem
+  summary: One factor is kept in the sum and the others, all of order one, are bounded by β.
+  file: AnisotropicLocalLaws/Probability/HigherCumulants.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-upsilon-derivative
+  decl: AnisotropicLocalLaws.QAss.Upsilon_derivative
+  kind: theorem
+  summary: For each fixed r, entry derivatives of the bilinear forms of the fluctuation Υ° = XJ + Γ[J]J have scale (1 + φ)^(r + 2), uniformly in spectral labels, unit-ball vectors, and the differentiated site.
+  file: AnisotropicLocalLaws/Fluctuation/UpsilonDerivative.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-aniso-terms-i
+  decl: AnisotropicLocalLaws.QAss.aniso_terms_i
+  kind: theorem
+  summary: "For QAss and e ≥ 1, the norm of the initial term plus X₁, which uses κ₂, is deterministically dominated by PhiT² times momNorm^(2e−2)."
+  file: AnisotropicLocalLaws/Fluctuation/AnisotropicTerms.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-det-q-ass
+  decl: AnisotropicLocalLaws.ModelDet.qAss
+  kind: theorem
+  summary: Deterministic model data, truncated entries, the spectral-height bound, and a small polynomial comparison scale for J - Π give QAss with the displayed constants and support-decay exponent.
+  file: AnisotropicLocalLaws/Fluctuation/AnisotropicTerms.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-aniso-terms-ii
+  decl: AnisotropicLocalLaws.QAss.aniso_terms_ii
+  kind: theorem
+  summary: For e ≥ 1 and fixed k ≥ 2, the higher-cumulant term is deterministically dominated by the displayed sum of powers of PhiT and normalized even moments.
+  file: AnisotropicLocalLaws/Fluctuation/AnisotropicTerms.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-aniso-terms-iii
+  decl: AnisotropicLocalLaws.QAss.aniso_terms_iii
+  kind: theorem
+  summary: "Under QAss, for e ≥ 1, D > 0 and every order ℓ ≥ cumulantOrder D cχ e, the sum of the remainder norms and each norm are at most n^(−D) for large n, uniformly in the labels."
+  file: AnisotropicLocalLaws/Fluctuation/AnisotropicTerms.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/q-bounds-i
+  decl: AnisotropicLocalLaws.Q_bounds_i
+  kind: theorem
+  summary: Under a bound on L₀ and eventual rho2 ≤ 1, each bilinear quadratic fluctuation derivative of order l has scale (1 + φ)^(l + 1) rho2.
+  file: AnisotropicLocalLaws/Fluctuation/LinearBound.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-q-bounds-i
+  decl: AnisotropicLocalLaws.Model.Q_bounds_i
+  kind: theorem
+  summary: For a model with eventual rho2 ≤ 1, the quadratic fluctuation derivative of order l has scale (1 + φ)^(l + 1) rho2.
+  file: AnisotropicLocalLaws/Fluctuation/LinearBound.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-q-bounds-ii
+  decl: AnisotropicLocalLaws.Model.Q_bounds_ii
+  kind: theorem
+  summary: For a model with truncated entries, the bilinear quadratic fluctuation has scale (1 + φ)⁴ (χ + √rho2)³ under the eventual bounds rho2 ≤ 1, (1 + φ)χ ≤ n^(-cχ), and Im z ≥ 1/n.
+  file: AnisotropicLocalLaws/Fluctuation/QuadraticBoundModel.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/sdom-of-version
+  decl: AnisotropicLocalLaws.SDom.of_version
+  kind: theorem
+  summary: F(Z') ≺ G(Z') gives F(Z) ≺ G(Z), for any quantities F, G built from the matrix, when Z' = Z almost surely for large n.
+  file: AnisotropicLocalLaws/Fluctuation/NullSets.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/transfer-edge-models-uniform
+  decl: AnisotropicLocalLaws.transfer_edge_models_uniform
+  kind: theorem
+  summary: With fixed standing constants and tail function and an admissible truncation level, the sum of the anisotropic and averaged truncation errors has scale 1/(n²η) with one threshold over models, regular edges, spectral points, and deterministic real unit vectors.
+  file: AnisotropicLocalLaws/Truncation/UniformTransfer.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/transfer-bulk-models-uniform
+  decl: AnisotropicLocalLaws.transfer_bulk_models_uniform
+  kind: theorem
+  summary: "For fixed numerical parameters, entry-tail function r and admissible truncation level, the transfer bound at scale 1/(n²η) has one threshold for regular bulk intervals with a common positive lower bound for c(τ′/2)."
+  file: AnisotropicLocalLaws/Truncation/UniformTransfer.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/transfer-exterior-models-uniform
+  decl: AnisotropicLocalLaws.transfer_exterior_models_uniform
+  kind: theorem
+  summary: Under the standing assumptions with fixed constants and tail function, exterior truncation transfer at scale 1/(n²η) has a common threshold over models, points, and real unit vectors at fixed truncation level.
+  file: AnisotropicLocalLaws/Truncation/UniformTransfer.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/transfer-common-models-uniform
+  decl: AnisotropicLocalLaws.transfer_common_models_uniform
+  kind: theorem
+  summary: With fixed standing constants and tail function, a common bulk regularity function, and an admissible truncation level, transfer at scale 1/(n²η) has one threshold over models with regular edges and bulk components on the full domain.
+  file: AnisotropicLocalLaws/Truncation/UniformTransfer.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/moment-matching
+  decl: AnisotropicLocalLaws.moment_matching
+  kind: theorem
+  summary: Under the standing entry assumptions with moment constant 16*C4, there is an independent, identically distributed four-moment partner bounded by 8*√C4*n^(-1/2).
+  file: AnisotropicLocalLaws/Comparison/MomentMatching.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/iid-entries-moment-matching-gen
+  decl: AnisotropicLocalLaws.IidEntries.moment_matching_gen
+  kind: theorem
+  summary: The standing entry assumptions with moment constant C give an independent, identically distributed partner array matching four moments and bounded by 2*√C*n^(-1/2).
+  file: AnisotropicLocalLaws/Comparison/MomentMatching.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/normalized-entry-exists-partner
+  decl: AnisotropicLocalLaws.NormalizedEntry.exists_partner
+  kind: theorem
+  summary: The entry moment assumptions give a partner law supported in [-2*√(C4/n), 2*√(C4/n)] with the same first four moments.
+  file: AnisotropicLocalLaws/Comparison/MatchedLaw.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/normalized-four-moment-partner
+  decl: AnisotropicLocalLaws.normalized_four_moment_partner
+  kind: theorem
+  summary: "A centered real variable with variance 1/n and fourth moment at most C/n² for n > 0 has a partner taking at most three values in [−2√(C/n), 2√(C/n)] with the same first four moments."
+  file: AnisotropicLocalLaws/Probability/MomentNormalization.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/comparison-uniform
+  decl: AnisotropicLocalLaws.comparison_uniform
+  kind: theorem
+  summary: "For fixed comparison thresholds and τ′ ≤ edgeTau τ₀ τ, one size threshold gives the moment comparison on the exterior, regular edge and regular bulk domains under the stated assumptions."
+  file: AnisotropicLocalLaws/Comparison/Uniform.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/comparison-general-uniform-edge
+  decl: AnisotropicLocalLaws.comparison_general_uniform_edge
+  kind: theorem
+  summary: The averaged comparison law holds beyond a threshold common to all admissible models, regular edges, and points, under almost sure entry bounds.
+  file: AnisotropicLocalLaws/Comparison/UniformRegions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/comparison-general-uniform-ext
+  decl: AnisotropicLocalLaws.comparison_general_uniform_ext
+  kind: theorem
+  summary: The exterior averaged comparison law holds beyond a threshold common to all admissible models with almost sure entry bounds.
+  file: AnisotropicLocalLaws/Comparison/UniformRegions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/comparison-general-uniform-bulk
+  decl: AnisotropicLocalLaws.comparison_general_uniform_bulk
+  kind: theorem
+  summary: The bulk averaged comparison law holds beyond a threshold common to all admissible models with entries almost surely bounded by χ and all regular bulk intervals with the fixed positive lower bound.
+  file: AnisotropicLocalLaws/Comparison/UniformRegions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/comp-err-le-short-err
+  decl: AnisotropicLocalLaws.compErr_le_shortErr
+  kind: theorem
+  summary: "If Im m ≥ c Im z, Ψ ≤ P and 0 ≤ g ≤ Cg, then the comparison error compErr is at most a constant multiple of Ψ²/(g + Ψ)."
+  file: AnisotropicLocalLaws/Comparison/AveragedShortForm.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/averaged-short-uniform-edge
+  decl: AnisotropicLocalLaws.averaged_short_uniform_edge
+  kind: theorem
+  summary: "The averaged law with error Ψ²/(g + Ψ), g = √(|Re z − x| + Im z), holds beyond a threshold common to all admissible models with almost sure entry bounds, all regular edges x, and all points of the edge domain."
+  file: AnisotropicLocalLaws/Comparison/AveragedShortForm.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/averaged-short-uniform-ext
+  decl: AnisotropicLocalLaws.averaged_short_uniform_ext
+  kind: theorem
+  summary: "The exterior averaged law with error Ψ²/(1 + Ψ) holds beyond a threshold common to all admissible models with almost sure entry bounds."
+  file: AnisotropicLocalLaws/Comparison/AveragedShortForm.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/averaged-short-uniform-bulk
+  decl: AnisotropicLocalLaws.averaged_short_uniform_bulk
+  kind: theorem
+  summary: "The bulk averaged law with error Ψ²/(1 + Ψ) holds beyond a threshold common to all admissible models with almost sure entry bounds and all regular bulk intervals with the fixed positive lower bound."
+  file: AnisotropicLocalLaws/Comparison/AveragedShortForm.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/outside-location
+  decl: AnisotropicLocalLaws.outside_location
+  kind: theorem
+  summary: "Under RegularModel, a point of allEps with positive atom exclusion and real part off the support lies in a nearby edge or exterior domain with weight at least √κ̂. Im m is comparable to η/√(κ̂+η) and both deterministic resolvent norms are bounded."
+  file: AnisotropicLocalLaws/Eigenvalues/OutsideLocation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/regular-model
+  decl: AnisotropicLocalLaws.RegularModel
+  kind: definition
+  summary: Symmetric A and B with bounded norms and positive bounded aspect ratio, a support decomposition into a finite specified set and closed intervals, and regularity of each interval endpoint.
+  file: AnisotropicLocalLaws/Eigenvalues/OutsideLocation.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/regular-model-det-law
+  decl: AnisotropicLocalLaws.regularModel_detLaw
+  kind: theorem
+  summary: Bounds on the matrix norms and aspect ratio, together with regularity of every interval endpoint, give a regular model for the deterministic atoms and components.
+  file: AnisotropicLocalLaws/Dyson/SupportDecomposition.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-seq-regular-model
+  decl: AnisotropicLocalLaws.ModelSeq.regularModel
+  kind: theorem
+  summary: A support decomposition and regular endpoints, together with a model sequence, give RegularModel at every positive size.
+  file: AnisotropicLocalLaws/Eigenvalues/AtomsAndGaps.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/supp-input-det-law
+  decl: AnisotropicLocalLaws.suppInput_detLaw
+  kind: theorem
+  summary: The deterministic atoms and interval components satisfy SuppInput.
+  file: AnisotropicLocalLaws/Dyson/SupportConsistency.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/outside-location-g-stable
+  decl: AnisotropicLocalLaws.outside_location_gStable
+  kind: theorem
+  summary: "For RegularModel with fixed parameters, the edge and exterior subdomains have common stability constants for all large n. Each point of allEps with real part off the support lies in one of them, with weight at least the square root of the capped support distance."
+  file: AnisotropicLocalLaws/Stability/Remarks.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/fixed-distance-class
+  decl: AnisotropicLocalLaws.fixed_distance_class
+  kind: theorem
+  summary: Under fixed standing constants and tail function, all models satisfy spectral exclusion at fixed positive distance from the deterministic support with a common probability threshold.
+  file: AnisotropicLocalLaws/Eigenvalues/CovarianceClass.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/atom-gap-det-law
+  decl: AnisotropicLocalLaws.atom_gap_detLaw
+  kind: theorem
+  summary: "Under the symmetry, norm, aspect and regularity hypotheses, put s = edgeTau τ₀ τ and y = p/n. Each atom γ is isolated at radius s in the support and in spec(B). Each nonzero eigenvalue a of A satisfies |a| ≥ s/(2y), and kerDim B γ − rank A ≥ s²n/(y‖A‖²) ≥ τ₀³s²n."
+  file: AnisotropicLocalLaws/Eigenvalues/AtomGapModel.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/compressed-covariance-class
+  decl: AnisotropicLocalLaws.compressed_covariance_class
+  kind: theorem
+  summary: Under fixed entry, aspect ratio and tail parameters, a common size threshold gives λ_min(UᵀZPZᵀU) ≥ τ₀θ₀²/20 with failure probability at most n^{-D} for all orthonormal U and projections P with the specified rank excess.
+  file: AnisotropicLocalLaws/Eigenvalues/CovarianceClass.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/one-sided-right-uniform
+  decl: AnisotropicLocalLaws.one_sided_right_uniform
+  kind: theorem
+  summary: For fixed standing constants and tail function and positive ε and D, a common threshold bounds by n^{-D} the probability of an eigenvalue at or above e + n^{-2/3+ε}, for all models with a regular greatest support point.
+  file: AnisotropicLocalLaws/Eigenvalues/OneSidedUniform.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/one-sided-left-uniform
+  decl: AnisotropicLocalLaws.one_sided_left_uniform
+  kind: theorem
+  summary: For fixed standing constants and tail function and positive ε and D, a common threshold bounds by n^{-D} the probability of an eigenvalue at or below e - n^{-2/3+ε}, for all models with a regular least support point.
+  file: AnisotropicLocalLaws/Eigenvalues/OneSidedUniform.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/pi-derivative
+  decl: AnisotropicLocalLaws.Pi_derivative
+  kind: theorem
+  summary: If ‖A‖, p/n ≤ τ₀⁻¹ and ‖M(w)‖ + ‖R(w)‖ ≤ b, then Π is differentiable at an upper half-plane point w, its derivative is bounded by piDerC τ₀ b (1 + |m′(w)|), and |m′(w)| ≤ Im m(w) / Im w.
+  file: AnisotropicLocalLaws/Dyson/EquivalentDerivative.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/pi-der-c
+  decl: AnisotropicLocalLaws.piDerC
+  kind: definition
+  summary: The constant for the derivative bound on Π, in terms of τ₀ and a resolvent bound b.
+  file: AnisotropicLocalLaws/Dyson/EquivalentDerivative.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/norm-deriv-mdet-le
+  decl: AnisotropicLocalLaws.norm_deriv_mdet_le
+  kind: theorem
+  summary: The scalar derivative satisfies |m′(z)| ≤ Im m(z) / Im z.
+  file: AnisotropicLocalLaws/Dyson/LimitingMeasure.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/stab-step-bulk
+  decl: AnisotropicLocalLaws.stab_step_bulk
+  kind: theorem
+  summary: Fixed bulk regularity, matrix norm and aspect ratio parameters give a common constant and size threshold for one-step stability on trimmed bulk domains.
+  file: AnisotropicLocalLaws/Stability/StepBulk.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/stab-step-out
+  decl: AnisotropicLocalLaws.stab_step_out
+  kind: theorem
+  summary: Fixed separation, matrix norm and aspect ratio parameters give a common constant and size threshold for one-step stability on exterior vertical domains.
+  file: AnisotropicLocalLaws/Stability/StepExterior.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-descent
+  decl: AnisotropicLocalLaws.edge_descent
+  kind: theorem
+  summary: For a Stieltjes transform of mass p/n, small nondecreasing residual errors along a descending vertical sequence near a regular edge give |u(w_J) - m(w_J)| ≤ edgeC0 τ₀ τ * δ_J/(√(|Re w_J - e| + Im w_J) + √δ_J) under the size, separation and grid hypotheses.
+  file: AnisotropicLocalLaws/Stability/EdgeCase.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-step-step-selected
+  decl: AnisotropicLocalLaws.edgeStep_step_selected
+  kind: theorem
+  summary: Near an edge, a next-point stability estimate, a residual bound, and a selected root at the next point imply the current stability estimate with the same constant.
+  file: AnisotropicLocalLaws/Dyson/EdgeSelectedRoot.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-data-im-le
+  decl: AnisotropicLocalLaws.EdgeData.im_le
+  kind: theorem
+  summary: Im m ≤ C√(κ + η) on Θ̃^edge_e(τ, τ'), τ' ≤ τ_*, with C = edgeCup.
+  file: AnisotropicLocalLaws/BoundedSupport/EdgeLaw.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gstable-at-im-bound
+  decl: AnisotropicLocalLaws.GStableAt.im_bound
+  kind: theorem
+  summary: If Im m ≤ Cg g, Cg ≥ 1, and g and the stability constant are nonnegative, then stability with weight g and constant C₀ gives weight Im m and constant C₀Cg.
+  file: AnisotropicLocalLaws/Stability/Remarks.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/stab-iterate-bulk
+  decl: AnisotropicLocalLaws.stab_iterate_bulk
+  kind: theorem
+  summary: Bulk regularity and the explicit size conditions give segment stability with g = 1 on vertical domains in the trimmed bulk interval.
+  file: AnisotropicLocalLaws/Stability/StepBulk.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/stab-iterate-out
+  decl: AnisotropicLocalLaws.stab_iterate_out
+  kind: theorem
+  summary: Separation from the limiting support and the explicit size conditions give segment stability with g = 1 on an exterior vertical domain.
+  file: AnisotropicLocalLaws/Stability/StepExterior.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-step-quadratic-wrong-root
+  decl: AnisotropicLocalLaws.edgeStep_quadratic_wrong_root
+  kind: theorem
+  summary: The choice P = -Q with Q = q > 0 satisfies |P - Q| |P + Q| ≤ δ for every δ ≥ 0 but violates |P - Q| < 7|Q|/4.
+  file: AnisotropicLocalLaws/Dyson/EdgeRoot.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/seg-set
+  decl: AnisotropicLocalLaws.segSet
+  kind: definition
+  summary: The point z together with points of S on the same vertical line, above z, whose heights are multiples of n⁻⁵.
+  file: AnisotropicLocalLaws/Stability/Domains.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/is-stieltjes-of-lip-vert
+  decl: AnisotropicLocalLaws.IsStieltjesOf.lip_vert
+  kind: theorem
+  summary: '|u(z) - u(z'')| ≤ y |z - z''|/(Im z Im z'') for z below z'' on a vertical line.'
+  file: AnisotropicLocalLaws/Stability/Definition.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-data-p-move
+  decl: AnisotropicLocalLaws.EdgeData.P_move
+  kind: theorem
+  summary: 'The move of P: |ψ(w'' - φ(v'')) - ψ(w - φ(v))| ≤ (3/2)(|w'' - w| + C_φ|v'' - v|). With v = m(w), v'' = m(w'') it is the move of Q.'
+  file: AnisotropicLocalLaws/Edge/GridMoves.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-data-edge-quadratic
+  decl: AnisotropicLocalLaws.EdgeData.edge_quadratic
+  kind: theorem
+  summary: A small scalar residual controls the product of the coordinate sum and difference, while the parameter and coordinate errors control each other.
+  file: AnisotropicLocalLaws/Edge/QuadraticEstimate.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-induction
+  decl: AnisotropicLocalLaws.edge_induction
+  kind: theorem
+  summary: Quadratic estimates propagate along a sequence with small increments and residuals. Before the specified threshold, |P - Q| < |Q|/4 and Λ has a linear residual bound; after it, Λ has a square-root residual bound. Throughout, Λ ≤ λ₂/2.
+  file: AnisotropicLocalLaws/Stability/Core.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-atom-separation-det-law
+  decl: AnisotropicLocalLaws.edge_atom_separation_detLaw
+  kind: theorem
+  summary: Every atom of the deterministic law detLaw B A lies at distance greater than edgeTau τ₀ τ from a regular edge.
+  file: AnisotropicLocalLaws/Edge/AtomSeparation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/density-regular-near-eigenvalue
+  decl: AnisotropicLocalLaws.density_regular_near_eigenvalue
+  kind: theorem
+  summary: Near an eigenvalue b of B with multiplicity less than the rank of A, m is bounded. The vertical boundary values of m and h exist and are continuous on a real neighborhood. There the deterministic law has continuous density ρ, analytic wherever positive.
+  file: AnisotropicLocalLaws/Dyson/DensityOnComponents.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/r-perturbation-model
+  decl: AnisotropicLocalLaws.R_perturbation_model
+  kind: theorem
+  summary: If I + m₀A is invertible, ‖(I + m₀A)⁻¹‖ ≤ L with L > 0, and |u - m₀| ≤ (2L‖A‖)⁻¹, then the inverse norm at u is at most 2L and the self-energy has the stated Lipschitz bound.
+  file: AnisotropicLocalLaws/Dyson/Perturbation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/r-perturbation
+  decl: AnisotropicLocalLaws.R_perturbation
+  kind: theorem
+  summary: If I + m₀A is invertible, ‖(I + m₀A)⁻¹‖ ≤ L and 2L‖A‖ |u - m₀| ≤ 1, then I + uA is invertible, its inverse has norm at most 2L, and |φ(u) - φ(m₀)| ≤ 2L²‖A‖² |u - m₀|.
+  file: AnisotropicLocalLaws/Dyson/Perturbation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/interval-in-d
+  decl: AnisotropicLocalLaws.interval_in_D
+  kind: theorem
+  summary: An admissible real interval of radius 0 < δ ≤ 1 gives ‖(B - h₀I)⁻¹‖ ≤ δ⁻¹ and ‖(I + m̃(h₀)A)⁻¹‖ ≤ 2 (‖B‖ + |h₀| + 1)² / δ².
+  file: AnisotropicLocalLaws/Dyson/IntervalInDomain.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/imh-criterion
+  decl: AnisotropicLocalLaws.Imh_criterion
+  kind: theorem
+  summary: Suppose the matrix norms are at most τ₀⁻¹ and the aspect ratio lies in [τ₀, τ₀⁻¹]. For 0 < ω ≤ 1, Im z > 0, |z| ≤ 2τ⁻¹, and Im h(z) ≥ ω, the resolvent norm sum is at most imhUp ω τ τ₀ and Im m is at least imhLow ω τ τ₀.
+  file: AnisotropicLocalLaws/Dyson/ImaginaryPartCriterion.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-regularity-equivalent
+  decl: AnisotropicLocalLaws.edge_regularity_equivalent
+  kind: theorem
+  summary: For B = 0 and positive semidefinite A, the regular-edge condition is equivalent to that of Knowles and Yin, with one constant that depends only on the regularity, norm and aspect constants.
+  file: AnisotropicLocalLaws/CovarianceEdge/Equivalence.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/component-atom-distance
+  decl: AnisotropicLocalLaws.component_atom_distance
+  kind: theorem
+  summary: A support component with regular endpoints is separated from all atoms of the deterministic law.
+  file: AnisotropicLocalLaws/Edge/ComponentAtomDistance.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/reg-bulk-density-lower
+  decl: AnisotropicLocalLaws.regBulk_density_lower
+  kind: theorem
+  summary: The density has a positive lower bound on a trimmed regular bulk interval within the energy cutoff, under the norm and aspect bounds.
+  file: AnisotropicLocalLaws/Edge/DensityFromImaginaryPart.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/small-imh-large-density
+  decl: AnisotropicLocalLaws.small_imh_large_density
+  kind: theorem
+  summary: For a signed diagonal A and B = 0, there are points near zero with arbitrarily large density and arbitrarily small imaginary part of the boundary parameter.
+  file: AnisotropicLocalLaws/Edge/SignedDensity.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/signed-trim-density
+  decl: AnisotropicLocalLaws.signed_trim_density
+  kind: theorem
+  summary: For the same signed model, the density has a positive lower bound on a trimmed support interval away from zero, uniformly in the size.
+  file: AnisotropicLocalLaws/Edge/SignedDensity.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/mdet
+  decl: AnisotropicLocalLaws.mdet
+  kind: definition
+  summary: "mdet selects a scalar Dyson solution with positive imaginary part when one exists and returns zero otherwise."
+  file: AnisotropicLocalLaws/Dyson/ExistsUnique.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/mdet-spec
+  decl: AnisotropicLocalLaws.mdet_spec
+  kind: theorem
+  summary: "For symmetric A and B of positive sizes and Im z > 0, mdet solves the scalar Dyson equation and has positive imaginary part."
+  file: AnisotropicLocalLaws/Dyson/ExistsUnique.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/exists-unique-solves-dyson
+  decl: AnisotropicLocalLaws.existsUnique_solvesDyson
+  kind: theorem
+  summary: The scalar Dyson equation has exactly one solution of positive imaginary part, for symmetric A and B of positive size and Im z > 0.
+  file: AnisotropicLocalLaws/Dyson/ExistsUnique.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/edge-uniform-exists
+  decl: AnisotropicLocalLaws.edge_uniform_exists
+  kind: theorem
+  summary: A positive radius that depends only on τ₀ and τ gives both local laws near every regular edge, with one threshold for fixed standing constants and tail function.
+  file: AnisotropicLocalLaws/LocalLaw/UniformEdge.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/norm-z-general-sharp
+  decl: AnisotropicLocalLaws.norm_Z_general_sharp
+  kind: theorem
+  summary: "Assume τ₀ > 0, τ₀ ≤ p/n ≤ τ₀⁻¹ at every positive size and eventually i.i.d. centered entries of variance 1/n, fourth moment at most C₄/n² and almost sure absolute bound χ ≤ n^(−cχ) for fixed cχ > 0. Then ‖Z‖² ≤ (1 + √(p/n))² + ε with high probability for each ε > 0."
+  file: AnisotropicLocalLaws/SampleNorm/SharpBound.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/norm-z-general-const
+  decl: AnisotropicLocalLaws.norm_Z_general_const
+  kind: theorem
+  summary: "Assume τ₀ > 0, τ₀ ≤ p/n ≤ τ₀⁻¹ at every positive size and eventually i.i.d. centered entries of variance 1/n, fourth moment at most C₄/n² and almost sure absolute bound χ ≤ n^(−cχ) for fixed cχ > 0. Then ‖Z‖ ≤ 2 + √(τ₀⁻¹) with high probability. No A or B is needed."
+  file: AnisotropicLocalLaws/SampleNorm/GeneralBound.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ridge-identity
+  decl: AnisotropicLocalLaws.ridge_identity
+  kind: theorem
+  summary: "For a symmetric invertible square root Sh of Σ and B_V = Sh⁻¹ V Sh⁻¹, one has Sh (B_V + ZᵀAZ) Sh = Sh ZᵀAZ Sh + V."
+  file: AnisotropicLocalLaws/Ridge/Linearization.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/ridge-q-eq
+  decl: AnisotropicLocalLaws.ridgeQ_eq
+  kind: theorem
+  summary: "For a symmetric invertible square root Sh of Σ, ridgeQ equals Sh⁻¹ (B_V + ZᵀAZ)⁻¹ Sh⁻¹ with Lean’s total inverse convention. This identity alone does not assert invertibility of the shifted matrix."
+  file: AnisotropicLocalLaws/Ridge/Linearization.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/comparison-uniform-ext
+  decl: AnisotropicLocalLaws.comparison_uniform_ext
+  kind: theorem
+  summary: "For fixed numerical parameters and thresholds r, r₀, rJ and rK, the exterior comparison holds under ModelAt and ComparisonInputAt without an edge-window restriction."
+  file: AnisotropicLocalLaws/Comparison/Uniform.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/comparison-uniform-bulk
+  decl: AnisotropicLocalLaws.comparison_uniform_bulk
+  kind: theorem
+  summary: "For fixed numerical parameters, thresholds r, r₀, rJ and rK and a common lower bound c(τ′/2) ≥ c₀ > 0, the bulk comparison holds under ModelAt and ComparisonInputAt without an edge-window restriction."
+  file: AnisotropicLocalLaws/Comparison/Uniform.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/decomposition-support-endpoints
+  decl: AnisotropicLocalLaws.decomposition_support_endpoints
+  kind: theorem
+  summary: The support consists of finitely many isolated atoms, which are eigenvalues of B, and ordered intervals with density ρ. Each interval endpoint is an eigenvalue of B or the image under x of a zero of the derivative of x.
+  file: AnisotropicLocalLaws/Dyson/EndpointCharacterization.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/residual-bounds-as
+  decl: AnisotropicLocalLaws.residual_bounds_as
+  kind: theorem
+  summary: "Given an auxiliary ModelSeq, SubDom, EntriesAS, eventual support decay and the initial comparison with the stated growth bound, the sum of residual norms restricted to events with the pointwise auxiliary resolvent bound has scale PhiT²."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-residual-event-as
+  decl: AnisotropicLocalLaws.Model.residual_event_as
+  kind: theorem
+  summary: "Under Model, EntriesAS and the stated height, support and profile bounds, the sum of residual norms restricted to events with the pointwise auxiliary resolvent bound has scale PhiT²."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/self-improving-as
+  decl: AnisotropicLocalLaws.self_improving_as
+  kind: theorem
+  summary: "Under an auxiliary ModelSeq, SubDom, EntriesAS and eventual support decay, a nonnegative profile φ nonincreasing in height with eventual φ ≤ n^(−c₁), c₁ > 0, and J − Π = O_≺(φ) gives scales PhiT²/(g + PhiT) for m_n − m and PhiT for q_n − q and J − Π."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-as-upsilon-derivative-as
+  decl: AnisotropicLocalLaws.QAssAS.Upsilon_derivative_as
+  kind: theorem
+  summary: "Under QAssAS, for each fixed r the r-th entry derivatives of the bilinear forms of Υ° = XJ + Γ[J]J have scale (1 + φ)^(r + 2) uniformly in sites and complex unit-ball vectors."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-as-aniso-terms-i-as
+  decl: AnisotropicLocalLaws.QAssAS.aniso_terms_i_as
+  kind: theorem
+  summary: "Under QAssAS for e ≥ 1, the norm of the initial term plus X₁, which uses κ₂, is deterministically dominated by PhiT² M^(2e−2), where M = (E|Υ°_uv|^(2e))^(1/(2e))."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-as-aniso-terms-ii-as
+  decl: AnisotropicLocalLaws.QAssAS.aniso_terms_ii_as
+  kind: theorem
+  summary: "Under QAssAS for e ≥ 1 and k ≥ 2, X_k uses κ_(k+1)/k! and is deterministically dominated in norm by the sum of PhiT^j M^(2e−j) for 1 ≤ j ≤ 2e, where M = (E|Υ°_uv|^(2e))^(1/(2e))."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-as-aniso-terms-iii-as
+  decl: AnisotropicLocalLaws.QAssAS.aniso_terms_iii_as
+  kind: theorem
+  summary: "Under QAssAS, for e ≥ 1, D > 0 and every order ℓ ≥ cumulantOrder D cχ e, the sum of the remainder norms and each norm are at most n^(−D) for large n, uniformly in the labels."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-det-qass-as
+  decl: AnisotropicLocalLaws.ModelDet.qAss_as
+  kind: theorem
+  summary: "ModelDet, EntriesAS, eventual χ ≤ n^(−cχ), η ≥ n^(−1+τ) and 0 ≤ φ ≤ n^δ₀ at every labeled point, 0 < δ₀ < τ, 2δ₀ < cχ and J − Π = O_≺(φ) give QAssAS with exponent cχ − 2δ₀."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-q-bounds-ii-as
+  decl: AnisotropicLocalLaws.Model.Q_bounds_ii_as
+  kind: theorem
+  summary: "Under Model and EntriesAS with eventual rho2 ≤ 1, (1 + φ)χ ≤ n^(−cχ) and η ≥ 1/n, bilinear forms of Q have scale (1 + φ)⁴ (χ + √rho2)³ uniformly over unit-ball vectors and test matrices."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/qass-as-gamo-entry-as
+  decl: AnisotropicLocalLaws.QAssAS.Gamo_entry_as
+  kind: theorem
+  summary: "Under QAssAS, including the eventual scale bounds, bilinear forms of Γ_o[J]J on the complex unit ball are stochastically dominated by rho2."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamma-o-xj-as
+  decl: AnisotropicLocalLaws.gamma_o_XJ_as
+  kind: theorem
+  summary: "The expected second-block row of XJ equals the two resolvent-product sums, and the negative covariance-map terms, plus one row remainder, for entries bounded almost surely."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSurePartialExpectation.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamma-o-ups-two-as
+  decl: AnisotropicLocalLaws.gamma_o_Ups_two_as
+  kind: theorem
+  summary: "The expected second-block fluctuation is the negative expectation of Γ_o[J]J plus the row remainder, for entries bounded almost surely. On that row Γ_o[J]J equals n⁻¹ J P₁ J at every outcome."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSurePartialExpectation.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamma-o-ups-one-as
+  decl: AnisotropicLocalLaws.gamma_o_Ups_one_as
+  kind: theorem
+  summary: "The expected first-block fluctuation is -n⁻¹ E(J P₂ J) plus the row remainder, for entries bounded almost surely."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSurePartialExpectation.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/gamma-o-bound-as
+  decl: AnisotropicLocalLaws.gamma_o_bound_as
+  kind: theorem
+  summary: "If J - Π = O_≺(φ) with φ ≥ 0 on a spectral subdomain, the entries of Γ_o[J]J with a second-block row are stochastically dominated by rho2, for entries bounded almost surely."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSurePartialExpectation.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/cumulant-order
+  decl: AnisotropicLocalLaws.cumulantOrder
+  kind: definition
+  summary: "An explicit expansion order that depends only on the decay exponent D, the support exponent c and the moment index e."
+  file: AnisotropicLocalLaws/Fluctuation/AnisotropicTerms.lean
+  status: internal
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-det-aniso-terms-as
+  decl: AnisotropicLocalLaws.ModelDet.aniso_terms_as
+  kind: theorem
+  summary: "The three terms of the moment expansion for almost surely bounded entries, with 0 < δ₀ < min τ cχ / 10, 0 ≤ φ ≤ n^δ₀ and J − Π = O_≺(φ). Each remainder is at most n^(−d) for large n at every order l ≥ cumulantOrder d (cχ/2) e."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/model-det-aniso-terms-iii-as
+  decl: AnisotropicLocalLaws.ModelDet.aniso_terms_iii_as
+  kind: theorem
+  summary: "Under the hypotheses of ModelDet.qAss_as with 4δ₀ ≤ cχ, for D > 0, e ≥ 1 and each fixed ℓ ≥ cumulantOrder D (cχ/2) e, the sum of the remainder norms and each norm are at most n^(−D) for large n, uniformly in the labels."
+  file: AnisotropicLocalLaws/Fluctuation/AlmostSureVersions.lean
+  status: reusable
+  keywords:
+  - random-matrices
+- id: anisotropic-local-laws-lean/higher-cumulants-i-as
+  decl: AnisotropicLocalLaws.higher_cumulants_i_as
+  kind: theorem
+  summary: "Part (i) of the cumulant lemma with every polynomial bound assumed almost surely: the sum of derivative integrals weighted by kap(n,s)/k!, where the paper takes kap to be the entry cumulant, is dominated by powers of ψ and normalized moments of Y₀."
+  file: AnisotropicLocalLaws/Probability/HigherCumulantsAS.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/higher-cumulants-ii-as
+  decl: AnisotropicLocalLaws.higher_cumulants_ii_as
+  kind: theorem
+  summary: "Part (ii) with the polynomial bound assumed almost surely: for an allocation of total order k with w active factors, the weighted site sum is dominated by c (1 + φ)^(k - w) β^w α."
+  file: AnisotropicLocalLaws/Probability/HigherCumulantsAS.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/higher-cumulants-ii-cases-as
+  decl: AnisotropicLocalLaws.higher_cumulants_ii_cases_as
+  kind: theorem
+  summary: "The three possible pairs (r, w) of part (ii) when w ≥ k - 1, with their bounds in γ₀, γ₁ and γ₂, and the polynomial bound assumed almost surely."
+  file: AnisotropicLocalLaws/Probability/HigherCumulantsAS.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/sdom-written-out
+  decl: AnisotropicLocalLaws.SDom_def
+  kind: theorem
+  summary: "The definition written out. ξ ≺ ζ: for all ε, D > 0, for large n and every label, P(ξ > n^ε ζ) ≤ n^(-D)."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/odom-written-out
+  decl: AnisotropicLocalLaws.ODom_def
+  kind: theorem
+  summary: "The definition written out. ξ = O_≺(ζ) for complex ξ means |ξ| ≺ ζ."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/odom-mat-written-out
+  decl: AnisotropicLocalLaws.ODomMat_def
+  kind: theorem
+  summary: "The definition written out. K = O_≺(ζ) for matrices: |xᵀ K y| ≺ ζ ‖x‖ ‖y‖ uniformly over deterministic real x, y."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/ddom-written-out
+  decl: AnisotropicLocalLaws.DDom_def
+  kind: theorem
+  summary: "The definition written out. Domination between deterministic families: for every ε > 0, a ≤ n^ε b for all large n, uniformly over the labels."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/whp-written-out
+  decl: AnisotropicLocalLaws.WHP_def
+  kind: theorem
+  summary: "The definition written out. Ξ holds with high probability: for every D > 0, P(Ξᶜ) ≤ n^(-D) for large n."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/entry-tail-control-written-out
+  decl: AnisotropicLocalLaws.EntryTailControl_def
+  kind: theorem
+  summary: "The definition written out. Tail control of the entries: 0 < cχ, n^(-1/2) ≤ χ ≤ n^(-cχ) and max |Z_ab| ≺ χ."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/heavy-law-written-out
+  decl: AnisotropicLocalLaws.HeavyLaw_def
+  kind: theorem
+  summary: "The definition written out. A symmetric law of variance one whose tail lies between c s^(-ν) and C s^(-ν) for every s ≥ 1, with c > 0 and ν > 4."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/ex-k-written-out
+  decl: AnisotropicLocalLaws.exK_def
+  kind: theorem
+  summary: "The definition written out. The truncation level n^(2/ν + δ)."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/ex-s2-written-out
+  decl: AnisotropicLocalLaws.exS2_def
+  kind: theorem
+  summary: "The definition written out. The truncated second moment at K."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/ex-g-written-out
+  decl: AnisotropicLocalLaws.exG_def
+  kind: theorem
+  summary: "The definition written out. The truncated entry, multiplied by the reciprocals of √n and of the square root of its truncated second moment."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/ex-z-written-out
+  decl: AnisotropicLocalLaws.exZ_def
+  kind: theorem
+  summary: "The definition written out. The example matrix: exG applied to every entry of Y."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/original-pencil-written-out
+  decl: AnisotropicLocalLaws.originalPencil_def
+  kind: theorem
+  summary: "The definition written out. The linearized matrix, with blocks B - z, (Xᵀ, 0), (X; 0) and [0, 1; 1, A]. For real symmetric A and B, real X and Im z > 0, pencil_isUnit, J_block and blk11_J give invertibility and the inverse formulas."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/is-regular-edge-written-out
+  decl: AnisotropicLocalLaws.IsRegularEdge_def
+  kind: theorem
+  summary: "The definition written out. The four regularity tests for given e and he: the interval of radius τ around he is admissible, x̃(he) = e, x̃'(he) = 0 and |x̃''(he)| ≥ τ. The paper fixes τ > 0 and takes for he the parameter of the edge e."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/reg-bulk-written-out
+  decl: AnisotropicLocalLaws.RegBulk_def
+  kind: theorem
+  summary: "The definition written out. The regularity test for a bulk component at one size: its length is at least τ, and for every τ' > 0 the boundary values of z - φ(m(z)) exist on [l + τ', u - τ'] with imaginary part at least c(τ') > 0."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/ibulk-written-out
+  decl: AnisotropicLocalLaws.Ibulk_def
+  kind: theorem
+  summary: "The definition written out. The interval [l, u] shortened by τ' at both ends."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/pi-of-written-out
+  decl: AnisotropicLocalLaws.PiOf_def
+  kind: theorem
+  summary: "The definition written out. The deterministic block matrix with parameters m and q."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/pimat-written-out
+  decl: AnisotropicLocalLaws.Pimat_def
+  kind: theorem
+  summary: "The definition written out. The matrix Π(z) evaluated at a given scalar m, with q = n⁻¹ Tr(A (1 + m A)⁻¹). The paper's deterministic equivalent is the case m = mdet B A z."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/mdet-written-out
+  decl: AnisotropicLocalLaws.mdet_def
+  kind: theorem
+  summary: "The definition written out. m(z) is a solution of the scalar equation with positive imaginary part, if there is one, and zero otherwise."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/resid-le-written-out
+  decl: AnisotropicLocalLaws.ResidLe_def
+  kind: theorem
+  summary: "The definition written out. The two matrices to invert at u are invertible, and u solves the scalar equation up to an error of size δ."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/is-stieltjes-of-written-out
+  decl: AnisotropicLocalLaws.IsStieltjesOf_def
+  kind: theorem
+  summary: "The definition written out. On the upper half-plane, u is y times the Stieltjes transform of a probability measure."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/seg-set-written-out
+  decl: AnisotropicLocalLaws.segSet_def
+  kind: theorem
+  summary: "The definition written out. The segment above z: z itself and the points of S N on the vertical line through z, at height between Im z and τ⁻¹, whose height is a multiple of N^(-5)."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/gstable-at-written-out
+  decl: AnisotropicLocalLaws.GStableAt_def
+  kind: theorem
+  summary: "The definition written out. Stability at one size: every Stieltjes transform of mass p/n that solves the scalar equation up to an admissible δ along the segment above z satisfies |u(z) - m(z)| ≤ C₀ δ/(g + √δ)."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/gstable-written-out
+  decl: AnisotropicLocalLaws.GStable_def
+  kind: theorem
+  summary: "The definition written out. Stability on a strip: g > 0, and GStableAt holds with one constant at all large sizes."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/iid-entries-written-out
+  decl: AnisotropicLocalLaws.IidEntries_def
+  kind: theorem
+  summary: "The definition written out. Independent, identically distributed entries: measurable, centred, with variance 1/n and fourth moment at most C₄/n²."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/iid-as-written-out
+  decl: AnisotropicLocalLaws.IidAS_def
+  kind: theorem
+  summary: "The definition written out. Such entries, bounded by χ almost surely. The bounds on χ itself are stated where this is used."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/interp-m-written-out
+  decl: AnisotropicLocalLaws.interpM_def
+  kind: theorem
+  summary: "The definition written out. The matrix that takes the entries of Z₁ before position (i₀, j₀) and those of Z₂ from it on, in lexicographic order."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/trunc-at-written-out
+  decl: AnisotropicLocalLaws.TruncAt_def
+  kind: theorem
+  summary: "The definition written out. The bounded-support model at one size: independent entries bounded by χ almost surely, identically distributed or taken from two such matrices (more laws than Definition 3.2), with the conditions on A, B and p/n. Positivity of cχ is separate."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/site-bounds-written-out
+  decl: AnisotropicLocalLaws.SiteBounds_def
+  kind: theorem
+  summary: "The definition written out. The stochastic bounds of part (ii) of the cumulant lemma, with φ, α, β ≥ 0. The paper also assumes γ₀, γ₁, γ₂ ≥ 0; Lean imposes no sign conditions on them."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/site-data-as-written-out
+  decl: AnisotropicLocalLaws.SiteDataAS_def
+  kind: theorem
+  summary: "The definition written out. The data of the cumulant lemma: a weight in [0, 1], eventually at most n^C sites, nonnegative almost everywhere strongly measurable families, and a common factor Yabs that is eventually at most n^C almost surely for each label."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/cumulant-order-written-out
+  decl: AnisotropicLocalLaws.cumulantOrder_def
+  kind: theorem
+  summary: "The definition written out. A sufficient lower threshold for the order at which the cumulant expansion is truncated."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/regular-model-written-out
+  decl: AnisotropicLocalLaws.RegularModel_def
+  kind: theorem
+  summary: "The definition written out. A deterministic model whose support is the union of a given finite set and closed intervals [l k, u k], with all interval ends τ-regular edges."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]
+- id: anisotropic-local-laws-lean/pi-der-c-written-out
+  decl: AnisotropicLocalLaws.piDerC_def
+  kind: theorem
+  summary: "The definition written out. The constant in the bound for the derivative of Π."
+  file: AnisotropicLocalLaws/DefinitionsStated.lean
+  status: reusable
+  keywords: [random-matrices]

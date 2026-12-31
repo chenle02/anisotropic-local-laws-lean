@@ -1,0 +1,32 @@
+name = "anisotropic-local-laws-lean"
+version = "0.1.0"
+versionTags = ["v*"]
+description = "Local laws and eigenvalue rigidity for additively deformed quadratic random matrices, in Lean 4 with Mathlib"
+keywords = ["math", "probability", "random-matrices", "local-law", "formalization"]
+license = "Apache-2.0"
+defaultTargets = ["AnisotropicLocalLaws"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "AnisotropicLocalLaws"
+globs = ["AnisotropicLocalLaws", "AnisotropicLocalLaws.+"]
+
+[[lean_lib]]
+name = "AxiomCheck"
+globs = ["AxiomCheck"]
+
+[[lean_lib]]
+name = "ChallengeDefs"
+globs = ["ChallengeDefs", "ChallengeDefs.+"]
+
+[[lean_lib]]
+name = "Challenge"
+globs = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+globs = ["Solution"]

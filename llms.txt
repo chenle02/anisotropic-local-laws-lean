@@ -1,0 +1,23 @@
+# anisotropic-local-laws-lean
+
+> Lean 4 / Mathlib proofs of the results of "Anisotropic Local Laws for Additively Deformed Quadratic Random Matrices" by Haoran Li and Le Chen: local laws, eigenvalue rigidity and linear statistics for H = Z^T A Z + B, with Z a real random matrix with i.i.d. centred entries of variance 1/n, subject to the moment, tail and dimension bounds of the theorems, and A, B deterministic real symmetric matrices.
+
+Documentation: https://chenle02.github.io/anisotropic-local-laws-lean/
+Source: https://github.com/chenle02/anisotropic-local-laws-lean
+
+The Lean statement decides the hypotheses and quantifiers of each result. Lean does not check that it agrees with the paper. The paper is not posted yet, and the numbers used here are those of an unposted version.
+
+## Read first
+
+- [README.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/README.md): main theorems, assumptions, scope, build and verification
+- [docs/what-is-proved.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/docs/what-is-proved.md): main theorems beside the statements in the paper, with the differences
+- [docs/verification.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/docs/verification.md): generated; every numbered statement, its Lean theorems and the recorded checks
+- [docs/notation.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/docs/notation.md): notation of the paper and the Lean definitions
+
+## Source
+
+- [AnisotropicLocalLaws.lean](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/AnisotropicLocalLaws.lean): root module
+- [Challenge.lean](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/Challenge.lean): every indexed theorem stated without its proof; the definitions it uses are copied into ChallengeDefs/
+- [claims.yaml](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/claims.yaml), [coverage.yaml](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/coverage.yaml): data behind the generated pages
+- [verify.sh](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/verify.sh): clean build, axioms of every claim, four control tests
+- [CITATION.cff](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/CITATION.cff): citation of the software and the paper

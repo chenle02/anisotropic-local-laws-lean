@@ -1,0 +1,969 @@
+schema: coverage/1
+package: anisotropic-local-laws-lean
+kind: paper
+manuscript:
+  title: Anisotropic Local Laws for Additively Deformed Quadratic Random Matrices
+  version: unposted
+summary: 'Every numbered statement of the paper has a Lean counterpart below. The notes record differences in scope and constants. In Lemma 3.28(iii) the expansion order depends on D, d and cχ, as in the paper.'
+rows:
+- paper:
+    number: Definition 1.1
+    title: Stochastic domination
+    statement: |-
+      (i) Let
+      \[\xi=\left(\xi^{(n)}(u): n \in \mathbb{N}, u \in U^{(n)}\right), \quad \zeta=\left(\zeta^{(n)}(u): n \in \mathbb{N}, u \in U^{(n)}\right)\]
+      be two families of nonnegative random variables indexed by a possibly $n$-dependent parameter set $U^{(n)}$. We say that $\xi$ is stochastically dominated by $\zeta$, uniformly in $u$, if for every $\varepsilon>0$ and $D>0$,
+      \[\sup _{u \in U^{(n)}} \mathbb{P}\left[\xi^{(n)}(u)>n^{\varepsilon} \zeta^{(n)}(u)\right] \leq n^{-D}\]
+      for all $n \geq n_0(\varepsilon, D)$. Throughout the paper, stochastic domination is uniform in all parameters that are not explicitly fixed, including matrix indices, deterministic vectors, and spectral parameters $z$. The threshold $n_0(\varepsilon, D)$ may depend on fixed constants, such as $\tau$ in Definition 1.9.
+      (ii) We write $\xi \prec \zeta$ if $\xi$ is stochastically dominated by $\zeta$ uniformly in $u$. For a family $\xi$ of complex random variables, we write $\xi=O_{\prec}(\zeta)$ if $|\xi| \prec \zeta$. For complex $\xi$, we also write $\xi\prec\zeta$ if $|\xi|\prec\zeta$.
+      (iii) For matrices, we interpret $O_{\prec}(\cdot)$ in the weak operator sense. Let $K$ be a family of complex square random matrices and $\zeta$ a family of nonnegative random variables. We write $K=O_{\prec}(\zeta)$ if $|\langle\mathbf{v}, K \mathbf{w}\rangle| \prec \zeta\|\mathbf{v}\|\|\mathbf{w}\|$ uniformly in deterministic real vectors $\mathbf{v}$ and $\mathbf{w}$, where $\langle\mathbf v,\mathbf w\rangle:=\mathbf v^{\mathsf T}\mathbf w$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/sdom-written-out
+  - anisotropic-local-laws-lean/odom-written-out
+  - anisotropic-local-laws-lean/odom-mat-written-out
+  - anisotropic-local-laws-lean/ddom-written-out
+- paper:
+    number: Definition 1.2
+    title: High probability
+    statement: |-
+      An $n$-dependent event $\Xi=\Xi_n$ holds with high probability if, for every $D>0$, $\mathbb P(\Xi^c)\leq n^{-D}$ for all sufficiently large $n$. Equivalently, $1-\mathbf 1_{\Xi}\prec0$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/whp-written-out
+  - anisotropic-local-laws-lean/whp-iff
+- paper:
+    number: Definition 1.3
+    title: Bounded support condition
+    statement: |-
+      Fix a constant $c_\chi\in (0,1/2]$, and let $\chi=\chi_n$ be deterministic with $n^{-1/2}\leq\chi\leq n^{-c_\chi}$. We say that $\mathbf Z$ has support $\chi$ if
+      \[\max_{i,j}|\mathbf z_{ij}|\prec\chi. \tag{1.1}\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/entry-tail-control-written-out
+  - anisotropic-local-laws-lean/entry-tail-control-of-moments
+  note: The Lean record asks only that the exponent c_chi is positive.
+- paper:
+    number: Example 1.4
+    title: Truncated heavy tails
+    statement: |-
+      Let $\nu>4$, and let $\mathbf y$ be symmetric with $\mathbb E\mathbf y^2=1$ and $cs^{-\nu}\leq\mathbb P(|\mathbf y|>s)\leq Cs^{-\nu}$ for $s\geq1$, for instance a rescaled Student $t$-distribution with $\nu$ degrees of freedom. Fix $\delta\in(0,1/2-2/\nu)$, let $K:= n^{2/\nu+\delta}$, let $\mathbf y_{ij}$ be independent copies of $\mathbf y$, and set
+      \[\sqrt n\,\mathbf z_{ij}:= s_n^{-1}\mathbf y_{ij}\mathbf 1(|\mathbf y_{ij}|\leq K), \qquad s_n^2:=\mathbb E\bigl[\mathbf y^2\mathbf 1(|\mathbf y|\leq K)\bigr].\]
+      Then, for large $n$, $\mathbf Z$ satisfies (C1) and has support $\chi=n^{-1/2}K=n^{-1/2+2/\nu+\delta}$, while $\mathbb E|\sqrt n\,\mathbf z_{ij}|^k\to\infty$ for $k\geq\nu$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/ex-c1
+  - anisotropic-local-laws-lean/ex-c4
+  - anisotropic-local-laws-lean/ex-moments
+  - anisotropic-local-laws-lean/ex-no-truncation
+  - anisotropic-local-laws-lean/ex-z-of-not-truncated
+  - anisotropic-local-laws-lean/ex-k-eq
+  - anisotropic-local-laws-lean/fixed-law-support
+  - anisotropic-local-laws-lean/model-seq-fixed-law
+  - anisotropic-local-laws-lean/student-model-seq
+  - anisotropic-local-laws-lean/student-nonvacuous
+  - anisotropic-local-laws-lean/heavy-law-written-out
+  - anisotropic-local-laws-lean/ex-k-written-out
+  - anisotropic-local-laws-lean/ex-s2-written-out
+  - anisotropic-local-laws-lean/ex-g-written-out
+  - anisotropic-local-laws-lean/ex-z-written-out
+  - anisotropic-local-laws-lean/student-heavy
+  - anisotropic-local-laws-lean/student-base-density
+  - anisotropic-local-laws-lean/student-c1-c4
+  - anisotropic-local-laws-lean/abs-ex-g-le
+- paper:
+    number: Definition 1.5
+    title: Linearization and linearized resolvent
+    statement: |-
+      For $z\in\mathbb{C}^+$, define the $(p+2n)\times(p+2n)$ linearization matrix
+      \[\mathbf{L}(z):= L_0(z)+\mathbf{X}, \qquad L_0(z):= \begin{pmatrix} B-zI_p & 0 & 0\\ 0 & 0 & I_n\\ 0 & I_n & A \end{pmatrix}, \qquad \mathbf{X}:= \begin{pmatrix} 0 & \mathbf{Z}^{\mathsf T} & 0\\ \mathbf{Z} & 0 & 0\\ 0 & 0 & 0 \end{pmatrix}. \tag{1.2}\]
+      $\mathbf{L}(z)$ is invertible, and its inverse, called the linearized resolvent, is such that
+      \[\mathbf J(z):= \mathbf{L}(z)^{-1} =D_0 +\mathbf W\mathbf G(z)\mathbf W^{\mathsf T}, \quad D_0:=\begin{pmatrix}0&0&0\\0&-A&I_n\\0&I_n&0\end{pmatrix}, \quad \mathbf W:=\begin{pmatrix}I_p\\A\mathbf Z\\-\mathbf Z\end{pmatrix}. \tag{1.3}\]
+      In particular, the upper-left $p\times p$ block of $\mathbf{J}(z)$ is $\big(\mathbf{Z}^{\mathsf T}A\mathbf{Z}+B-zI_p\big)^{-1} =\mathbf{G}(z)$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/original-pencil-written-out
+  - anisotropic-local-laws-lean/pencil-split
+  - anisotropic-local-laws-lean/pencil-is-unit
+  - anisotropic-local-laws-lean/j-block
+  - anisotropic-local-laws-lean/blk11-j
+- paper:
+    number: Lemma 1.6
+    title: '(no printed title) Atoms and density of the limiting spectral law'
+    statement: |-
+      Suppose that (C2) and (C3) hold.
+      (R1) (Theorem 3.2 of H. Li (2025)) For $E\in\mathbb{R}$, let $k_B(E):=\dim\ker(B-EI_p)$. Then
+      \[F(\{E\}) =\frac{1}{p}\max\bigl\{ k_B(E)-\operatorname{rank}(A),\,0 \bigr\}.\]
+      Thus, the atoms of $F$ are precisely the eigenvalues of $B$ whose multiplicities exceed $\operatorname{rank}(A)$. The distribution function of $F$ is continuous at every other point.
+      (R2) (Theorem 3.1 of H. Li (2025) and Lemma B.2) Define the exceptional set by
+      \[\mathcal{X}_n := \{E\in\operatorname{spec}(B):k_B(E)\geq\operatorname{rank}(A)\}.\]
+      By (R1), this set contains all atoms of $F$. Each eigenvalue for which $k_B(E)=\operatorname{rank}(A)$ has zero mass under $F$ and may lie on the boundary of its support. For every $E\in\mathbb{R}\setminus\mathcal{X}_n$, the boundary values
+      \[m(E+\mathrm{i}0):= \lim_{\eta\downarrow0}m(E+\mathrm{i}\eta), \qquad h(E+\mathrm{i}0):= \lim_{\eta\downarrow0}h(E+\mathrm{i}\eta)\]
+      exist and are finite. Both are continuous functions of $E$ on $\mathbb{R}\setminus\mathcal{X}_n$. The restriction of $F$ to this set is absolutely continuous with continuous density
+      \[\rho(E)=\frac{n}{\pi p}\Im m(E+\mathrm{i}0).\]
+      Moreover, $\rho$ is real analytic on $\{E\in\mathbb{R}\setminus\mathcal{X}_n:\rho(E)>0\}$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/det-law-atoms-and-density
+  - anisotropic-local-laws-lean/det-law-cdf-continuous
+  - anisotropic-local-laws-lean/det-law-atom-mass
+  - anisotropic-local-laws-lean/atom-pos-iff
+  - anisotropic-local-laws-lean/density-regular
+- paper:
+    number: Lemma 1.7
+    title: Theorem 4.1 and Proposition 4.4 of H. Li (2025)
+    statement: |-
+      Assume the conditions of Lemma 1.6.
+      (R3) Let
+      \[\mathcal{D}_+ := \{h\in\mathcal{D}:x'(h)>0\}.\]
+      The restriction of $x$ to $\mathcal{D}_+$ is a bijection onto $\mathbb{R}\setminus\operatorname{supp}(F)$. For each atom $\omega$ of $F$, there exists an open interval $\mathcal{N}_\omega$ containing $\omega$ such that
+      \[\mathcal{N}_\omega\setminus\{\omega\}\subseteq\mathcal{D}_+, \qquad \lim_{h\to \omega-}x(h) =\lim_{h\to \omega+}x(h)=\omega.\]
+      Consequently, $\omega$ is an isolated point of $\operatorname{supp}(F)$. More precisely, there exists $\delta_\omega>0$ such that
+      \[(\omega-\delta_\omega,\omega+\delta_\omega)\cap\operatorname{supp}(F)=\{\omega\}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/gap-image-bij-on
+  - anisotropic-local-laws-lean/mem-dom-plus-near-atom
+  - anisotropic-local-laws-lean/tendsto-x-real-atom
+  - anisotropic-local-laws-lean/atom-isolated
+- paper:
+    number: Corollary 1.8
+    title: Decomposition of the support
+    statement: |-
+      There exist nonnegative integers $N_A,N_I$ and finite sets
+      \[\begin{aligned} \mathcal{A}=\mathcal{A}_n &:= \{\omega_k:1\leq k\leq N_A\},\\ \mathcal{E}=\mathcal{E}_n &:= \{l_k,u_k:1\leq k\leq N_I\}, \end{aligned} \tag{1.7}\]
+      of atoms and interval endpoints, respectively, such that
+      \[\operatorname{supp}(F) = \left(\bigcup_{k=1}^{N_A}\{\omega_k\}\right) \cup \left(\bigcup_{k=1}^{N_I}[l_k,u_k]\right).\]
+      All components are pairwise disjoint. The interval components are nondegenerate and indexed from left to right, so that
+      \[l_k<u_k \quad (1\leq k\leq N_I), \qquad u_k<l_{k+1} \quad (1\leq k<N_I).\]
+      Each $\omega_k$ is an isolated atom of $F$ and an eigenvalue of $B$. The restriction of $F$ to each interval $[l_k,u_k]$ is absolutely continuous with density $\rho$. If $N_A=0$, then $\mathcal{A}=\varnothing$ and $\operatorname{supp}(F)$ consists entirely of interval components. The number of components is finite, since each atom is an eigenvalue of $B$ and each interval endpoint is either an eigenvalue of $B$ or the image under $x$ of a zero of $x'$, which is a nonzero rational function.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/decomposition-support-endpoints
+  - anisotropic-local-laws-lean/decomposition-support-density
+- paper:
+    number: Definition 1.9
+    title: Regularity
+    statement: |-
+      Fix $\tau>0$ independent of $n$, and write $\mathcal{N}(h,\tau):=(h-\tau,h+\tau)$.
+      (i) An edge $e\in\mathcal{E}$ with associated parameter $h_e$ is regular with parameter $\tau$ if
+      \[\mathcal{N}(h_e,\tau)\subset\mathcal{D}, \qquad x(h_e)=e, \qquad x'(h_e)=0, \qquad |x''(h_e)|\geq\tau.\]
+      (ii) A bulk component $(l_k,u_k)$ is regular with parameter $\tau$ if $u_k-l_k\geq\tau$ and, for every fixed $\tau'>0$, there exists a constant $c_{\tau,\tau'}>0$, independent of $n$, such that $h(E+ \mathrm{i}0)$ exists and $\Im h(E+\mathrm{i}0) \geq c_{\tau, \tau'}$ for all $E\in [l_k + \tau', u_k -\tau']$ (if nonempty).
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/is-regular-edge-written-out
+  - anisotropic-local-laws-lean/reg-bulk-written-out
+  - anisotropic-local-laws-lean/ibulk-written-out
+- paper:
+    number: Definition 1.10
+    title: Deterministic equivalent
+    statement: |-
+      For $z\in\mathbb{C}^+$, define
+      \[\Pi(z) =\begin{bmatrix} M(z) & 0 & 0\\ 0 & - A R(z) & R(z)\\ 0 & R(z) & m(z) R(z) \end{bmatrix},\]
+      where $M(z)$ solves (1.4), $m(z)$ is its normalized trace as defined in (1.5), and
+      \[R(z)= (I_n + m(z) A)^{-1}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/pi-of-written-out
+  - anisotropic-local-laws-lean/pimat-written-out
+  - anisotropic-local-laws-lean/mdet-written-out
+  - anisotropic-local-laws-lean/mdet-spec
+  - anisotropic-local-laws-lean/exists-unique-solves-dyson
+  note: 'The deterministic equivalent is Pimat evaluated at mdet, the solution of the scalar Dyson system with positive imaginary part. The scalar mdet equals the normalized trace of the matrix solution M(z).'
+- paper:
+    number: Theorem 1.11
+    title: Anisotropic and averaged local laws on the common domain
+    statement: |-
+      Suppose that (C1)–(C4) hold. Assume that all edges $e\in\mathcal{E}$ and all bulk components $(l_k,u_k)$ are regular with parameter $\tau$ in the sense of Definition 1.9. Then the estimates
+      \begin{align}\mathbf{J}(z)-\Pi(z) &=O_{\prec}\bigl(\chi+\Psi(z)\bigr), \tag{1.13}\\ m_n(z)-m(z) &=O_{\prec}\Bigl(\frac{1}{n\eta}\Bigr), \tag{1.14}\end{align}
+      hold uniformly for $z\in\Theta^{\mathrm{all}}(\tau,n)$, where $m_n(z):= n^{-1}\operatorname{Tr}\mathbf{G}(z)$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/full-spectrum-uniform
+  note: One positive lower-bound function c is fixed for all components of all models in the uniform estimate.
+- paper:
+    number: Theorem 1.12
+    title: Local laws near a regular edge
+    statement: |-
+      Suppose that (C1)–(C4) hold. Let $e\in\mathcal{E}$ be regular with parameter $\tau$ in the sense of Definition 1.9(i). Then, there exists a constant $\tau'_0>0$, depending only on $\tau$ and $\tau_0$, such that, for every fixed $\tau'\in(0,\tau'_0]$, the estimates (1.13) and (1.14) hold uniformly for $z\in\Theta^{\mathrm{edge}}_e(\tau,\tau',n)$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/edge-uniform
+  - anisotropic-local-laws-lean/edge-uniform-exists
+  note: edge_uniform allows every τ′ ≤ edgeTau τ₀ τ, the constant of Lemma 2.3 (τ_edge in the paper). The paper takes τ′ ≤ τ′_0 = τ_edge/2. The proof of edge_uniform_exists takes τ′ = edgeTau τ₀ τ, which is positive and depends only on τ₀ and τ.
+- paper:
+    number: Theorem 1.13
+    title: Local laws in a regular bulk component
+    statement: |-
+      Suppose that (C1)–(C4) hold and let $(l_k,u_k)$ be a bulk component that is regular with parameter $\tau$ in the sense of Definition 1.9(ii). Then the estimates (1.13) and (1.14) hold uniformly for $z\in\Theta^{\mathrm{bulk}}_k(\tau,\tau',n)$ for every fixed $\tau' \in (0, \tau_{\mathcal{A}}]$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/bulk-uniform
+  note: The function c may vary with the model and interval. A common c₀ > 0 with c₀ ≤ c(τ′/2) is fixed before the size threshold.
+- paper:
+    number: Theorem 1.14
+    title: Local laws outside the spectrum
+    statement: |-
+      Suppose that (C1)–(C4) hold. Then, for every fixed $\tau' \in (0, \tau_{\mathcal{A}}]$, the estimates (1.13) and (1.14) hold uniformly for $z \in\Theta^{\mathrm{out}}(\tau,\tau',n)$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/exterior-uniform
+- paper:
+    number: Remark 1.15
+    title: Entrywise law
+    statement: |-
+      Under the assumptions of Theorems 1.11–1.14, the anisotropic law (1.13) implies
+      \[\max_{1\leq a,b\leq p+2n}\bigl|\mathbf J_{ab}(z)-\Pi_{ab}(z)\bigr|\prec\chi +\Psi(z)\]
+      uniformly in $z$ in the corresponding domain. Here $K_{ab}$ means the $(a,b)$-entry of a matrix $K$. The same holds for the entries in any deterministic orthonormal basis.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/entrywise-full-spectrum-uniform
+  - anisotropic-local-laws-lean/entrywise-edge-uniform-exists
+  - anisotropic-local-laws-lean/entrywise-bulk-uniform
+  - anisotropic-local-laws-lean/entrywise-exterior-uniform
+  - anisotropic-local-laws-lean/entrywise-outside-spectrum-uniform
+  note: The edge case is stated for one positive window radius that depends only on tau_0 and tau.
+- paper:
+    number: Theorem 1.16
+    title: Eigenvalues near the atoms and outside the support
+    statement: |-
+      Suppose that (C1)–(C4) hold, and that all edges $e\in\mathcal E$ are regular with parameter $\tau$ in the sense of Definition 1.9(i).
+      (i) (Eigenvalues near the atoms.) There exists a constant $c_{\mathcal A}>0$, depending only on $\tau_0$ and $\tau$, such that, with high probability, simultaneously for all atoms $\omega\in\mathcal A$,
+      \[\begin{gathered} \operatorname{spec}(\mathbf H)\cap(\omega-c_{\mathcal A},\omega+c_{\mathcal A}) =\{\omega\},\\ \dim\ker(\mathbf H-\omega I_p)=k_B(\omega)-\operatorname{rank}(A) =pF(\{\omega\}). \end{gathered}\]
+      (ii) (No eigenvalues away from the support.) For every fixed $\varepsilon>0$, with high probability,
+      \[\operatorname{spec}(\mathbf H)\cap\bigl\{E\in\mathbb R: \operatorname{dist}(E,\operatorname{supp}(F))\geq n^{-2/3+\varepsilon}\bigr\} =\varnothing.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/atom-isolation-uniform
+  - anisotropic-local-laws-lean/eigenvalues-near-support-uniform
+- paper:
+    number: Theorem 1.17
+    title: Rigidity at the extreme edges
+    statement: |-
+      Suppose that (C1)–(C4) hold. Let $e_+:=\sup\operatorname{supp}(F)$ and $e_-:=\inf\operatorname{supp}(F)$.
+      (i) If $e_+ $ is a regular edge with parameter $\tau$ in the sense of Definition 1.9(i), then there exists a constant $c_*>0$, depending only on $\tau_0$ and $\tau$, such that
+      \[|\lambda_j-\gamma_j|\prec j^{-1/3}n^{-2/3}\]
+      uniformly in $j$ with $e_+-c_*\leq\gamma_j\leq e_+$.
+      (ii) If $e_- $ is a regular edge with parameter $\tau$ in the sense of Definition 1.9(i), then there exists a constant $c_*>0$, depending only on $\tau_0$ and $\tau$, such that
+      \[|\lambda_j-\gamma_j|\prec (p+1-j)^{-1/3}n^{-2/3}\]
+      uniformly in $j$ with $e_-\leq\gamma_j\leq e_-+c_*$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/rigidity-right-uniform
+  - anisotropic-local-laws-lean/rigidity-left-uniform
+- paper:
+    number: Corollary 1.18
+    title: Almost sure convergence of the extreme eigenvalues
+    statement: |-
+      Suppose that the matrices $\mathbf H=\mathbf H_n$, $n\in\mathbb N$, are defined on a common probability space, with arbitrary dependence across $n$. Under the assumption of Theorem 1.17(i), for every fixed $\varepsilon>0$,
+      \[\lim_{n\to\infty}n^{2/3-\varepsilon}\,|\lambda_1-e_+|=0, \quad \text{almost surely}.\]
+      If, in addition, $e_+\to e_+^{\infty}$, as $n\to\infty$, then $\lambda_1\to e_+^{\infty}$, almost surely. Under the assumption of Theorem 1.17(ii), the same statements hold with $\lambda_p$ and $e_-$ in place of $\lambda_1$ and $e_+$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/as-extreme-right
+  - anisotropic-local-laws-lean/as-extreme-left
+  note: Lean asks for the assumptions on the model at every size, and places the inputs Z_n on one probability space, while the paper places H_n on one. Neither asks for independence across sizes. Edge regularity is needed only for large n. Finitely many initial sizes do not affect the conclusion.
+- paper:
+    number: Remark 1.19
+    title: Internal edges
+    statement: |-
+      Theorem 1.17 concerns the two extreme edges. It is also of interest to investigate rigidity at a regular internal edge, say $e_{\mathrm{in}}$, which may be a left or a right edge of a component of $\operatorname{supp}(F)$. In either case, $e_{\mathrm{in}}$ is adjacent to exactly one gap of the support. At $e_{\mathrm{in}}$, the local laws in Theorem 1.12 still hold. If all other edges are also regular, Theorem 1.16 shows that, with high probability, the gap adjacent to $e_{\mathrm{in}}$ contains no eigenvalues up to distance $n^{-2/3+\varepsilon}$ from its endpoints. What is missing is the exact number of eigenvalues above the gap, which determines the indices of the eigenvalues near $e_{\mathrm{in}}$. To compare $\lambda_j$ with $\gamma_j$ there, this number must be exactly $pF((E,\infty))$ for $E$ in the gap. The averaged law determines this number only up to an error $O_{\prec}(1)$, and an error of one already moves an eigenvalue to the other side of the gap, at a distance of order one. For sample covariance matrices, such exact counts have been established and are known as exact separation Bai and Silverstein (1999). The property is used in Knowles and Yin (2017) to show rigidity at internal edges. To the best of our knowledge, analogous results for $\mathbf{H}$ are unknown. We do not pursue this question here. For separable covariance matrices, Yang (2019) and Wang and Qin (2026) likewise do not treat rigidity at internal edges.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/le-eig-count-iff
+  - anisotropic-local-laws-lean/gap-count-uniform-without-regularity
+  - anisotropic-local-laws-lean/edge-uniform
+  - anisotropic-local-laws-lean/eigenvalues-near-support-uniform
+  note: For fixed δ > 0, with high probability the count error is at most n^ε simultaneously for all cuts at distance at least δ from the support, without regularity. The regular-edge law applies at an internal edge. Confinement in the adjacent gap uses regularity of all edges. Exact separation is not claimed.
+- paper:
+    number: Theorem 1.20
+    title: Anisotropic local law outside the support for small eta
+    statement: |-
+      Suppose that (C1)–(C4) hold and all edges $e\in\mathcal{E}$ are regular with parameter $\tau$ in the sense of Definition 1.9(i). Then
+      \[\mathbf{J}(z)-\Pi(z) =O_{\prec}\!\left(\chi+\sqrt{\frac{\Im m(z)}{n\eta}}\right) \tag{1.15}\]
+      uniformly in $z=E+\mathrm{i}\eta$ with
+      \[|E|\leq\tau^{-1}, \quad 0<\eta\leq\tau^{-1}, \quad \operatorname{dist}(E,\operatorname{supp}(F))\geq n^{-2/3+\tau}, \quad \operatorname{dist}(E,\mathcal A)\geq\tau_{\mathcal A}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/outside-spectrum-uniform
+- paper:
+    number: Remark 1.21
+    title: Comparison with Theorem 1.14
+    statement: |-
+      For $E \in [-\tau^{-1},\tau^{-1}]$ at a fixed positive distance from $\operatorname{supp}(F)$, Theorem 1.14 gives both the anisotropic law and the averaged law for $n^{-1+\tau} \leq \eta \leq \tau^{-1}$ without edge or bulk regularity. When all edges are regular, Theorem 1.20 gives the anisotropic law for $0 < \eta \leq \tau^{-1}$ and allows the distance to $\operatorname{supp}(F)$ to decrease to $n^{-2/3+\tau}$ away from the atoms. The term $1/(n\eta)$ in (1.12) drops out of the error bound in (1.15).
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/exterior-uniform
+  - anisotropic-local-laws-lean/outside-spectrum-uniform
+- paper:
+    number: Theorem 1.22
+    title: Rate for linear spectral statistics
+    statement: |-
+      Suppose that the assumptions of Theorem 1.11 hold, and fix $K>0$ and $\delta\in(0,1]$. Let
+      \[\mathcal N_\delta:=\{x \in\mathbb R:\operatorname{dist}(x,\operatorname{supp}(F))<\delta\}\]
+      be the $\delta$-neighborhood of $\operatorname{supp}(F)$, and let $f\in C^2(\mathcal N_\delta)$ satisfy
+      \[\max_{0\leq k\leq2}\sup_{x\in\mathcal N_\delta}|f^{(k)}(x)|\leq K.\]
+      We extend $f$ by zero outside $\mathcal N_\delta$. Then $\operatorname{spec}(\mathbf H)\subset\mathcal N_\delta$ with high probability, and
+      \[\sum_{j=1}^p f(\lambda_j)-p\int f\,\mathrm dF=O_\prec(1), \quad\text{equivalently,}\quad \int f\,\mathrm d(\mu_{\mathbf H}-F)=O_\prec\Bigl(\frac1n\Bigr),\]
+      uniformly in such $f$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/lss-rate-uniform
+  - anisotropic-local-laws-lean/lss-rate-sdom-uniform
+- paper:
+    number: Theorem 1.23
+    title: Regularized weighted sample covariance
+    statement: |-
+      Fix a deterministic symmetric positive definite $V\in\mathbb R^{p\times p}$. Suppose that (C1)–(C4) hold with $B=B_V$, $\tau_0 \leq \lambda_{\min}(\Sigma)\leq \|\Sigma\| \leq \tau_0^{-1}$, and that (1.16) holds with $\tau>0$. Then $m_0:= m_V(0)$ and $q_0:= q_V(0)$, the values at $z=0$ of the analytic continuations of $m_V$ and $q_V$, are real and satisfy
+      \[m_0=\frac1n\operatorname{Tr}\bigl[\Sigma(V+q_0\Sigma)^{-1}\bigr], \qquad q_0=\frac1n\operatorname{Tr}\bigl[A(I_n+m_0A)^{-1}\bigr],\]
+      and $\overline{Q}_V:=(V+q_0\Sigma)^{-1} =\Sigma^{-1/2}M_V(0)\Sigma^{-1/2}$ satisfies $\|\overline Q_V\|\leq C$, for a constant $C>0$ depending only on $\tau_0$ and $\tau$. Moreover,
+      \begin{align}\mathbf Q_V-\overline Q_V &=O_\prec\bigl(\chi+n^{-1/2}\bigr), \tag{1.17}\\ \frac1p\operatorname{Tr}\bigl[\bigl(\mathbf Q_V-\overline Q_V\bigr)W\bigr] &=O_\prec\bigl(\chi+n^{-1/2}\bigr), \tag{1.18}\\ \frac1p\operatorname{Tr}\bigl[ \bigl(\mathbf Q_V-\overline Q_V\bigr)\Sigma\bigr] &=O_\prec\Bigl(\frac1n\Bigr), \tag{1.19}\end{align}
+      uniformly in deterministic $W\in\mathbb R^{p\times p}$ with $\|W\|\leq1$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/ridge-regularized-uniform
+  - anisotropic-local-laws-lean/ridge-regularized-of-model
+  - anisotropic-local-laws-lean/ridge-support
+  note: ridge_regularized_of_model assumes the model, positive definite Σ and V and the bound on the inverse of Σ at every size, and ridge positivity at every positive size. It needs no upper bound on the norm of Σ. ridge_regularized_uniform treats one size at a time and assumes both covariance bounds and 0 < τ < 1.
+- paper:
+    number: Remark 1.24
+    title: Ridge regularization and separable covariance matrices
+    statement: |-
+      If $V = \varsigma I_p$ with $\varsigma > 0$ and $A$ is positive semidefinite, then $\mathbf Q_{\varsigma I_p}$ is the resolvent at $z=-\varsigma$ of the separable covariance matrix $\Sigma^{1/2}\mathbf Z^{\mathsf T}A\mathbf Z\Sigma^{1/2}$ of the form studied in Yang (2019) and Wang and Qin (2026). For a nonscalar $V$, $\mathbf Q_V$ is not a resolvent of that matrix. We use the additive shift $B_V$ in Theorem 1.23 and evaluate the resolvent of $\mathbf H_V$ at zero.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/ridge-resolvent
+  - anisotropic-local-laws-lean/ridge-q-not-resolvent
+  - anisotropic-local-laws-lean/ridge-identity
+  - anisotropic-local-laws-lean/ridge-q-eq
+- paper:
+    number: Lemma 2.1
+    title: Global bounds
+    statement: |-
+      For every $z\in\mathbb{C}^+$,
+      \[\Im h(z)\geq\eta, \qquad |m(z)|\leq\frac{y}{\Im h(z)}\leq\frac{1}{\tau_0\eta}, \qquad |h(z)|\leq C(1+|z|).\]
+      Moreover, if $\|M(z)\|+\|R(z)\|\leq\vartheta^{-1}$ for some $\vartheta\in(0,1]$, then $\|\Pi(z)\|\leq C\vartheta^{-2}$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/global-bounds
+- paper:
+    number: Lemma 2.2
+    title: Perturbation bounds
+    statement: |-
+      Let $\vartheta\in(0,1]$, and let $z\in\mathbb{C}^+$ satisfy $\|M(z)\|+\|R(z)\|\leq\vartheta^{-1}$. For every $u\in\mathbb{C}$ with $|u-m(z)|\leq\tau_0^2\vartheta^3/4$, we have
+      \[\|(I_n+uA)^{-1}\|+\bigl\|\bigl(B+(\varphi(u)-z)I_p\bigr)^{-1}\bigr\| \leq\frac{4}{\vartheta}, \qquad |\varphi(u)-\varphi(m(z))|\leq\frac{2}{\tau_0^2\vartheta^2}\,|u-m(z)|.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/perturbation-bounds
+- paper:
+    number: Lemma 2.3
+    title: Bounds near a regular edge
+    statement: |-
+      Let $e\in\mathcal{E}$ be regular with parameter $\tau$ in the sense of Definition 1.9(i), and let $h_e$ be its associated parameter. There exists $\tau_{\mathrm{edge}}\in(0,\tau]$, depending only on $\tau$ and $\tau_0$, such that for every $\tau'\in(0,\tau_{\mathrm{edge}}]$ and every $z=E+\mathrm{i}\eta\in\widetilde\Theta^{\mathrm{edge}}_e(\tau,\tau')$,
+      \[\|M(z)\|+\|R(z)\|\leq C, \qquad |h(z)-h_e|\asymp\sqrt{\kappa+\eta},\]
+      \[\Im m(z)\asymp\Im h(z)\asymp \begin{cases} \sqrt{\kappa+\eta}, & E\in\operatorname{supp}(F),\\[2pt] \dfrac{\eta}{\sqrt{\kappa+\eta}}, & E\notin\operatorname{supp}(F). \end{cases}\]
+      Moreover, a real $E$ with $|E-e|\leq\tau_{\mathrm{edge}}$ lies in $\operatorname{supp}(F)$ if and only if it lies on the support side of $e$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/regular-edge-bounds
+  - anisotropic-local-laws-lean/regular-edge-side
+- paper:
+    number: Lemma 2.4
+    title: Bounds in a regular bulk component and away from the support
+    statement: |-
+      (i) Let $(l_k,u_k)$ be a bulk component that is regular with parameter $\tau$ in the sense of Definition 1.9(ii). Let $\tau'\in(0,1)$ be sufficiently small so that $\widetilde{\Theta}_k^{\mathrm{bulk}}(\tau, \tau')$ is nonempty. Then, for every $z\in\widetilde\Theta^{\mathrm{bulk}}_k(\tau,\tau')$,
+      \[\|M(z)\|+\|R(z)\|\leq C, \qquad \Im m(z)\asymp\Im h(z)\asymp1.\]
+      Here $C$ and the constants implicit in $\asymp$ depend only on $\tau$, $\tau_0$, $\tau'$, and the constant $c_{\tau,\tau'/2}$ of Definition 1.9(ii), that is, $c_{\tau,\tau'}$ with $\tau'/2$ in place of $\tau'$.
+      (ii) For every $z=E+\mathrm{i}\eta\in\widetilde\Theta^{\mathrm{out}}(\tau,\tau')$ with $\tau'\in(0,1)$,
+      \[\|M(z)\|+\|R(z)\|\leq C, \qquad \Im m(z)\asymp\Im h(z)\asymp\eta.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/bulk-ext-bounds-i
+  - anisotropic-local-laws-lean/bulk-ext-bounds-ii
+- paper:
+    number: Definition 2.5
+    title: g-stability
+    statement: |-
+      For each $n$, let $I=I_n\subset\mathbb{R}$, and let
+      \[\mathcal{S}=\mathcal{S}_n:= \{z=E+\mathrm{i}\eta\in\Theta^{\mathrm{all}}(\tau,n):E\in I\}.\]
+      For $z=E+\mathrm{i}\eta\in\mathcal{S}$, define the discrete vertical segment above $z$ by
+      \[\mathcal{L}(z):=\{z\}\cup \bigl\{w\in\mathcal{S}:\Re w=E,\ \Im w\in[\eta,\tau^{-1}] \cap n^{-5}\mathbb{N}\bigr\}.\]
+      Let $g=g_n:\mathcal{S}\to(0,\infty)$. We say that the scalar system (1.5) is $g$-stable on $\mathcal{S}$ if there exist constants $C_0\geq1$ and $n_0\in\mathbb{N}$, independent of $n$, such that the following holds for every $n\geq n_0$. Let $\mu$ be a probability measure on $\mathbb{R}$, let $u(z) = y\int (x-z)^{-1}\mu(dx)$ be the scaled Stieltjes transform of $\mu$, and let $\delta:\mathcal{S}\to\mathbb{R}$ satisfy
+      (i) (Boundedness) $\delta(z)\in[n^{-2},(\log n)^{-1}]$ for all $z\in\mathcal{S}$;
+      (ii) (Monotonicity) $\eta\mapsto\delta(E+\mathrm{i}\eta)$ is nonincreasing for each $E\in I$. If $z\in\mathcal{S}$ satisfies $|\Delta(u(w),w)|\leq\delta(w)$ for all $w\in\mathcal{L}(z)$, then
+      \[|u(z)-m(z)|\leq\frac{C_0\,\delta(z)}{g(z)+\sqrt{\delta(z)}}. \tag{2.2}\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/resid-le-written-out
+  - anisotropic-local-laws-lean/gstable-at-written-out
+  - anisotropic-local-laws-lean/seg-set-written-out
+  - anisotropic-local-laws-lean/gstable-written-out
+  - anisotropic-local-laws-lean/is-stieltjes-of-written-out
+- paper:
+    number: Proposition 2.6
+    title: Stability on the subdomains
+    statement: |-
+      The following hold, where the constants $C_0$ and $n_0$ in Definition 2.5 depend only on $\tau$ and $\tau_0$, and also on $\tau'$ in (ii) and (iii). In (ii) they depend in addition on the constant $c_{\tau,\tau'/2}$ of Definition 1.9(ii).
+      (i) (Near a regular edge) Let $e\in\mathcal{E}$ be regular with parameter $\tau$ in the sense of Definition 1.9(i), and let $\tau_{\mathrm{edge}}$ be as in Lemma 2.3. For every $\tau'\in(0,\tau_{\mathrm{edge}}/2]$, the scalar system (1.5) is $g$-stable on $\Theta^{\mathrm{edge}}_e(\tau,\tau',n)$ with $g(z)=\sqrt{\kappa+\eta}$, where $\kappa=|E-e|$.
+      (ii) (Inside a regular bulk component). Let $(l_k,u_k)$ be a bulk component that is regular with parameter $\tau$ in the sense of Definition 1.9(ii), and let $\tau'\in(0,1)$ be sufficiently small so that $\widetilde{\Theta}_k^{\mathrm{bulk}}(\tau, \tau')$ is nonempty. Then the scalar system is $g$-stable on $\Theta^{\mathrm{bulk}}_k(\tau,\tau',n)$ with $g\equiv1$.
+      (iii) (Away from the support). For every $\tau'\in(0,1)$, the scalar system is $g$-stable on $\Theta^{\mathrm{out}}(\tau,\tau',n)$ with $g\equiv1$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/stability-edge
+  - anisotropic-local-laws-lean/stability-bulk
+  - anisotropic-local-laws-lean/stability-out
+- paper:
+    number: Lemma 3.1
+    title: Truncated matrix
+    statement: |-
+      (i) For all sufficiently large $n$, $\widetilde{\mathbf Z}$ satisfies (C1), with $\mathcal{K}_4$ replaced by $16\mathcal{K}_4$, and $\max_{i,j}|\widetilde{\mathbf z}_{ij}|\leq3\chi_\varepsilon$ almost surely.
+      (ii) For any $D_1,D_2>0$, $\mathbb P\bigl(\|\mathbf Z-\widetilde{\mathbf Z}\|>n^{-D_1}\bigr)\leq n^{-D_2}$ for $n\geq n_0$, where $n_0$ is a constant depending only on $\varepsilon,D_1,D_2,\tau_0,\mathcal{K}_4$, and the threshold implicit in (1.1).
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/as-support-i
+  - anisotropic-local-laws-lean/as-support-ii
+- paper:
+    number: Definition 3.2
+    title: Truncation assumption
+    statement: |-
+      For an $n\times p$ matrix $\mathbf{Z}$ with i.i.d. entries $\mathbf{z}_{ij}$, we say that it satisfies the truncation assumption with parameters $(\mathcal{K}, \varpi, c_\varpi)$ if $\mathbb E\mathbf z_{ij}=0$, $\mathbb E\mathbf z_{ij}^2=n^{-1}$, $\mathbb E\mathbf z_{ij}^4\leq \mathcal{K} n^{-2}$, and
+      \[\max_{i,j}|\mathbf z_{ij}|\leq\varpi\quad\text{almost surely}, \qquad n^{-1/2}\leq\varpi\leq n^{-c_\varpi}, \tag{3.2}\]
+      where $\mathcal{K}>0$ and $c_\varpi>0$ are constants independent of $n$, $\varpi>0$ is deterministic but may depend on $n$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/iid-as-written-out
+  - anisotropic-local-laws-lean/iid-entries-written-out
+  - anisotropic-local-laws-lean/trunc-at-written-out
+  note: "Lean writes C4, χ, cχ for the paper's 𝒦, ϖ, c_ϖ. IidAS has the i.i.d. entries, their moments and the almost sure bound. TruncAt adds n^(−1/2) ≤ χ ≤ n^(−cχ) and the conditions on A, B and p/n, and also allows the interpolated matrices used to prove Lemma 3.31. Theorems assume cχ > 0 separately."
+- paper:
+    number: Lemma 3.3
+    title: Properties of stochastic domination
+    statement: |-
+      Let $\xi$ and $\zeta$ be families of nonnegative random variables.
+      (i) If $\xi(u,v)\prec\zeta(u,v)$ uniformly in $u\in U$ and $v\in V$, and $|V|\leq n^C$ for a constant $C$, then $\sum_{v\in V}\xi(u,v)\prec\sum_{v\in V}\zeta(u,v)$ uniformly in $u$.
+      (ii) If $\xi_1(u)\prec\zeta_1(u)$ and $\xi_2(u)\prec\zeta_2(u)$ uniformly in $u$, then $\xi_1(u)\xi_2(u)\prec\zeta_1(u)\zeta_2(u)$ uniformly in $u$.
+      (iii) If $\psi(u)\geq n^{-C}$ is deterministic, $\mathbb E[\xi(u)^2]\leq n^C$ for all $u$, and $\xi(u)\prec\psi(u)$ uniformly in $u$, then $\mathbb E\xi(u)\prec\psi(u)$ uniformly in $u$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/sdom-sum
+  - anisotropic-local-laws-lean/sdom-mul
+  - anisotropic-local-laws-lean/sdom-expectation
+  - anisotropic-local-laws-lean/ddom-written-out
+  - anisotropic-local-laws-lean/s-dom-const-iff
+- paper:
+    number: Lemma 3.4
+    title: Moment criterion
+    statement: |-
+      Let $\{\xi(u):u\in U\}$ be random variables with $|U|\leq n^C$ for a constant $C$, and let $\psi\geq0$ be deterministic. If $\mathbb E|\xi(u)|^{2k}\prec\psi^{2k}$ uniformly in $u$ for every $k\in\mathbb N$, then $\max_{u\in U}|\xi(u)|\prec\psi$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/moment-criterion-max-eventual
+  - anisotropic-local-laws-lean/moment-max-empty
+- paper:
+    number: Lemma 3.5
+    title: Cumulant bounds
+    statement: |-
+      Under the truncation assumption (Definition 3.2), for each fixed $k\geq3$ there is $C_k$, depending only on $k$ and $\mathcal{K}$, such that
+      \[|\kappa_3(\mathbf{z}_{\mu i})|\leq C_3n^{-3/2}, \qquad |\kappa_k(\mathbf{z}_{\mu i})|\leq C_kn^{-2}\varpi^{\,k-4}\quad(k\geq4).\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/entries-as-kappa-bound-three
+  - anisotropic-local-laws-lean/entries-as-kappa-bound-four
+  - anisotropic-local-laws-lean/entries-as-kappa-eq-cumulant
+- paper:
+    number: Lemma 3.6
+    title: Norm bound
+    statement: |-
+      Under the truncation assumption (Definition 3.2), the following holds.
+      (i) For every fixed $\varepsilon>0$, $\|\mathbf Z\|^2\leq(1+\sqrt y)^2+\varepsilon$ with high probability.
+      (ii) In particular, $\|\mathbf Z\|\leq C:=2+\tau_0^{-1/2}$ with high probability.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/model-seq-norm-z-general-i
+  - anisotropic-local-laws-lean/model-seq-norm-z-general
+  - anisotropic-local-laws-lean/norm-z-general-sharp
+  - anisotropic-local-laws-lean/norm-z-general-const
+- paper:
+    number: Lemma 3.7
+    title: Cumulant expansion
+    statement: |-
+      Let $\ell\in\mathbb N$ be fixed, let $f\in C^{\ell+1}(\mathbb R)$, and let $\xi$ be a real random variable with $\mathbb{E}\xi=0$ and finite moments up to order $\ell+2$. Then
+      \[\mathbb{E}[\xi f(\xi)] =\sum_{k=1}^{\ell}\frac{\kappa_{k+1}(\xi)}{k!}\, \mathbb{E}\bigl[f^{(k)}(\xi)\bigr] +\mathcal R_{\ell+1},\]
+      where, for any $s>0$,
+      \[|\mathcal R_{\ell+1}|\leq C_\ell\,\mathbb{E}|\xi|^{\ell+2} \sup_{|t|\leq s}|f^{(\ell+1)}(t)| +C_\ell\,\mathbb{E}\bigl[|\xi|^{\ell+2}\mathbf 1(|\xi|>s)\bigr] \sup_{t\in\mathbb R}|f^{(\ell+1)}(t)|,\]
+      and $C_\ell>0$ is a constant depending only on $\ell$. The expansion holds whenever this bound is finite for some $s>0$, where the second term is understood as zero if $|\xi|\leq s$ almost surely.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/cumulant-expansion-of-finite
+  - anisotropic-local-laws-lean/cumulant-expansion-of-finite-real
+- paper:
+    number: Lemma 3.8
+    title: Ward bounds
+    statement: |-
+      Let $z\in\mathbb C^+$ and $\mathbf u\in\mathbb R^{\mathcal I}$. Then $\Im\mathbf{J}=\eta\,\mathbf{J}P_1\mathbf{J}^* =\eta\,\mathbf{J}^*P_1\mathbf{J}$ is positive semidefinite, and
+      \[\sum_{a\in\mathcal I_1}|\mathbf{J}_{\mathbf{u}a}|^2 =\sum_{a\in\mathcal I_1}|\mathbf{J}_{a\mathbf{u}}|^2 =\frac{\Im\mathbf{J}_{\mathbf{u}\mathbf{u}}}{\eta}, \qquad \sum_{a\in\mathcal I}\bigl(|\mathbf{J}_{\mathbf{u}a}|^2 +|\mathbf{J}_{a\mathbf{u}}|^2\bigr) \leq4\|D_0\|^2\|\mathbf u\|^2 +4\|\mathbf W\|^2\frac{\Im\mathbf{J}_{\mathbf{u}\mathbf{u}}}{\eta}.\]
+      Moreover, $\partial_z\mathbf{J}=\mathbf{J}P_1\mathbf{J}$ and $\|\mathbf{J}\|\leq\|D_0\|+\|\mathbf W\|^2\eta^{-1}$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/ward-identity
+  - anisotropic-local-laws-lean/im-j-pos-semidef
+  - anisotropic-local-laws-lean/ward-general
+  - anisotropic-local-laws-lean/j-has-deriv-at-z
+  - anisotropic-local-laws-lean/norm-j-le
+- paper:
+    number: Lemma 3.9
+    title: Imaginary part of Pi
+    statement: |-
+      On $\mathcal S$, $\|\Im\Pi\|\leq C\Im m$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/det-bounds-im-pi
+  - anisotropic-local-laws-lean/im-pi-eq
+  - anisotropic-local-laws-lean/model-det-det-bounds
+- paper:
+    number: Lemma 3.10
+    title: Monotonicity in eta
+    statement: |-
+      Let $z=E+\mathrm i\eta\in\mathbb C^+$, $L\geq1$, and $z'=E+\mathrm i\eta/L$. For all $\mathbf u,\mathbf v\in\mathbb R^{\mathcal I}$,
+      \[|\mathbf J_{\mathbf u\mathbf v}(z')| \leq2\|D_0\|\|\mathbf u\|\|\mathbf v\|+|\mathbf J_{\mathbf u\mathbf v}(z)| +L\sqrt{\Im\mathbf J_{\mathbf u\mathbf u}(z) \,\Im\mathbf J_{\mathbf v\mathbf v}(z)}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/monotone-eta-explicit
+- paper:
+    number: Lemma 3.11
+    title: Ward-type bound
+    statement: |-
+      Assume the truncation assumption (Definition 3.2), let $z\in\mathcal S$, and suppose that $\mathbf J-\Pi=O_\prec(\phi)$ at $z$ for a deterministic $\phi\geq0$. Then, at $z$,
+      \[\sum_{a\in\mathcal I}\Bigl(\bigl|(F_1\mathbf JF_2)_{\mathbf ua}\bigr|^2 +\bigl|(F_1\mathbf JF_2)_{a\mathbf u}\bigr|^2\Bigr)\prec n\varrho_\phi^2,\]
+      uniformly in deterministic $F_1,F_2\in\mathbb C^{\mathcal I\times\mathcal I}$ with $\|F_1\|,\|F_2\|\leq1$ and deterministic unit vectors $\mathbf u\in\mathbb R^{\mathcal I}$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/standing-ward-type
+  - anisotropic-local-laws-lean/model-standing
+- paper:
+    number: Lemma 3.12
+    title: Product bounds
+    statement: |-
+      Under the assumptions of Lemma 3.11, at $z$,
+      \[|(F_1\mathbf J_1F_2)_{\mathbf x\mathbf y}|\prec1+\phi, \quad |(F_1\mathbf J_1F_2\mathbf J_2F_3)_{\mathbf x\mathbf y}| \prec n\varrho_\phi^2, \quad |(F_1\mathbf J_1F_2\mathbf J_2F_3\mathbf J_3F_4)_{\mathbf x\mathbf y}| \prec(1+\phi)\,n^2\varrho_\phi^2,\]
+      uniformly in $\mathbf J_1,\mathbf J_2,\mathbf J_3\in\{\mathbf J,\overline{\mathbf J}\}$, deterministic $F_1,\dots,F_4\in\mathbb C^{\mathcal I\times\mathcal I}$ with $\|F_k\|\leq1$, and deterministic unit vectors $\mathbf x,\mathbf y\in\mathbb R^{\mathcal I}$. Here $\overline{\mathbf J}$ is the entrywise complex conjugate of $\mathbf J$; since $\mathbf J$ is symmetric, $\overline{\mathbf J}=\mathbf J^*$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/standing-product-one-f
+  - anisotropic-local-laws-lean/model-standing
+  - anisotropic-local-laws-lean/standing-product-two-f
+  - anisotropic-local-laws-lean/standing-product-three-f
+- paper:
+    number: Lemma 3.13
+    title: Derivative bound
+    statement: |-
+      Under the assumptions of Lemma 3.12, for each fixed $r\in\mathbb N\cup\{0\}$,
+      \[\text{(i)}\quad\bigl|\partial_{\mu i}^{\,r} (F_1\mathbf JF_2)_{\mathbf x\mathbf y}\bigr|\prec(1+\phi)^{r+1}, \qquad \text{(ii)}\quad\bigl|\partial_{\mu i}^{\,r} (F_1\mathbf JF_2\mathbf JF_3)_{\mathbf x\mathbf y}\bigr| \prec(1+\phi)^{r}\,n\varrho_\phi^2,\]
+      uniformly in $F_1,F_2,F_3,\mathbf x,\mathbf y$ as in Lemma 3.12, and in $\mu\in\mathcal I_2$ and $i\in\mathcal I_1$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/standing-derivative-bound-i
+  - anisotropic-local-laws-lean/standing-derivative-bound-ii
+- paper:
+    number: Lemma 3.14
+    title: Dyson equation for Pi
+    statement: |-
+      For every $z\in\mathbb C^+$, $\Gamma_{\mathrm{o}}[\Pi]=0$, $\Gamma[\Pi]=\Gamma_{\mathrm{d}}[\Pi]=\operatorname{diag}(-q\,I_p,\,m\,I_n,\,0)$, and
+      \[\Pi=\bigl(L_0-\Gamma[\Pi]\bigr)^{-1}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/pi-mde-all
+  - anisotropic-local-laws-lean/pi-mde
+- paper:
+    number: Lemma 3.15
+    title: Perturbed Dyson equation
+    statement: |-
+      For every $z\in\mathbb C^+$, the following identities hold.
+      (i) $\mathbf{J}=\widetilde\Pi-\widetilde\Pi\boldsymbol{\Upsilon}$. In particular,
+      \[\mathbf{G}=\widetilde M-\widetilde M\boldsymbol{\Upsilon}_{[11]}, \qquad \mathbf{J}_{[22]}=-A\widetilde R +A\widetilde R\boldsymbol{\Upsilon}_{[22]}.\]
+      (ii) With $\Delta$ the residual (2.1),
+      \[\begin{aligned} \Delta(m_n,z)&=\frac1n\operatorname{Tr} \bigl(A\widetilde R\boldsymbol{\Upsilon}_{[22]}\bigr) \frac1n\operatorname{Tr}\bigl(\widetilde M\widehat M\bigr) -\frac1n\operatorname{Tr}\bigl(\widetilde M \boldsymbol{\Upsilon}_{[11]}\bigr),\\ \varphi(m_n)-q_n&=\frac1n\operatorname{Tr} \bigl(A\widetilde R\boldsymbol{\Upsilon}_{[22]}\bigr). \end{aligned} \tag{3.10}\]
+      (iii) $\mathbf{J}-\Pi=-\Pi\boldsymbol{\Upsilon} +(q-q_n)\,\Pi P_1\mathbf{J}+(m_n-m)\,\Pi P_2\mathbf{J}$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/perturbed-dyson-i
+  - anisotropic-local-laws-lean/perturbed-dyson-i-11
+  - anisotropic-local-laws-lean/blk11-j-eq-g
+  - anisotropic-local-laws-lean/perturbed-dyson-i-22
+  - anisotropic-local-laws-lean/perturbed-dyson-all
+  - anisotropic-local-laws-lean/perturbed-dyson-ii
+  - anisotropic-local-laws-lean/perturbed-dyson-ii-q
+  - anisotropic-local-laws-lean/perturbed-dyson-iii
+- paper:
+    number: Proposition 3.16
+    title: Stochastic estimate
+    statement: |-
+      Assume the truncation assumption (Definition 3.2), and fix $\delta_0\in(0,\min\{\tau,c_\varpi\}/10)$. Let $z\in\mathcal S$, and suppose that $\mathbf J-\Pi=O_\prec(\phi)$ at $z$ for a deterministic $\phi\in[n^{-1},n^{\delta_0}]$. Then, at $z$,
+      \[\boldsymbol{\Upsilon}=O_\prec(\Phi_\phi), \qquad \Bigl|\frac1n\operatorname{Tr}\bigl(F\boldsymbol{\Upsilon}\bigr)\Bigr| \prec\Phi_\phi^2,\]
+      uniformly in deterministic $F$ with $\|F\|\leq1$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/model-stochastic-estimate-as
+  - anisotropic-local-laws-lean/stochastic-estimate
+  - anisotropic-local-laws-lean/trunc-as-version
+  - anisotropic-local-laws-lean/model-averaged-ups-as
+  - anisotropic-local-laws-lean/gamma-o-bound-as
+  - anisotropic-local-laws-lean/gamma-o-bound
+  - anisotropic-local-laws-lean/gamo-entry-eq
+  - anisotropic-local-laws-lean/standing-product-two
+  - anisotropic-local-laws-lean/ninv-nrho
+  - anisotropic-local-laws-lean/qass-as-gamo-entry-as
+  - anisotropic-local-laws-lean/qass-gamo-entry
+  - anisotropic-local-laws-lean/integral-version
+  - anisotropic-local-laws-lean/gamo-j-row2
+  note: The gamma_o declarations bound the off-diagonal part of the self-energy, as in the proof. Those ending in _as assume the entry bound almost surely, as the paper does, the others at every outcome. gamma_o_bound_as holds for every nonnegative φ. QAssAS.Gamo_entry_as treats general bilinear forms and needs eventually rho2 ≤ 1.
+- paper:
+    number: Lemma 3.17
+    title: Residual bounds
+    statement: |-
+      Under the assumptions of Proposition 3.16, let $\Omega$ be an event on which $\|\mathbf Z\|\leq C$ and $\|\widetilde M\|+\|\widetilde R\|\leq K$ for a constant $K$. Then
+      \[\mathbf 1(\Omega)\Bigl(|\Delta(m_n,z)|+|\varphi(m_n)-q_n|\Bigr) \prec\Phi_\phi^2.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/residual-bounds-as
+  - anisotropic-local-laws-lean/residual-bounds
+  - anisotropic-local-laws-lean/model-residual-event-as
+  - anisotropic-local-laws-lean/model-residual-event
+  note: residual_bounds_as and Model.residual_event_as use EntriesAS. Their counterparts without _as use Entries. Both versions require the auxiliary resolvent bound at every outcome of each event. Lean omits the paper's event bound on ‖Z‖ and allows φ ≥ 0 in place of φ ≥ 1/n. The domain version takes SubDom and an auxiliary ModelSeq, available from DetSeq.modelSeq. Spectral labels start at N.
+- paper:
+    number: Lemma 3.18
+    title: Self-improving estimate
+    statement: |-
+      Assume the truncation assumption (Definition 3.2) and the conclusion of Proposition 3.16, and let $\phi:\mathcal S\to[n^{-1},n^{-c_1}]$ be deterministic, with $c_1>0$ fixed, such that $\eta\mapsto\phi(E+\mathrm i\eta)$ is nonincreasing. Suppose that $\mathbf J-\Pi=O_\prec(\phi)$ uniformly on $\mathcal S$. Then, uniformly in $z\in\mathcal S$,
+      \[\Lambda:=|m_n-m|\prec\frac{\Phi_\phi^2}{g+\Phi_\phi}, \qquad \mathbf J-\Pi=O_\prec\bigl(\Phi_\phi\bigr).\]
+      Here, $g$ depends on the subdomain $\mathcal S$ as in Proposition 2.6: $g(z)=\sqrt{|E-e|+\eta}$ if $\mathcal S=\Theta^{\mathrm{edge}}_e$, and $g\equiv1$ if $\mathcal S=\Theta^{\mathrm{bulk}}_k$ or $\mathcal S=\Theta^{\mathrm{out}}$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/self-improving-as
+  - anisotropic-local-laws-lean/self-improving
+  - anisotropic-local-laws-lean/model-congr-version
+  - anisotropic-local-laws-lean/trunc-as-version
+  note: self_improving_as uses the almost sure entry bound, self_improving the bound at every outcome. The auxiliary ModelSeq only fixes the conditions on A, B and p/n, and DetSeq.modelSeq supplies one. The profile is nonnegative, nonincreasing in height and eventually polynomially small. The conclusion also controls q_n.
+- paper:
+    number: Proposition 3.19
+    title: Local laws on a general subdomain
+    statement: |-
+      Assume the truncation assumption (Definition 3.2) and the regularity assumption of the relevant part of Proposition 2.6. Then, uniformly in $z\in\mathcal S$,
+      \[\mathbf J-\Pi=O_\prec\bigl(\varpi+\Psi\bigr), \qquad |m_n-m|\prec\frac{\varpi^2}{g+\varpi}+\frac1{n\eta}. \tag{3.13}\]
+      Moreover, with $\Phi_{\varpi+\Psi}$ as in (3.4),
+      \[|m_n-m|\prec\frac{\Phi_{\varpi+\Psi}^2}{g+\Phi_{\varpi+\Psi}}. \tag{3.14}\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/trunc-bdd-law-ext-uniform
+  - anisotropic-local-laws-lean/trunc-bdd-law-strip-uniform
+  - anisotropic-local-laws-lean/trunc-bdd-law-bulk-uniform
+- paper:
+    number: Lemma 3.20
+    title: Local laws near a regular edge
+    statement: |-
+      Assume the truncation assumption (Definition 3.2). Let $e\in\mathcal E$ be regular with parameter $\tau$, and let $\tau'\in(0,\tau'_0]$. Then, uniformly in $z=E+\mathrm i\eta\in\Theta^{\mathrm{edge}}_e(\tau,\tau',n)$,
+      \[\mathbf J-\Pi=O_\prec(\varpi+\Psi), \qquad |m_n-m|\prec\Psi_{\mathrm{av}},\]
+      where, with $\kappa=|E-e|$,
+      \[\Psi\asymp \begin{cases} \bigl(\frac{\sqrt{\kappa+\eta}}{n\eta}\bigr)^{1/2}+\frac1{n\eta}, & E\in\operatorname{supp}(F),\\[4pt] \bigl(\frac{1}{n\sqrt{\kappa+\eta}}\bigr)^{1/2}+\frac1{n\eta}, & E\notin\operatorname{supp}(F). \end{cases}\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/truncated-edge-uniform
+  - anisotropic-local-laws-lean/truncated-edge-large-as
+- paper:
+    number: Lemma 3.21
+    title: Local laws in a regular bulk component
+    statement: |-
+      Assume the truncation assumption (Definition 3.2). Let $(l_k,u_k)$ be a bulk component that is regular with parameter $\tau$, and let $\tau'\in(0, \tau_{\mathcal{A}}]$. Then, uniformly in $z\in\Theta^{\mathrm{bulk}}_k(\tau,\tau',n)$,
+      \[\mathbf J-\Pi=O_\prec(\varpi+\Psi), \qquad |m_n-m|\prec\Psi_{\mathrm{av}}, \qquad \Psi\asymp\frac1{\sqrt{n\eta}}.\]
+      The threshold $n_0(\varepsilon,D)$ in Definition 1.1 and the constant implicit in $\asymp$ depend on $(l_k,u_k)$ only through the constant $c_{\tau,\tau'/2}$ of Definition 1.9(ii).
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/truncated-bulk-uniform
+- paper:
+    number: Lemma 3.22
+    title: Local laws outside the spectrum
+    statement: |-
+      Assume the truncation assumption (Definition 3.2), and let $\tau'\in(0,\tau_{\mathcal{A}}]$. No regularity condition is assumed. Then, uniformly in $z\in\Theta^{\mathrm{out}}(\tau,\tau',n)$,
+      \[\mathbf J-\Pi=O_\prec(\varpi+\Psi), \qquad |m_n-m|\prec\Psi_{\mathrm{av}}, \qquad \Psi\asymp\frac1{\sqrt n}+\frac1{n\eta}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/truncated-exterior-uniform
+- paper:
+    number: Lemma 3.23
+    title: Local laws on the common domain
+    statement: |-
+      Assume the truncation assumption (Definition 3.2) and that all edges $e\in\mathcal E$ and all bulk components $(l_k,u_k)$ are regular with parameter $\tau$. Then, uniformly in $z\in\Theta^{\mathrm{all}}(\tau,n)$,
+      \[\mathbf J-\Pi=O_\prec(\varpi+\Psi), \qquad |m_n-m|\prec\Psi_{\mathrm{av}}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/truncated-common-uniform
+  note: Lean takes one lower-bound function c for all bulk components. The paper obtains it as the smallest of finitely many constants, one for each component.
+- paper:
+    number: Lemma 3.24
+    title: Cancellation identities
+    statement: |-
+      For every deterministic $F\in\mathbb C^{\mathcal I\times\mathcal I}$,
+      \[\begin{aligned} &\text{(a)}\quad \frac1n\sum_{\mu,i}\partial_{\mu i} \bigl(\mathsf D_{\mu i}\mathbf J\bigr) =-\Gamma[\mathbf J]\mathbf J, \qquad \text{(b)}\quad \frac1n\sum_{\mu,i}\partial_{\mu i}\operatorname{Tr} \bigl(F\mathsf D_{\mu i}\mathbf J\bigr) =-\operatorname{Tr}\bigl(F\Gamma[\mathbf J]\mathbf J\bigr),\\ &\text{(c)}\quad \frac1n\sum_{\mu,i}\partial_{\mu i} \bigl(\mathbf JF\mathsf D_{\mu i}\mathbf J\bigr) =-\mathbf JF\Gamma[\mathbf J]\mathbf J-\mathbf J\Gamma[\mathbf JF] \mathbf J . \end{aligned}\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/cancellation-a
+  - anisotropic-local-laws-lean/cancellation-b
+  - anisotropic-local-laws-lean/cancellation-c
+- paper:
+    number: Lemma 3.25
+    title: From moments to stochastic domination
+    statement: |-
+      Let $\{Y(u):u\in U\}$ be complex random variables with finite moments of all orders, and let $\psi>0$ be deterministic. Suppose that, for each fixed $d\in\mathbb N$, uniformly in $u$,
+      \[\|Y(u)\|_{2d}^{2d}\prec\sum_{s=1}^{2d}\psi^s\|Y(u)\|_{2d}^{2d-s}+\psi^{2d}.\]
+      Then $|Y(u)|\prec\psi$ uniformly in $u$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/moment-reduction
+- paper:
+    number: Lemma 3.26
+    title: Higher-cumulant terms
+    statement: |-
+      Let $d\in\mathbb N$ and $k\geq2$ be fixed, and let $\psi\geq n^{-C}$ be deterministic. Let $Y$ and $a_{\mu i}$, for $\mu\in\mathcal I_2$ and $i\in\mathcal I_1$, be complex-valued smooth functions of the entries of $\mathbf Z$. Suppose that, for each fixed $r\geq0$, there is a constant $C_r$ such that $|\partial_{\mu i}^{\,r}Y|+|\partial_{\mu i}^{\,r}a_{\mu i}|\leq n^{C_r}$ almost surely for all $\mu,i$. For integers $r,w\geq0$ and $l_1,\dots,l_w\geq1$, let
+      \[\mathcal W(r;l_1,\dots,l_w):= n^{-3/2}\varpi^{k-2}\sum_{\mu,i} \bigl|\partial_{\mu i}^{\,r}a_{\mu i}\bigr|\prod_{m=1}^w \bigl|\partial_{\mu i}^{\,l_m}Y\bigr|.\]
+      (i) If $\mathcal W(r;l_1,\dots,l_w)\prec\psi^{w+1}$ whenever $r+l_1+\dots+l_w=k$ and $w\leq2d-1$, then
+      \[\sum_{\mu,i}\frac{\kappa_{k+1}(\mathbf z_{\mu i})}{k!}\, \mathbb E\Bigl[\partial_{\mu i}^{\,k} \bigl(a_{\mu i}Y^{d-1}\overline Y^{d}\bigr)\Bigr] \prec\sum_{s=1}^{2d}\psi^s\|Y\|_{2d}^{2d-s}.\]
+      (ii) Suppose that there are deterministic $\alpha,\beta,\gamma_0,\gamma_1,\gamma_2\geq0$ such that, for each fixed $r\geq0$ and $l\geq1$, uniformly in $\mu,i$,
+      \[\sum_{\mu,i}\bigl|\partial_{\mu i}^{\,r}a_{\mu i}\bigr| \prec(1+\phi)^r\alpha, \qquad \bigl|\partial_{\mu i}^{\,l}Y\bigr|\prec(1+\phi)^{l-1}\beta,\]
+      \[\sum_{\mu,i}|a_{\mu i}|\,|\partial_{\mu i}Y|\prec\gamma_0, \qquad \sum_{\mu,i}|\partial_{\mu i}a_{\mu i}|\,|\partial_{\mu i}Y| \prec\gamma_1, \qquad \sum_{\mu,i}|a_{\mu i}|\,|\partial_{\mu i}^{\,2}Y|\prec\gamma_2.\]
+      Let $r+l_1+\dots+l_w=k$. Then $\mathcal W(r;l_1,\dots,l_w)\prec n^{-3/2}\varpi^{k-2}(1+\phi)^{k-w}\beta^w\alpha$. Moreover, if $w\geq k-1$, then $(r,w)$ is $(0,k)$, $(1,k-1)$, or $(0,k-1)$, and, respectively,
+      \[\mathcal W\prec n^{-3/2}\varpi^{k-2}\beta^{k-1}\gamma_0, \qquad \mathcal W\prec n^{-3/2}\varpi^{k-2}\beta^{k-2}\gamma_1, \qquad \mathcal W\prec n^{-3/2}\varpi^{k-2}\beta^{k-2}\gamma_2 .\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/higher-cumulants-i-as
+  - anisotropic-local-laws-lean/higher-cumulants-ii-as
+  - anisotropic-local-laws-lean/higher-cumulants-ii-cases-as
+  - anisotropic-local-laws-lean/site-data-as-written-out
+  - anisotropic-local-laws-lean/higher-cumulants-i
+  - anisotropic-local-laws-lean/higher-cumulants-ii
+  - anisotropic-local-laws-lean/site-bounds-written-out
+  - anisotropic-local-laws-lean/higher-cumulants-ii-cases
+  - anisotropic-local-laws-lean/act-cases
+  - anisotropic-local-laws-lean/fam-w-keep-one
+  note: 'The theorems ending in _as match the paper; the others assume the polynomial bounds at every outcome. Lean takes a weight c(n,u) in [0,1] common to all sites and real coefficients with |kap(n,s)| ≤ Ck c(n,u); the paper takes entry cumulants. C is common to all labels and bounds the site count, in (i) also the derivatives through order k, in (ii) the undifferentiated factor. The paper has φ ≥ 0.'
+- paper:
+    number: Lemma 3.27
+    title: Derivative bound for Upsilon^o
+    statement: |-
+      For each fixed $r\in\mathbb N$, $|\partial_{\mu i}^{\,r}\boldsymbol\Upsilon^\circ_{\mathbf u\mathbf v}|\prec(1+\phi)^{r+2}$, uniformly in $\mu,i$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/qass-as-upsilon-derivative-as
+  - anisotropic-local-laws-lean/qass-upsilon-derivative
+  note: QAssAS.Upsilon_derivative_as uses almost sure entry bounds and QAss.Upsilon_derivative uses pointwise bounds. ModelDet.qAss_as in the next row supplies QAssAS from ModelDet, EntriesAS and the scale and comparison hypotheses of Proposition 3.16 on the chosen labels, with a reduced support exponent. The bound is uniform over spectral labels, sites and complex unit-ball vectors.
+- paper:
+    number: Lemma 3.28
+    title: '(no printed title) The three terms of the moment expansion'
+    statement: |-
+      (i) $\mathbb E\bigl[(\Gamma[\mathbf J]\mathbf J)_{\mathbf u\mathbf v} (\boldsymbol\Upsilon^\circ_{\mathbf u\mathbf v})^{d-1} (\overline{\boldsymbol\Upsilon^\circ_{\mathbf u\mathbf v}})^{d}\bigr] +\mathcal X_1 \prec\Phi^2\mathcal M^{2d-2}$.
+      (ii) For each fixed $k\geq2$, $\mathcal X_k\prec\sum_{s=1}^{2d}\Phi^s\mathcal M^{2d-s}$.
+      (iii) For each fixed $D>0$, there is $\ell=\ell(D,d, c_{\varpi})$ such that $\mathcal R^{\mu i}_{\ell+1}=O(n^{-D})$, uniformly in $\mu,i$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/qass-as-aniso-terms-i-as
+  - anisotropic-local-laws-lean/qass-aniso-terms-i
+  - anisotropic-local-laws-lean/model-det-qass-as
+  - anisotropic-local-laws-lean/model-det-q-ass
+  - anisotropic-local-laws-lean/integral-version
+  - anisotropic-local-laws-lean/qass-as-aniso-terms-ii-as
+  - anisotropic-local-laws-lean/qass-aniso-terms-ii
+  - anisotropic-local-laws-lean/model-det-aniso-terms-iii-as
+  - anisotropic-local-laws-lean/cumulant-order-written-out
+  - anisotropic-local-laws-lean/qass-as-aniso-terms-iii-as
+  - anisotropic-local-laws-lean/qass-aniso-terms-iii
+  - anisotropic-local-laws-lean/model-det-aniso-terms-as
+  note: "Lean writes e for the paper's d and χ for ϖ. ModelDet.aniso_terms_as states (i)–(iii) under the hypotheses of Proposition 3.16. In (iii) every ℓ ≥ cumulantOrder D (cχ/2) e works, so the order depends only on D, e and cχ. The bounds hold for large n, where how large may depend on the family. M is the normalized moment of order 2e ≥ 2. The other claims give the parts separately."
+- paper:
+    number: Lemma 3.29
+    title: Bounds on Q
+    statement: |-
+      Uniformly in deterministic unit vectors $\mathbf x,\mathbf y$ and in $\mu,i$, we have
+      (i) for each fixed $l\geq0$, $|\partial_{\mu i}^{\,l}\mathbf Q_{\mathbf x\mathbf y}|\prec(1+\phi)^{l+1}\varrho^2$; (ii) $|\mathbf Q_{\mathbf x\mathbf y}|\prec\Xi_\phi :=(1+\phi)^4(\varpi+\varrho)^3$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/q-bounds-i
+  - anisotropic-local-laws-lean/model-q-bounds-i
+  - anisotropic-local-laws-lean/model-q-bounds-ii-as
+  - anisotropic-local-laws-lean/model-q-bounds-ii
+  - anisotropic-local-laws-lean/trunc-as-version
+  - anisotropic-local-laws-lean/model-congr-version
+  - anisotropic-local-laws-lean/sdom-of-version
+  note: Part (i) needs eventually rho2 ≤ 1 and no entry bound. In (ii) Model.Q_bounds_ii_as uses the almost sure entry bound and Model.Q_bounds_ii the bound at every outcome. Both need eventually rho2 ≤ 1, (1 + φ)χ ≤ n^(-c) for some c > 0 and η ≥ 1/n. The other declarations construct or transfer versions.
+- paper:
+    number: Lemma 3.30
+    title: Moment matching
+    statement: |-
+      There is a constant $C_{\mathrm m}\geq1$, depending only on $\mathcal{K}$, with the following property. Let $\mathbf Z$ satisfy the truncation assumption with parameters $(\mathcal{K},\varpi,c_\varpi)$. Then there is a random matrix $\check{\mathbf Z}^{(\mathrm m)}=(\check{\mathbf z}^{(\mathrm m)}_{ij})$ with i.i.d. entries such that, for all $i,j$,
+      \[\mathbb E\bigl(\check{\mathbf z}^{(\mathrm m)}_{ij}\bigr)^k =\mathbb E\mathbf z_{ij}^k, \quad k=1,2,3,4, \qquad |\check{\mathbf z}^{(\mathrm m)}_{ij}| \leq C_{\mathrm m}n^{-1/2}\ \text{almost surely}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/moment-matching
+  - anisotropic-local-laws-lean/iid-entries-moment-matching-gen
+  - anisotropic-local-laws-lean/normalized-entry-exists-partner
+  - anisotropic-local-laws-lean/normalized-four-moment-partner
+- paper:
+    number: Lemma 3.31
+    title: Green function comparison
+    statement: |-
+      Let $z=z_n\in\mathcal S$ be deterministic, and fix $\ell\in\mathbb N$. Let $\mathsf J=\mathsf J(z)\geq0$ and $\mathsf K=\mathsf K(z)\geq0$ be deterministic with $\mathsf J+\mathsf K\prec1$, $\check{\mathbf J}^{(\mathrm m)}-\Pi=O_\prec(\mathsf J)$, and $|\check m^{(\mathrm m)}_n-m|\prec\mathsf K$ at $z$. Then
+      \[\mathbb E|m_n-m|^{2\ell} \prec\mathbb E|\check m^{(\mathrm m)}_n-m|^{2\ell} +\bigl(\varrho_{\mathsf J}^2+\mathsf J^2+\mathsf K\bigr)^{2\ell}, \tag{3.41}\]
+      where $\varrho_{\mathsf J}$ is defined in (3.4). If the hypotheses hold uniformly in $z\in\mathcal S$, then so does (3.41).
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/norm-interp-le
+  - anisotropic-local-laws-lean/interp-m-written-out
+  - anisotropic-local-laws-lean/comparison-uniform
+  - anisotropic-local-laws-lean/comparison-uniform-ext
+  - anisotropic-local-laws-lean/comparison-uniform-bulk
+- paper:
+    number: Proposition 3.32
+    title: Averaged law without varpi
+    statement: |-
+      Assume the truncation assumption (Definition 3.2) and the regularity assumption of the relevant part of Proposition 2.6. Then, uniformly in $z\in\mathcal S$,
+      \[|m_n-m|\prec\frac{\Psi^2}{g+\Psi}. \tag{3.43}\]
+      In particular, uniformly in $z\in\mathcal S$,
+      \[|m_n-m|\prec\frac1{n\eta}. \tag{3.44}\]
+      If all edges $e\in\mathcal E$ and all bulk components $(l_k,u_k)$ are regular with parameter $\tau$, then (3.44) holds uniformly in $z\in\Theta^{\mathrm{all}}(\tau,n)$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/full-spectrum-uniform
+  - anisotropic-local-laws-lean/edge-uniform
+  - anisotropic-local-laws-lean/bulk-uniform
+  - anisotropic-local-laws-lean/exterior-uniform
+  - anisotropic-local-laws-lean/comparison-general-uniform-edge
+  - anisotropic-local-laws-lean/comparison-general-uniform-ext
+  - anisotropic-local-laws-lean/comparison-general-uniform-bulk
+  - anisotropic-local-laws-lean/comp-err-le-short-err
+  - anisotropic-local-laws-lean/averaged-short-uniform-edge
+  - anisotropic-local-laws-lean/averaged-short-uniform-ext
+  - anisotropic-local-laws-lean/averaged-short-uniform-bulk
+  note: "Ψ²/(g + Ψ) is proved for entries almost surely bounded by χ, the paper's ϖ, on the edge, exterior and bulk domains, with g = √(|E−e| + η) at a regular edge and g = 1 otherwise. The bulk threshold uses a common lower bound c₀ > 0 for the regularity constants. 1/(nη) is proved there and, if all edges and bulk components are regular, on the full domain, under the bounded support condition."
+- paper:
+    number: Lemma 3.33
+    title: Removing the truncation
+    statement: |-
+      Assume the regularity assumptions of one of Lemmas 3.20–3.23, and let $\mathcal S$ be the corresponding domain. Then, uniformly in $z\in\mathcal S$ and deterministic unit vectors $\mathbf u,\mathbf v$,
+      \[\bigl|(\mathbf J-\widetilde{\mathbf J})_{\mathbf u\mathbf v}\bigr| +|m_n-\widetilde m_n|\prec\frac1{n^2\eta}. \tag{3.45}\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/transfer-edge-models-uniform
+  - anisotropic-local-laws-lean/transfer-bulk-models-uniform
+  - anisotropic-local-laws-lean/transfer-exterior-models-uniform
+  - anisotropic-local-laws-lean/transfer-common-models-uniform
+- paper:
+    number: Lemma 4.1
+    title: Location of z
+    statement: |-
+      Let $\varepsilon\in(0,\tau]$ and $z=E+\mathrm i\eta\in\Theta^{\mathrm{all}}(\tau,n;\varepsilon)$ with $E\notin\operatorname{supp}(F)$. If $\kappa<\tau'$, then $z\in\Theta^{\mathrm{edge}}_e(\tau,\tau',n;\varepsilon)$ for an edge $e$ with $|E-e|=\kappa$, and $E$ is not on the support side of $e$. If $\kappa\geq\tau'$, then $z\in\Theta^{\mathrm{out}}(\tau,\tau',n;\varepsilon)$. In both cases, the subdomain is $g$-stable with $g\geq\sqrt{\hat\kappa}$, and
+      \[c\frac{\eta}{\sqrt{\hat\kappa+\eta}}\leq\Im m(z) \leq C\frac{\eta}{\sqrt{\hat\kappa+\eta}}. \tag{4.1}\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/outside-location
+  - anisotropic-local-laws-lean/regular-model-written-out
+  - anisotropic-local-laws-lean/regular-model-det-law
+  - anisotropic-local-laws-lean/model-seq-regular-model
+  - anisotropic-local-laws-lean/supp-input-det-law
+  - anisotropic-local-laws-lean/outside-location-g-stable
+- paper:
+    number: Lemma 4.2
+    title: No eigenvalues at a fixed distance from the support
+    statement: |-
+      Suppose that (C1)–(C4) hold, and let $\alpha\in(0,1)$ be fixed. Then, with high probability,
+      \[\operatorname{spec}(\mathbf H)\cap\{E\in\mathbb R:\operatorname{dist}(E,\operatorname{supp}(F)) \geq\alpha\}=\varnothing.\]
+      No regularity condition is assumed, and the bound on the probability is uniform in all $A$ and $B$ that satisfy (C2) with the given $\tau_0$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/fixed-distance-class
+- paper:
+    number: Lemma 4.3
+    title: Compressed sample covariance
+    statement: |-
+      Suppose that (C1), (C3), and (C4) hold, and let $\theta_0\in(0,1)$ be fixed. Let $U\in\mathbb R^{n\times r}$ be deterministic with $U^{\mathsf T}U=I_r$, and let $P\in\mathbb R^{p\times p}$ be a deterministic orthogonal projection of rank $k$, where $r\geq1$ and $k-r\geq\theta_0n$. Then, with high probability,
+      \[\lambda_{\min}\bigl(U^{\mathsf T}\mathbf ZP\mathbf Z^{\mathsf T}U\bigr) \geq\lambda_0:=\frac{\tau_0\theta_0^2}{20},\]
+      and the bound on the probability is uniform in $U$ and $P$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/compressed-covariance-class
+- paper:
+    number: Lemma 4.4
+    title: No eigenvalues beyond a regular extreme edge
+    statement: |-
+      Suppose that (C1)–(C4) hold, and let $\varepsilon>0$ be fixed. If $e_+=\sup\operatorname{supp}(F)$ is a regular edge with parameter $\tau$, then, with high probability, $\operatorname{spec}(\mathbf H)\cap[e_++n^{-2/3+\varepsilon},\infty)=\varnothing$. If $e_-=\inf\operatorname{supp}(F)$ is a regular edge with parameter $\tau$, then, with high probability, $\operatorname{spec}(\mathbf H)\cap(-\infty,e_--n^{-2/3+\varepsilon}]=\varnothing$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/one-sided-right-uniform
+  - anisotropic-local-laws-lean/one-sided-left-uniform
+- paper:
+    number: Lemma 4.5
+    title: Derivative of Pi
+    statement: |-
+      Let $w\in\mathbb C^+$ with $\|M(w)\|+\|R(w)\|\leq\vartheta^{-1}$. Then
+      \[\|\partial_w\Pi(w)\|\leq C_\vartheta\bigl(1+|m'(w)|\bigr), \qquad |m'(w)|\leq\frac{\Im m(w)}{\Im w},\]
+      where $C_\vartheta$ depends only on $\vartheta$ and $\tau_0$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/pi-derivative
+  - anisotropic-local-laws-lean/pi-der-c-written-out
+  - anisotropic-local-laws-lean/norm-deriv-mdet-le
+- paper:
+    number: Lemma A.1
+    title: '(no printed title) Perturbation of the deterministic resolvent'
+    statement: |-
+      Let $m_0\in\mathbb{C}$ and $L>0$ satisfy $\|(I_n+m_0A)^{-1}\|\leq L$. Then, for every $u\in\mathbb{C}$ with $|u-m_0|\leq(2L\|A\|)^{-1}$,
+      \[\|(I_n+uA)^{-1}\|\leq2L, \qquad |\varphi(u)-\varphi(m_0)|\leq2L^2\|A\|^2|u-m_0|.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/r-perturbation-model
+  - anisotropic-local-laws-lean/r-perturbation
+- paper:
+    number: Lemma A.2
+    title: '(no printed title) An interval inside the admissible domain'
+    statement: |-
+      Let $h_0\in\mathbb{R}$ and $\delta\in(0,1]$ satisfy $(h_0-\delta,h_0+\delta)\subset\mathcal{D}$. Then
+      \[\|(B-h_0I_p)^{-1}\|\leq\delta^{-1}, \qquad \|(I_n+\widetilde m(h_0)A)^{-1}\| \leq\frac{2(\|B\|+|h_0|+1)^2}{\delta^2}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/interval-in-d
+- paper:
+    number: Lemma A.3
+    title: '(no printed title) Criterion for a lower bound of Im h'
+    statement: |-
+      Let $\mathfrak{b}\in(0,1]$, and let $z\in\mathbb{C}^+$ satisfy $|z|\leq2\tau^{-1}$ and $\Im h(z)\geq\mathfrak{b}$. Then $\|M(z)\|+\|R(z)\|\leq C$ and $\Im m(z)\geq c$, where $c,C$ depend only on $\tau, \tau_0$, and $\mathfrak{b}$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/imh-criterion
+- paper:
+    number: Lemma B.1
+    title: Separation of regular edges from atoms
+    statement: |-
+      Assume (C2) and (C3). Let $e\in\mathcal{E}$ be a regular edge with parameter $\tau\in(0,1)$ in the sense of Definition 1.9(i). There exists a constant $\tau_*>0$, depending only on $\tau$ and $\tau_0$, such that
+      \[|e-\omega|>\tau_* \qquad\text{for every atom }\omega\in\mathcal{A}.\]
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/edge-atom-separation-det-law
+- paper:
+    number: Lemma B.2
+    title: '(no printed title) Boundary values of m and h stay bounded'
+    statement: |-
+      Let $b\in\operatorname{spec}(B)$ with $k:= k_B(b)<r$. Then there exists $\varepsilon>0$ such that $m(z)$ is bounded on $\{z\in\mathbb{C}^+:|z-b|<\varepsilon\}$. Consequently, the conclusions of (R2) hold on a neighborhood of $b$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/density-regular-near-eigenvalue
+- paper:
+    number: Lemma B.3
+    title: Consequences of edge regularity at an atom
+    statement: |-
+      Assume (C2) and (C3), and let all edges be regular with parameter $\tau$. Let $\tau_*$ be the constant of Lemma B.1, let $\omega\in\mathcal A$ and write $k:= k_B(\omega)$. Then:
+      (a) $\operatorname{supp}(F)\cap(\omega-\tau_*,\omega+\tau_*)=\{\omega\}$;
+      (b) $\operatorname{spec}(B)\cap(\omega-\tau_*,\omega+\tau_*)=\{\omega\}$;
+      (c) every nonzero eigenvalue $a$ of $A$ satisfies $|a|\geq\tau_*/(2y)$;
+      (d) $k-r\geq\dfrac{\tau_*^2}{y\|A\|^2}\,n\geq\tau_0^3\tau_*^2\,n$.
+  class: same-assumptions
+  claims:
+  - anisotropic-local-laws-lean/atom-gap-det-law
+nothing_excluded:
+  reason: every numbered statement of the paper version compared here has a row
