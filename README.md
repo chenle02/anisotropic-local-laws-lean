@@ -9,6 +9,7 @@ Lean 4 proofs of local laws and eigenvalue rigidity for<br>additively deformed q
 [![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-153e63)](https://chenle02.github.io/anisotropic-local-laws-lean/)
 [![Lean](https://img.shields.io/badge/Lean-v4.35.0-153e63)](lean-toolchain)
 [![Mathlib](https://img.shields.io/badge/Mathlib-v4.35.0-153e63)](https://github.com/leanprover-community/mathlib4/tree/v4.35.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25850449.svg)](https://doi.org/10.5281/zenodo.25850449)
 [![License](https://img.shields.io/badge/license-Apache--2.0-153e63)](LICENSE)
 
 ### [Read the documentation →](https://chenle02.github.io/anisotropic-local-laws-lean/)
@@ -64,7 +65,7 @@ The library contains no `sorry` and declares no axiom.
 
 ## Citation
 
-Please cite the paper and this library; see [`CITATION.cff`](CITATION.cff) or "Cite this repository" on GitHub.
+Please cite the paper and this library ([doi:10.5281/zenodo.25850449](https://doi.org/10.5281/zenodo.25850449)); see [`CITATION.cff`](CITATION.cff) or "Cite this repository" on GitHub.
 
 ## Authors and AI disclosure
 

@@ -4249,7 +4249,7 @@ Expected: `#print axioms` on any declaration above reports a subset of {`Classic
 
 ## Citation
 
-Le Chen and Haoran Li. *anisotropic-local-laws-lean: local laws and rigidity for additively deformed quadratic random matrices in Lean 4*. Version 0.1.0.
+Le Chen and Haoran Li. *anisotropic-local-laws-lean: local laws and rigidity for additively deformed quadratic random matrices in Lean 4*. Version 0.1.0. [doi:10.5281/zenodo.25850449](https://doi.org/10.5281/zenodo.25850449).
 
 It formalizes results of *Anisotropic Local Laws for Additively Deformed Quadratic Random Matrices*, an unposted draft. See [CITATION.cff](https://github.com/chenle02/anisotropic-local-laws-lean/blob/HEAD/CITATION.cff).
 

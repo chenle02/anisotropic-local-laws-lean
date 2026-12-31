@@ -5,6 +5,14 @@ type: software
 license: Apache-2.0
 version: "0.1.0"
 date-released: "2026-12-31"
+doi: 10.5281/zenodo.25850449
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25850449
+    description: "Concept DOI (all versions; resolves to the latest release)"
+  - type: doi
+    value: 10.5281/zenodo.25850450
+    description: "Version DOI of v0.1.0"
 repository-code: "https://github.com/chenle02/anisotropic-local-laws-lean"
 url: "https://chenle02.github.io/anisotropic-local-laws-lean/"
 abstract: >-
