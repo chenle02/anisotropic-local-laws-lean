@@ -56,7 +56,7 @@ theorem full_spectrum_uniform {τ₀ C4 cχ τ τA : ℝ} {r : ℝ → ℝ → �
 | Name | Meaning |
 | --- | --- |
 | `RowModel n` | a probability space with $`p`$, $`A`$, $`B`$, the random matrix $`Z`$ and a parameter $`\chi`$ |
-| `ModelAt` | the assumptions below, with their constants |
+| `ModelAt` | the model conditions below; the ranges of $`c_\chi`$ and $`\tau_0`$ are separate hypotheses of the theorem |
 | `IsRegularEdge` | regularity of an edge $`e=x(h_e)`$: the interval of radius $`\tau`$ around $`h_e`$ is admissible, $`x'(h_e)=0`$ and $`\lvert x''(h_e)\rvert\ge\tau`$ |
 | `RegBulk` | length at least $`\tau`$ and, for each $`t>0`$, existence of boundary values with $`\operatorname{Im} h(E+i0)\ge c(t)>0`$ at distance at least $`t`$ inside both ends. `full_spectrum_uniform` fixes one function $`c`$ for all components and models. `bulk_uniform` fixes only a common lower bound $`c(\tau'/2)\ge c_0>0`$ across regular intervals. |
 | `ThetaAllM` | the points $`z=E+i\eta`$ with $`n^{-1+\tau}\le\eta\le\tau^{-1}`$, $`\lvert E\rvert\le\tau^{-1}`$ and $`E`$ at distance at least $`\tau_A`$ from the atoms |

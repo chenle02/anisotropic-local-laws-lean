@@ -23,7 +23,9 @@ where $`\mathbf Z`$ is an $`n\times p`$ matrix with independent, identically dis
 
 ## Results
 
-- **Local laws.** The resolvent of $`\mathbf H`$ is close to an explicit deterministic matrix in every fixed direction, and its normalized trace to a deterministic function. This holds on the full spectral domain when all edges and bulk components are regular, near a single regular edge, in a single regular bulk component, and away from the support with no regularity assumption on the edges.
+The results hold under the standing assumptions of the paper: bounds on the fourth moment and on the largest entry of $`\mathbf Z`$, on the norms of $`A`$ and $`B`$, and on the ratio $`p/n`$. The page [What is proved](what-is-proved.html) states them in full.
+
+- **Local laws.** The resolvent of $`\mathbf H`$ is close to an explicit deterministic matrix in every fixed direction, and its normalized trace to a deterministic function. This holds on the full spectral domain when all edges and bulk components are regular, near a single regular edge, in a single regular bulk component, and at a fixed positive distance from the support with no regularity assumption on the edges.
 - **Eigenvalues.** When the edges are regular, with high probability no eigenvalue lies outside a small neighbourhood of the support, and isolated atoms have the predicted multiplicities. At an end of the support that is a regular edge, the eigenvalues are rigid.
 - **Applications.** Error bounds for linear spectral statistics, and local laws for ridge-regularized matrices.
 

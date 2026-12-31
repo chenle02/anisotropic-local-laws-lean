@@ -506,7 +506,7 @@ theorem outside_spectrum_uniform {τ₀ C4 cχ τ τA : ℝ} {r : ℝ → ℝ �
 
 ### 9. Rate for linear spectral statistics
 
-If all edges and bulk components are regular, sums over the eigenvalues of a real $`C^2`$ function, bounded together with its first two derivatives near the support, differ from their deterministic value by $`O_\prec(1)`$.
+If all edges and bulk components are regular, sums over the eigenvalues of a real $`C^2`$ function, uniformly bounded together with its first two derivatives on a fixed neighbourhood of the support, differ from their deterministic value by $`O_\prec(1)`$.
 
 **Statement (Theorem 1.22).** Suppose that the assumptions of Theorem 1.11 hold, and fix $`K>0`$ and $`\delta\in(0,1]`$. Let
 

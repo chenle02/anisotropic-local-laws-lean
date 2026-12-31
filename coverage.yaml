@@ -5,6 +5,9 @@ manuscript:
   title: Anisotropic Local Laws for Additively Deformed Quadratic Random Matrices
   version: unposted
 summary: 'Every numbered statement of the paper has a Lean counterpart below. The notes record differences in scope and constants. In Lemma 3.28(iii) the expansion order depends on D, d and cχ, as in the paper.'
+compute:
+- cluster: easley
+  jobs: [slurm-5903950]
 rows:
 - paper:
     number: Definition 1.1
@@ -290,7 +293,7 @@ rows:
     number: Remark 1.21
     title: Comparison with Theorem 1.14
     statement: |-
-      For $E \in [-\tau^{-1},\tau^{-1}]$ at a fixed positive distance from $\operatorname{supp}(F)$, Theorem 1.14 gives both the anisotropic law and the averaged law for $n^{-1+\tau} \leq \eta \leq \tau^{-1}$ without edge or bulk regularity. When all edges are regular, Theorem 1.20 gives the anisotropic law for $0 < \eta \leq \tau^{-1}$ and allows the distance to $\operatorname{supp}(F)$ to decrease to $n^{-2/3+\tau}$ away from the atoms. The term $1/(n\eta)$ in (1.12) drops out of the error bound in (1.15).
+      For $E \in [-\tau^{-1},\tau^{-1}]$ away from $\operatorname{supp}(F)$, Theorem 1.14 gives both the anisotropic law and the averaged law for $n^{-1+\tau} \leq \eta \leq \tau^{-1}$ without edge or bulk regularity. When all edges are regular, Theorem 1.20 gives the anisotropic law for $0 < \eta \leq \tau^{-1}$ and allows the distance to $\operatorname{supp}(F)$ to decrease to $n^{-2/3+\tau}$ away from the atoms. The term $1/(n\eta)$ in (1.12) drops out of the error bound in (1.15).
   class: same-assumptions
   claims:
   - anisotropic-local-laws-lean/exterior-uniform
