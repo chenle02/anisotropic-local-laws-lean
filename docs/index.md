@@ -38,7 +38,8 @@ Every numbered definition, lemma, proposition, theorem and corollary of the pape
 <div class="card"><h4><a href="{{ '/verification.html' | relative_url }}">All statements</a></h4><p>Each numbered statement beside its Lean theorems, with the checks that were run and their receipts.</p></div>
 <div class="card"><h4><a href="{{ '/coverage.html' | relative_url }}">Coverage table</a></h4><p>The same list in short form, with notes.</p></div>
 <div class="card"><h4><a href="{{ '/notation.html' | relative_url }}">Notation</a></h4><p>The notation and definitions of the paper.</p></div>
-<div class="card"><h4><a href="https://github.com/chenle02/anisotropic-local-laws-lean">Source code</a></h4><p>The GitHub repository: the Lean files, the README and the instructions to build and check them.</p></div>
+<div class="card"><h4><a href="{{ '/build.html' | relative_url }}">Build and check</a></h4><p>How to build the library, repeat the checks, and read the names in the theorems.</p></div>
+<div class="card"><h4><a href="https://github.com/chenle02/anisotropic-local-laws-lean">Source code</a></h4><p>The GitHub repository with the Lean files.</p></div>
 <div class="card"><h4><a href="https://github.com/chenle02/anisotropic-local-laws-lean/blob/main/CITATION.cff">How to cite</a></h4><p>The citation record of this library and of the paper.</p></div>
 </div>
 
@@ -55,6 +56,6 @@ lake exe cache get
 lake build
 ```
 
-The [README](https://github.com/chenle02/anisotropic-local-laws-lean#build-and-verify) explains the full verification.
+[Build and check](build.html) explains the full verification.
 
 > The paper is not posted yet. The statement numbers on this site are those of an unposted version.

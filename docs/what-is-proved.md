@@ -724,7 +724,7 @@ theorem ridge_support {p n : Type*} [Fintype p] [Fintype n]
 
 ## How this was checked
 
-`verify.sh` builds the library from scratch, lists the axioms of every indexed theorem and runs four control tests. The [verification page](verification.md) shows which checks are recorded for the commit you are reading. The README explains how to repeat them.
+`verify.sh` builds the library from scratch, lists the axioms of every indexed theorem and runs four control tests. The [verification page](verification.md) shows which checks are recorded for the commit you are reading. [Build and check](build.html) explains how to repeat them.
 
 ## References
 

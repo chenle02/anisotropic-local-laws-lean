@@ -9,10 +9,11 @@ The Lean statement decides the hypotheses and quantifiers of each result. Lean d
 
 ## Read first
 
-- [README.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/README.md): main theorems, assumptions, scope, build and verification
+- [README.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/README.md): short overview
 - [docs/what-is-proved.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/docs/what-is-proved.md): main theorems beside the statements in the paper, with the differences
 - [docs/verification.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/docs/verification.md): generated; every numbered statement, its Lean theorems and the recorded checks
 - [docs/notation.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/docs/notation.md): notation of the paper and the Lean definitions
+- [docs/build.md](https://raw.githubusercontent.com/chenle02/anisotropic-local-laws-lean/main/docs/build.md): build, verification, controls, folder guide, and the Lean names used in the theorems
 
 ## Source
 

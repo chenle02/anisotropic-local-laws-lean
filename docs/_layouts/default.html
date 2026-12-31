@@ -19,7 +19,7 @@
     <a class="repo" href="https://github.com/chenle02/anisotropic-local-laws-lean">GitHub repository</a>
   </header>
   {% capture menu %}
-  {% assign items = "/|Overview;/what-is-proved.html|What is proved;/notation.html|Notation;/verification.html|All 74 statements;/coverage.html|Coverage table" | split: ";" %}
+  {% assign items = "/|Overview;/what-is-proved.html|What is proved;/notation.html|Notation;/verification.html|All 74 statements;/coverage.html|Coverage table;/build.html|Build and check" | split: ";" %}
     <ul>{% for item in items %}{% assign it = item | split: "|" %}
       <li><a href="{{ it[0] | relative_url }}"{% if page.url == it[0] %} aria-current="page"{% endif %}>{{ it[1] }}</a></li>{% endfor %}
       <li><a href="https://github.com/chenle02/anisotropic-local-laws-lean">GitHub repository</a></li>
